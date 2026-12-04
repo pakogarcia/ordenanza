@@ -1832,16 +1832,23 @@ def main() -> None:
             if cacheada:
                 p_id, p_test = cacheada
             else:
-                p_test = generar_pregunta_con_gemini(
-                    client=client,
-                    referencia=r_ref,
-                    contenido=r_cont,
-                    ejemplos=ejemplos,
-                    modalidad="directa",
-                    es_repaso=True,
-                )
-                p_test = mezclar_opciones_test(p_test)
-                p_id = guardar_en_banco_preguntas(r_frag_id, "repaso", p_test, DB_PATH)
+                try:
+                    p_test = generar_pregunta_con_gemini(
+                        client=client,
+                        referencia=r_ref,
+                        contenido=r_cont,
+                        ejemplos=ejemplos,
+                        modalidad="directa",
+                        es_repaso=True,
+                    )
+                    p_test = mezclar_opciones_test(p_test)
+                    p_id = guardar_en_banco_preguntas(r_frag_id, "repaso", p_test, DB_PATH)
+                except Exception as e:
+                    print(
+                        f"[Aviso] Corte temporal en Gemini al generar repaso ({type(e).__name__}); "
+                        f"se mantiene pendiente para el próximo turno."
+                    )
+                    continue
 
             p_test_barajada = mezclar_opciones_test(p_test)
             # Asegurar prefijo visual de repaso sin superar los 300 chars de Telegram

@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-08 18:32 UTC",
-  "total_preguntas": 407,
+  "actualizado_utc": "2026-12-08 19:14 UTC",
+  "total_preguntas": 418,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 48
+      "total": 52
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 54
+      "total": 55
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 71
+      "total": 73
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -26,11 +26,11 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 59
+      "total": 60
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 16
+      "total": 17
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
@@ -42,14 +42,179 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 31
+      "total": 32
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 44
+      "total": 45
     }
   ],
   "preguntas": [
+    {
+      "id": 433,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 129",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 129 de la Ley 7/1985 (LBRL) sobre la asesoría jurídica, ¿a qué órgano corresponde nombrar y separar a su titular?",
+      "opciones": [
+        "Al Pleno del Ayuntamiento.",
+        "Directamente al Alcalde.",
+        "A la Comunidad Autónoma.",
+        "A la Junta de Gobierno Local."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 129 de la Ley 7/1985 (LBRL), el titular de la asesoría jurídica será nombrado y separado por la Junta de Gobierno Local."
+    },
+    {
+      "id": 432,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 7",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre máquinas y material de oficina, ¿cómo se denomina el elemento de las fotocopiadoras que impulsa el papel eléctricamente al pulsar la tecla de copiado?",
+      "opciones": [
+        "El escáner o lente de captura",
+        "El tambor fotorreceptor",
+        "La bandeja de entrada de papel",
+        "La corona o cargador del papel"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el temario de máquinas de oficina, la corona o cargador del papel es el elemento que impulsa el papel eléctricamente al pulsar la tecla de copiado."
+    },
+    {
+      "id": 431,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 47",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre conservación de material de oficina y papel del Ayuntamiento de Córdoba, ¿cuál es la temperatura ideal establecida para su almacenamiento?",
+      "opciones": [
+        "Entre los 15 y 18 ºC.",
+        "Entre los 18 y 21 ºC.",
+        "Entre los 20 y 25 ºC.",
+        "Entre los 22 y 25 ºC."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Temario de Porteros/as del Ayuntamiento de Córdoba, la temperatura ideal de conservación del material de oficina es de 18 a 21 ºC."
+    },
+    {
+      "id": 430,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 12",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 12 de la Ley Orgánica 3/2007 de Igualdad, ¿qué incluirá la Administración educativa en los planes de acción tutorial de los distintos niveles?",
+      "opciones": [
+        "Cursos de formación obligatoria para los padres de alumnos.",
+        "Normas de régimen interior para el personal docente.",
+        "Medidas exclusivamente económicas para fomentar la igualdad.",
+        "Contenidos específicos sobre la construcción de roles de género."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 12 de la Ley Orgánica 3/2007 de Igualdad, los planes de acción tutorial incluirán contenidos específicos sobre roles de género."
+    },
+    {
+      "id": 429,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 20",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 20 de la Ley 7/1985 (LBRL), ¿qué órganos existen obligatoriamente en todos los ayuntamientos con independencia de su población?",
+      "opciones": [
+        "El Alcalde, los Tenientes de Alcalde y el Pleno.",
+        "El Alcalde, el Pleno y la Junta de Gobierno Local.",
+        "El Pleno y la Comisión de Sugerencias y Reclamaciones.",
+        "La Junta de Gobierno Local y la Comisión de Cuentas."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 20 de la Ley 7/1985 (LBRL), el Alcalde, los Tenientes de Alcalde y el Pleno existen en todos los ayuntamientos."
+    },
+    {
+      "id": 428,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 13",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 13 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es el plazo improrrogable para ejecutar la oferta de empleo público o instrumento similar?",
+      "opciones": [
+        "Cinco años",
+        "Dos años",
+        "Tres años",
+        "Un año"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 13 del Convenio Colectivo del Ayuntamiento de Córdoba establece que la ejecución de la oferta de empleo público debe desarrollarse en un plazo improrrogable de tres años."
+    },
+    {
+      "id": 427,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 22",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según los criterios sobre formatos digitales del Tema 12, si un Ordenanza del Ayuntamiento debe guardar una imagen para editarla posteriormente con software, ¿qué formato debe elegir?",
+      "opciones": [
+        "El formato PNG porque comprime los datos sin pérdida alguna.",
+        "El formato TIFF ya que permite la edición y su uso en imprenta.",
+        "El formato JPG porque comprime los datos de manera eficiente.",
+        "Cualquier formato gráfico de escala de grises disponible."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al Tema 12 sobre máquinas y papel, se debe utilizar el formato TIFF cuando se requiera editar imágenes con software especializado o imprimirlas."
+    },
+    {
+      "id": 426,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 149",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 149 de la Constitución Española, señale la afirmación INCORRECTA sobre las competencias exclusivas del Estado:",
+      "opciones": [
+        "El Estado tiene competencia exclusiva sobre la Defensa y las Fuerzas Armadas.",
+        "El Estado tiene competencia exclusiva sobre las Relaciones internacionales.",
+        "El Estado tiene competencia exclusiva sobre la sanidad exterior y sus bases.",
+        "El Estado tiene competencia exclusiva sobre la regulación de las policías locales."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Artículo 149 de la Constitución Española, la seguridad pública es competencia del Estado, pero no regula de forma exclusiva las policías locales."
+    },
+    {
+      "id": 425,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 35",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre máquinas y papel de porteros/subalterno, ¿cómo se define el gramaje del papel?",
+      "opciones": [
+        "La cantidad de aire que contiene.",
+        "La rigidez y estabilidad del papel.",
+        "El peso del papel por metro cuadrado.",
+        "El grosor entre ambas caras del papel."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el temario de porteros/subalterno (Tema 12), el gramaje indica el peso del papel por metro cuadrado."
+    },
+    {
+      "id": 424,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 13",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 13 de el TREBEP (Estatuto Básico del Empleado Público), la designación del personal directivo profesional atenderá a los principios de:",
+      "opciones": [
+        "Mérito, capacidad y criterios de idoneidad.",
+        "Sufragio universal y concurrencia de partidos.",
+        "Lealtad política y designación directa del Pleno.",
+        "Antigüedad y pertenencia exclusiva a la función pública."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 13 de el TREBEP (Estatuto Básico del Empleado Público), la designación del personal directivo atenderá a mérito, capacidad e idoneidad."
+    },
+    {
+      "id": 423,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 29",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 29 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué encuesta debe elaborar la Delegación del Gobierno contra la Violencia de Género?",
+      "opciones": [
+        "La Encuesta Nacional de Empleo y Género.",
+        "La Encuesta General de Igualdad de Género.",
+        "La Macroencuesta de Violencia contra las Mujeres.",
+        "El Censo Estatal de Víctimas de Violencia."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 29 de la Ley Orgánica 1/2004 contra la Violencia de Género, la Delegación del Gobierno elaborará la Macroencuesta de Violencia contra las Mujeres."
+    },
     {
       "id": 422,
       "tema": "Tema4 - TREBEP",

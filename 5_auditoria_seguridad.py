@@ -196,6 +196,24 @@ def ejecutar_auditoria() -> int:
     else:
         alertas.append("Falta barajado criptográfico de opciones en 2_generar_test.py.")
 
+    # 6. Auditoría de exportación pública GitHub Pages (docs/preguntas.json) sin datos personales
+    ruta_web_json = os.path.join("docs", "preguntas.json")
+    if os.path.exists(ruta_web_json):
+        try:
+            with open(ruta_web_json, "r", encoding="utf-8") as f:
+                contenido_web = f.read()
+                datos_web = json.loads(contenido_web)
+            claves_prohibidas = ("chat_id", "suscriptores", "fallos_usuario", "ENC:gAAAA")
+            fugas_web = [c for c in claves_prohibidas if c in contenido_web]
+            if not fugas_web and isinstance(datos_web.get("preguntas"), list):
+                checks_ok.append(
+                    f"Exportación web pública (`docs/preguntas.json`): {len(datos_web['preguntas'])} preguntas válidas, 0 datos personales (RGPD OK)."
+                )
+            else:
+                alertas.append(f"Posible fuga o formato inválido en docs/preguntas.json: {fugas_web}")
+        except Exception as e:
+            alertas.append(f"Error leyendo docs/preguntas.json: {e}")
+
     print("\n✅ CONTROLES SUPERADOS:")
     for c in checks_ok:
         print(f"  [OK] {c}")

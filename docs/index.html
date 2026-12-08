@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OrdenanzaCordoba — Repaso Oficial de Oposiciones</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --primary: #14365d;
+      --primary-light: #1e4d82;
+      --accent: #d99b26;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --ok-bg: #dcfce7;
+      --ok-border: #16a34a;
+      --ok-text: #14532d;
+      --err-bg: #fee2e2;
+      --err-border: #dc2626;
+      --err-text: #7f1d1d;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: #fff;
+      padding: 1.25rem 1rem;
+      border-bottom: 4px solid var(--accent);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .header-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .brand h1 { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; }
+    .brand p { font-size: 0.85rem; color: #cbd5e1; }
+
+    .tg-link {
+      background: rgba(255,255,255,0.15);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid rgba(255,255,255,0.25);
+      transition: background 0.2s;
+    }
+    .tg-link:hover { background: rgba(255,255,255,0.25); }
+
+    main {
+      max-width: 820px;
+      width: 100%;
+      margin: 1.25rem auto;
+      padding: 0 1rem 2rem;
+      flex: 1;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 1.35rem;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+      border: 1px solid var(--border);
+      margin-bottom: 1rem;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .stat-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.75rem;
+      text-align: center;
+    }
+    .stat-box .num { font-size: 1.35rem; font-weight: 800; color: var(--primary); }
+    .stat-box .lbl { font-size: 0.75rem; color: var(--muted); }
+
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 0.35rem;
+      color: var(--primary);
+    }
+
+    select, .btn-group { margin-bottom: 1rem; width: 100%; }
+
+    select {
+      padding: 0.65rem 0.75rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-size: 0.95rem;
+      background: #fff;
+      color: var(--text);
+    }
+
+    .mode-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+    }
+
+    .mode-btn {
+      border: 2px solid var(--border);
+      background: #fff;
+      border-radius: 10px;
+      padding: 0.75rem;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .mode-btn.active {
+      border-color: var(--primary);
+      background: #eff6ff;
+    }
+    .mode-btn strong { display: block; font-size: 0.92rem; color: var(--primary); }
+    .mode-btn span { font-size: 0.78rem; color: var(--muted); }
+
+    .qty-row {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.15rem;
+    }
+    .qty-pill {
+      flex: 1;
+      min-width: 70px;
+      padding: 0.55rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+    }
+    .qty-pill.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .btn-primary {
+      width: 100%;
+      padding: 0.85rem 1.2rem;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .btn-primary:hover { background: var(--primary-light); }
+    .btn-secondary {
+      padding: 0.65rem 1rem;
+      background: #e2e8f0;
+      color: var(--text);
+      border: none;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .quiz-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.65rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .timer-badge {
+      background: #fef3c7;
+      color: #92400e;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .progress-bar {
+      height: 7px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 1rem;
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--accent);
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .tag-tema {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      margin-bottom: 0.6rem;
+    }
+
+    .question-text {
+      font-size: 1.08rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #0f172a;
+    }
+
+    .options-list { display: flex; flex-direction: column; gap: 0.6rem; }
+
+    .option-btn {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      width: 100%;
+      text-align: left;
+      padding: 0.85rem 1rem;
+      border-radius: 10px;
+      border: 2px solid var(--border);
+      background: #fff;
+      font-size: 0.96rem;
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .option-btn:hover:not(:disabled) { border-color: var(--primary-light); background: #f8fafc; }
+    .option-btn:disabled { cursor: default; }
+
+    .option-btn.selected { border-color: var(--primary); background: #eff6ff; }
+    .option-btn.correct { border-color: var(--ok-border); background: var(--ok-bg); color: var(--ok-text); font-weight: 600; }
+    .option-btn.wrong { border-color: var(--err-border); background: var(--err-bg); color: var(--err-text); }
+
+    .opt-letter {
+      font-weight: 800;
+      min-width: 22px;
+      color: var(--primary);
+    }
+
+    .explanation-box {
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      background: #f0f9ff;
+      border-left: 4px solid #0284c7;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      color: #0c4a6e;
+    }
+
+    .quiz-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-top: 1.15rem;
+    }
+
+    .score-banner {
+      text-align: center;
+      padding: 1rem;
+      background: #f8fafc;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 1rem;
+    }
+    .score-big { font-size: 2.3rem; font-weight: 800; color: var(--primary); }
+    .score-sub { font-size: 0.9rem; color: var(--muted); }
+
+    .review-item {
+      border-bottom: 1px solid var(--border);
+      padding: 0.85rem 0;
+    }
+    .review-item:last-child { border-bottom: none; }
+
+    .hidden { display: none !important; }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>🏛️ OrdenanzaCordoba — Aula de Repaso</h1>
+        <p id="meta-info">Cargando banco de preguntas...</p>
+      </div>
+      <a class="tg-link" href="https://t.me/ordenayuncordoba_bot" target="_blank" rel="noopener">
+        📲 Bot @ordenayuncordoba_bot
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- PANTALLA DE INICIO / CONFIGURACIÓN -->
+    <section id="screen-home" class="card">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="num" id="stat-total-bank">-</div>
+          <div class="lbl">Preguntas en banco</div>
+        </div>
+        <div class="stat-box">
+          <div class="num" id="stat-local-ok">0</div>
+          <div class="lbl">Tus aciertos (navegador)</div>
+        </div>
+        <div class="stat-box">
+          <div class="num" id="stat-local-fails">0</div>
+          <div class="lbl">Fallos pendientes</div>
+        </div>
+      </div>
+
+      <label for="select-tema">📚 Selecciona el Tema a repasar:</label>
+      <select id="select-tema"></select>
+
+      <label>🎯 Modo de entrenamiento:</label>
+      <div class="mode-grid">
+        <button type="button" class="mode-btn active" data-mode="estudio">
+          <strong>📖 Estudio Inmediato</strong>
+          <span>Ves si aciertas y la explicación jurídica al instante.</span>
+        </button>
+        <button type="button" class="mode-btn" data-mode="simulacro">
+          <strong>⏱️ Simulacro Oficial</strong>
+          <span>Cronómetro y puntuación real (+1 / -0,25) corregida al final.</span>
+        </button>
+        <button type="button" class="mode-btn" data-mode="fallos">
+          <strong>🔄 Repasar Mis Fallos</strong>
+          <span>Solo las preguntas que hayas fallado en este dispositivo.</span>
+        </button>
+      </div>
+
+      <label>🔢 Número de preguntas:</label>
+      <div class="qty-row">
+        <button type="button" class="qty-pill" data-qty="10">10</button>
+        <button type="button" class="qty-pill active" data-qty="20">20</button>
+        <button type="button" class="qty-pill" data-qty="50">50</button>
+        <button type="button" class="qty-pill" data-qty="all">Todas</button>
+      </div>
+
+      <button type="button" id="btn-start" class="btn-primary">🚀 Comenzar Test</button>
+    </section>
+
+    <!-- PANTALLA DEL CUESTIONARIO -->
+    <section id="screen-quiz" class="card hidden">
+      <div class="quiz-top">
+        <span id="quiz-counter">Pregunta 1 de 20</span>
+        <span id="quiz-timer" class="timer-badge hidden">60:00</span>
+        <button type="button" id="btn-quit" class="btn-secondary" style="padding: 0.3rem 0.65rem; font-size: 0.8rem;">Salir</button>
+      </div>
+      <div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
+
+      <div id="quiz-tag" class="tag-tema"></div>
+      <div id="quiz-question" class="question-text"></div>
+      <div id="quiz-options" class="options-list"></div>
+      <div id="quiz-explanation" class="explanation-box hidden"></div>
+
+      <div class="quiz-actions">
+        <button type="button" id="btn-skip" class="btn-secondary">Dejar en blanco</button>
+        <button type="button" id="btn-next" class="btn-primary hidden" style="width: auto; padding: 0.65rem 1.35rem;">Siguiente ➡️</button>
+      </div>
+    </section>
+
+    <!-- PANTALLA DE RESULTADOS -->
+    <section id="screen-results" class="card hidden">
+      <div class="score-banner">
+        <div class="score-big" id="res-nota">0,00 / 10</div>
+        <div class="score-sub" id="res-resumen"></div>
+      </div>
+
+      <div style="display: flex; gap: 0.65rem; flex-wrap: wrap; margin-bottom: 1rem;">
+        <button type="button" id="btn-restart" class="btn-primary" style="flex: 1;">🏠 Volver al Menú</button>
+        <button type="button" id="btn-retry-fails" class="btn-secondary hidden" style="flex: 1;">🔄 Repasar fallos de este test</button>
+      </div>
+
+      <h3 style="font-size: 1rem; color: var(--primary); margin-bottom: 0.5rem;">📋 Revisión de respuestas:</h3>
+      <div id="res-review"></div>
+    </section>
+  </main>
+
+  <footer>
+    Proyecto creado por <strong>Pako García</strong> · Banco sincronizado automáticamente con <code>@ordenayuncordoba_bot</code> · Sin registro ni cookies.
+  </footer>
+
+  <script>
+    const LS_FAILS = "ordenanza_fallos_ids_v1";
+    const LS_OK_COUNT = "ordenanza_aciertos_count_v1";
+
+    let bankData = null;
+    let selectedMode = "estudio";
+    let selectedQty = 20;
+
+    let currentQuestions = [];
+    let currentIndex = 0;
+    let answers = [];
+    let timerInterval = null;
+    let secondsLeft = 3600;
+
+    function getStoredFails() {
+      try {
+        return JSON.parse(localStorage.getItem(LS_FAILS) || "[]");
+      } catch {
+        return [];
+      }
+    }
+
+    function setStoredFails(ids) {
+      localStorage.setItem(LS_FAILS, JSON.stringify([...new Set(ids)]));
+    }
+
+    function getOkCount() {
+      return parseInt(localStorage.getItem(LS_OK_COUNT) || "0", 10) || 0;
+    }
+
+    function refreshHomeStats() {
+      document.getElementById("stat-total-bank").textContent = bankData ? bankData.total_preguntas : "-";
+      document.getElementById("stat-local-ok").textContent = getOkCount();
+      document.getElementById("stat-local-fails").textContent = getStoredFails().length;
+    }
+
+    function shuffleArray(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function shuffleQuestionOptions(q) {
+      const correctText = q.opciones[q.indice_correcta];
+      const shuffledOps = shuffleArray(q.opciones);
+      return {
+        ...q,
+        opciones: shuffledOps,
+        indice_correcta: shuffledOps.indexOf(correctText)
+      };
+    }
+
+    async function init() {
+      try {
+        const resp = await fetch("preguntas.json?v=" + Date.now());
+        bankData = await resp.json();
+        document.getElementById("meta-info").textContent =
+          `${bankData.total_preguntas} preguntas oficiales · Actualizado ${bankData.actualizado_utc}`;
+
+        const sel = document.getElementById("select-tema");
+        sel.innerHTML = `<option value="__ALL__">🌐 Todos los temas mezclados (${bankData.total_preguntas} preguntas)</option>`;
+        bankData.temas.forEach(t => {
+          const opt = document.createElement("option");
+          opt.value = t.nombre;
+          opt.textContent = `${t.nombre} (${t.total})`;
+          sel.appendChild(opt);
+        });
+        refreshHomeStats();
+      } catch (e) {
+        document.getElementById("meta-info").textContent = "Error cargando preguntas.json";
+      }
+    }
+
+    document.querySelectorAll(".mode-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".mode-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        selectedMode = btn.dataset.mode;
+      });
+    });
+
+    document.querySelectorAll(".qty-pill").forEach(pill => {
+      pill.addEventListener("click", () => {
+        document.querySelectorAll(".qty-pill").forEach(p => p.classList.remove("active"));
+        pill.classList.add("active");
+        selectedQty = pill.dataset.qty === "all" ? "all" : parseInt(pill.dataset.qty, 10);
+      });
+    });
+
+    document.getElementById("btn-start").addEventListener("click", () => {
+      if (!bankData || !bankData.preguntas.length) return;
+      const tema = document.getElementById("select-tema").value;
+      let pool = bankData.preguntas;
+
+      if (tema !== "__ALL__") {
+        pool = pool.filter(q => q.tema === tema);
+      }
+
+      if (selectedMode === "fallos") {
+        const failIds = new Set(getStoredFails());
+        pool = pool.filter(q => failIds.has(q.id));
+        if (!pool.length) {
+          alert("¡No tienes fallos pendientes en este filtro! Elige Estudio o Simulacro.");
+          return;
+        }
+      }
+
+      pool = shuffleArray(pool);
+      const limit = selectedQty === "all" ? pool.length : Math.min(selectedQty, pool.length);
+      currentQuestions = pool.slice(0, limit).map(shuffleQuestionOptions);
+      currentIndex = 0;
+      answers = new Array(currentQuestions.length).fill(null);
+
+      document.getElementById("screen-home").classList.add("hidden");
+      document.getElementById("screen-results").classList.add("hidden");
+      document.getElementById("screen-quiz").classList.remove("hidden");
+
+      clearInterval(timerInterval);
+      const timerEl = document.getElementById("quiz-timer");
+      if (selectedMode === "simulacro") {
+        secondsLeft = Math.max(60, currentQuestions.length * 72);
+        timerEl.classList.remove("hidden");
+        updateTimerUI();
+        timerInterval = setInterval(() => {
+          secondsLeft--;
+          updateTimerUI();
+          if (secondsLeft <= 0) {
+            clearInterval(timerInterval);
+            finishQuiz();
+          }
+        }, 1000);
+      } else {
+        timerEl.classList.add("hidden");
+      }
+
+      renderQuestion();
+    });
+
+    function updateTimerUI() {
+      const m = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
+      const s = String(secondsLeft % 60).padStart(2, "0");
+      document.getElementById("quiz-timer").textContent = `⏱️ ${m}:${s}`;
+    }
+
+    function renderQuestion() {
+      const q = currentQuestions[currentIndex];
+      const total = currentQuestions.length;
+      document.getElementById("quiz-counter").textContent = `Pregunta ${currentIndex + 1} de ${total}`;
+      document.getElementById("progress-fill").style.width = `${((currentIndex + 1) / total) * 100}%`;
+      document.getElementById("quiz-tag").textContent = `${q.tema} · ${q.articulo}`;
+      document.getElementById("quiz-question").textContent = q.pregunta;
+
+      const explEl = document.getElementById("quiz-explanation");
+      explEl.classList.add("hidden");
+      explEl.textContent = "";
+
+      const nextBtn = document.getElementById("btn-next");
+      const skipBtn = document.getElementById("btn-skip");
+      nextBtn.classList.add("hidden");
+      skipBtn.classList.remove("hidden");
+      nextBtn.textContent = currentIndex === total - 1 ? "Ver Resultado 🏁" : "Siguiente ➡️";
+
+      const optsContainer = document.getElementById("quiz-options");
+      optsContainer.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+
+      q.opciones.forEach((opText, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "option-btn";
+        btn.innerHTML = `<span class="opt-letter">${letters[idx]})</span><span>${opText}</span>`;
+        btn.addEventListener("click", () => handleAnswer(idx));
+        optsContainer.appendChild(btn);
+      });
+    }
+
+    function handleAnswer(chosenIdx) {
+      if (answers[currentIndex] !== null && selectedMode === "estudio") return;
+      answers[currentIndex] = chosenIdx;
+      const q = currentQuestions[currentIndex];
+      const buttons = document.querySelectorAll("#quiz-options .option-btn");
+
+      let fails = getStoredFails();
+      if (chosenIdx === q.indice_correcta) {
+        fails = fails.filter(id => id !== q.id);
+        localStorage.setItem(LS_OK_COUNT, String(getOkCount() + 1));
+      } else if (chosenIdx !== -1) {
+        fails.push(q.id);
+      }
+      setStoredFails(fails);
+
+      if (selectedMode === "simulacro") {
+        buttons.forEach((b, idx) => {
+          b.classList.toggle("selected", idx === chosenIdx);
+        });
+        goNextOrFinish();
+        return;
+      }
+
+      // Modo Estudio o Repaso de Fallos: corrección instantánea
+      buttons.forEach((b, idx) => {
+        b.disabled = true;
+        if (idx === q.indice_correcta) b.classList.add("correct");
+        else if (idx === chosenIdx) b.classList.add("wrong");
+      });
+
+      const explEl = document.getElementById("quiz-explanation");
+      explEl.textContent = `💡 ${q.explicacion}`;
+      explEl.classList.remove("hidden");
+      document.getElementById("btn-skip").classList.add("hidden");
+      document.getElementById("btn-next").classList.remove("hidden");
+    }
+
+    function goNextOrFinish() {
+      if (currentIndex < currentQuestions.length - 1) {
+        currentIndex++;
+        renderQuestion();
+      } else {
+        finishQuiz();
+      }
+    }
+
+    document.getElementById("btn-next").addEventListener("click", goNextOrFinish);
+    document.getElementById("btn-skip").addEventListener("click", () => {
+      answers[currentIndex] = -1;
+      goNextOrFinish();
+    });
+
+    document.getElementById("btn-quit").addEventListener("click", () => {
+      clearInterval(timerInterval);
+      document.getElementById("screen-quiz").classList.add("hidden");
+      document.getElementById("screen-home").classList.remove("hidden");
+      refreshHomeStats();
+    });
+
+    function finishQuiz() {
+      clearInterval(timerInterval);
+      document.getElementById("screen-quiz").classList.add("hidden");
+      document.getElementById("screen-results").classList.remove("hidden");
+
+      let ok = 0, wrong = 0, blank = 0;
+      const letters = ["A", "B", "C", "D"];
+      const reviewEl = document.getElementById("res-review");
+      reviewEl.innerHTML = "";
+      const failedInSession = [];
+
+      currentQuestions.forEach((q, i) => {
+        const ans = answers[i];
+        let badge = "";
+        if (ans === null || ans === -1) {
+          blank++;
+          badge = "⚪ En blanco";
+        } else if (ans === q.indice_correcta) {
+          ok++;
+          badge = "✅ Correcta";
+        } else {
+          wrong++;
+          badge = `❌ Fallo (marcaste ${letters[ans]})`;
+          failedInSession.push(q);
+        }
+
+        const item = document.createElement("div");
+        item.className = "review-item";
+
+        const metaDiv = document.createElement("div");
+        metaDiv.style.cssText = "font-size:0.8rem; color:#64748b; font-weight:700;";
+        metaDiv.textContent = `${i + 1}. ${q.tema} · ${q.articulo} — ${badge}`;
+
+        const qDiv = document.createElement("div");
+        qDiv.style.cssText = "font-weight:600; margin:0.25rem 0;";
+        qDiv.textContent = q.pregunta;
+
+        const ansDiv = document.createElement("div");
+        ansDiv.style.cssText = "font-size:0.88rem; color:#15803d; font-weight:600;";
+        ansDiv.textContent = `Correcta: ${letters[q.indice_correcta]}) ${q.opciones[q.indice_correcta]}`;
+
+        const explDiv = document.createElement("div");
+        explDiv.style.cssText = "font-size:0.84rem; color:#0c4a6e; margin-top:0.2rem;";
+        explDiv.textContent = `💡 ${q.explicacion}`;
+
+        item.append(metaDiv, qDiv, ansDiv, explDiv);
+        reviewEl.appendChild(item);
+      });
+
+      const rawScore = Math.max(0, ok - 0.25 * wrong);
+      const nota10 = ((rawScore / currentQuestions.length) * 10).toFixed(2).replace(".", ",");
+      document.getElementById("res-nota").textContent = `${nota10} / 10`;
+      document.getElementById("res-resumen").textContent =
+        `✅ ${ok} aciertos · ❌ ${wrong} fallos (-${(wrong * 0.25).toFixed(2)} pts) · ⚪ ${blank} en blanco`;
+
+      const retryBtn = document.getElementById("btn-retry-fails");
+      if (failedInSession.length > 0) {
+        retryBtn.classList.remove("hidden");
+        retryBtn.onclick = () => {
+          currentQuestions = failedInSession.map(shuffleQuestionOptions);
+          currentIndex = 0;
+          answers = new Array(currentQuestions.length).fill(null);
+          selectedMode = "estudio";
+          document.getElementById("screen-results").classList.add("hidden");
+          document.getElementById("screen-quiz").classList.remove("hidden");
+          document.getElementById("quiz-timer").classList.add("hidden");
+          renderQuestion();
+        };
+      } else {
+        retryBtn.classList.add("hidden");
+      }
+
+      refreshHomeStats();
+    }
+
+    document.getElementById("btn-restart").addEventListener("click", () => {
+      document.getElementById("screen-results").classList.add("hidden");
+      document.getElementById("screen-home").classList.remove("hidden");
+      refreshHomeStats();
+    });
+
+    init();
+  </script>
+</body>
+</html>

@@ -32,15 +32,18 @@ jobs:
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
         run: python 2_generar_test.py
 
+      - name: Exportar banco de preguntas para GitHub Pages
+        run: python 6_exportar_web.py
+
       - name: Ejecutar auditoria de seguridad de BD y usuarios
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python 5_auditoria_seguridad.py
 
-      - name: Guardar progreso de temario.db en el repositorio
+      - name: Guardar progreso de temario.db y web en el repositorio
         run: |
           git config user.name "pakogarcia"
           git config user.email "pako.garcia.tutor@gmail.com"
-          git add temario.db
-          git diff --staged --quiet || git commit -m "chore: actualizar contador veces_usado en temario.db"
+          git add temario.db docs/preguntas.json
+          git diff --staged --quiet || git commit -m "chore: actualizar contador veces_usado en temario.db y web"
           git push

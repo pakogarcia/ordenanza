@@ -1,7 +1,7 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-08 18:19 UTC",
+  "actualizado_utc": "2026-12-08 18:32 UTC",
   "total_preguntas": 407,
   "temas": [
     {
@@ -306,21 +306,6 @@
       "explicacion": "Conforme al artículo 53 de la Ley Orgánica 3/2007, dichas ausencias tendrán la consideración de justificadas."
     },
     {
-      "id": 405,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 148",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 148 de la Constitución Española, ¿cuál de las siguientes materias puede ser asumida como competencia por las Comunidades Autónomas?",
-      "opciones": [
-        "La legislación mercantil, penal y procesal.",
-        "La legislación sobre propiedad intelectual e industrial.",
-        "Las relaciones exteriores y la defensa nacional.",
-        "Ordenación del territorio, urbanismo y vivienda."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Según el artículo 148.1.3.ª de la Constitución Española, las Comunidades Autónomas pueden asumir competencias en ordenación del territorio, urbanismo y vivienda."
-    },
-    {
       "id": 404,
       "tema": "Tema - 12 - máquinas - papel",
       "articulo": "Fragmento 5",
@@ -546,21 +531,6 @@
       "explicacion": "Conforme al artículo 60 de la Ley Orgánica 3/2007 de Igualdad, se reserva al menos un 40% de las plazas para empleadas públicas."
     },
     {
-      "id": 389,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 22",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 22 de la Ley Orgánica 3/2007 de Igualdad, ¿qué podrán establecer las corporaciones locales para avanzar hacia un reparto equitativo de los tiempos?",
-      "opciones": [
-        "Planes estatales de conciliación y empleo obligatorio.",
-        "Programas de subvenciones para guarderías públicas.",
-        "Comisiones autonómicas de control horario laboral.",
-        "Planes Municipales de organización del tiempo de la ciudad."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Conforme al artículo 22 de la Ley Orgánica 3/2007 de Igualdad, las corporaciones locales podrán establecer Planes Municipales de organización del tiempo."
-    },
-    {
       "id": 388,
       "tema": "Tema2 - Ley - 7 - 1985",
       "articulo": "Artículo 133",
@@ -711,21 +681,6 @@
       "explicacion": "Conforme al artículo 12 del Convenio Colectivo del Ayuntamiento de Córdoba, la R.P.T. es el instrumento técnico para ordenar los efectivos de personal."
     },
     {
-      "id": 378,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 18",
-      "modalidad": "directa",
-      "pregunta": "[Caso práctico] Según el art. 25 ter de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe ser la formación del personal encargado de la atención a las víctimas de violencia de género?",
-      "opciones": [
-        "Esporádica y centrada solo en trámites fiscales.",
-        "Permanente, especializada y con carácter obligatorio.",
-        "Opcional y orientada exclusivamente a superiores.",
-        "Voluntaria y generalista para todo el personal."
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Conforme al art. 25 ter de la Ley Orgánica 3/2007 de Igualdad, se imparte formación permanente y especializada, con carácter obligatorio, al personal de atención a víctimas."
-    },
-    {
       "id": 377,
       "tema": "Tema2 - Ley - 7 - 1985",
       "articulo": "Artículo 135",
@@ -784,21 +739,6 @@
       ],
       "indice_correcta": 3,
       "explicacion": "El Consejo de Ministros determina los contratos obligados a incluir medidas de igualdad, según el art. 34 de la Ley Orgánica 3/2007."
-    },
-    {
-      "id": 373,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 35",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 35 de el RD 2568/1986 (ROF), ¿cuál de los siguientes es considerado un órgano necesario del Ayuntamiento?",
-      "opciones": [
-        "La Comisión de Gobierno",
-        "El Consejo Social de la Ciudad",
-        "Los concejales delegados",
-        "Los Tenientes de Alcalde"
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Los Tenientes de Alcalde son órganos necesarios del Ayuntamiento según el artículo 35 de el RD 2568/1986 (ROF)."
     },
     {
       "id": 372,
@@ -1056,21 +996,6 @@
       "explicacion": "Según el art. 24 de la Ley Orgánica 1/2004, la funcionaria víctima de violencia de género tiene derecho a la reducción o reordenación de su tiempo de trabajo."
     },
     {
-      "id": 355,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 13",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 13 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es el plazo improrrogable para la ejecución de la oferta de empleo público?",
-      "opciones": [
-        "Tres años",
-        "Cuatro años",
-        "Dos años",
-        "Un año"
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Conforme al artículo 13 del Convenio Colectivo del Ayuntamiento de Córdoba, la ejecución de la oferta de empleo público debe desarrollarse en el plazo improrrogable de tres años."
-    },
-    {
       "id": 354,
       "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
       "articulo": "Artículo 27",
@@ -1309,21 +1234,6 @@
       ],
       "indice_correcta": 1,
       "explicacion": "Según el artículo 85 del TREBEP, una de las situaciones administrativas de los funcionarios de carrera es el servicio activo."
-    },
-    {
-      "id": 338,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 52",
-      "modalidad": "repaso",
-      "pregunta": "Según el Artículo 52 de la Constitución Española, ¿cómo deben ser la estructura interna y el funcionamiento de las organizaciones profesionales?",
-      "opciones": [
-        "Asamblearios y obligatorios.",
-        "Democráticos.",
-        "Jerárquicos y centralizados.",
-        "Regulados por el Gobierno."
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Según el Artículo 52 de la Constitución Española, la estructura interna y el funcionamiento de las organizaciones profesionales deberán ser democráticos."
     },
     {
       "id": 337,
@@ -2076,6 +1986,21 @@
       "explicacion": "Según el artículo 8 de el Convenio Colectivo del Ayuntamiento de Córdoba, la jornada de trabajo sí es materia objeto de negociación."
     },
     {
+      "id": 286,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 13",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 13 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es el plazo improrrogable para la ejecución de la oferta de empleo público?",
+      "opciones": [
+        "Tres años",
+        "Un año",
+        "Cuatro años",
+        "Dos años"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 13 del Convenio Colectivo del Ayuntamiento de Córdoba, la ejecución de la OPE debe desarrollarse en el plazo improrrogable de tres años."
+    },
+    {
       "id": 285,
       "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
       "articulo": "Artículo 32 bis",
@@ -2451,6 +2376,21 @@
       "explicacion": "Según la normativa administrativa sobre notificaciones, el rechazo o la falta de acceso no detienen el procedimiento administrativo."
     },
     {
+      "id": 260,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 52",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 52 de la Constitución Española, ¿cómo deben ser la estructura interna y el funcionamiento de las organizaciones profesionales?",
+      "opciones": [
+        "Jerárquicos y descentralizados.",
+        "De carácter puramente mercantil.",
+        "Bipartitos y paritarios.",
+        "Democráticos."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 52 de la Constitución Española, su estructura interna y funcionamiento deberán ser democráticos."
+    },
+    {
       "id": 259,
       "tema": "Tema4 - TREBEP",
       "articulo": "Artículo 53",
@@ -2569,6 +2509,21 @@
       ],
       "indice_correcta": 1,
       "explicacion": "Conforme al artículo 56 de la Ley Orgánica 3/2007 de Igualdad, se reconocerá un permiso de paternidad para facilitar la conciliación."
+    },
+    {
+      "id": 251,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 148",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 148 de la Constitución Española, ¿cuál de las siguientes materias puede ser asumida como competencia por las Comunidades Autónomas?",
+      "opciones": [
+        "Las relaciones exteriores y defensa.",
+        "La legislación mercantil y civil.",
+        "La legislación penal y penitenciaria.",
+        "La ordenación del territorio, urbanismo y vivienda."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 148 de la Constitución Española establece que las Comunidades Autónomas podrán asumir competencias en ordenación del territorio, urbanismo y vivienda."
     },
     {
       "id": 250,
@@ -2811,6 +2766,21 @@
       "explicacion": "El artículo 28 bis de la Ley Orgánica 1/2004 establece que las víctimas de violencia de género tienen derecho a la reparación integral."
     },
     {
+      "id": 234,
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 35",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 35 de el RD 2568/1986 (ROF), ¿cuál de los siguientes es considerado un órgano necesario del Ayuntamiento?",
+      "opciones": [
+        "Los Tenientes de Alcalde",
+        "Los Consejos de Distrito",
+        "El Consejo Social de la Ciudad",
+        "La Comisión de Gobierno"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 35 de el RD 2568/1986 (ROF), los Tenientes de Alcalde son órganos necesarios del Ayuntamiento."
+    },
+    {
       "id": 233,
       "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
       "articulo": "Artículo 33",
@@ -2989,6 +2959,21 @@
       ],
       "indice_correcta": 0,
       "explicacion": "Según el art. 32 de la Ley 12/2007 de Igualdad de Andalucía, los planes de igualdad se elaborarán cada cuatro años."
+    },
+    {
+      "id": 221,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 22",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 22 de la Ley Orgánica 3/2007 de Igualdad, ¿qué podrán establecer las corporaciones locales para avanzar hacia un reparto equitativo de los tiempos?",
+      "opciones": [
+        "Planes Municipales de organización del tiempo de la ciudad.",
+        "Protocolos de cierre anticipado de oficinas.",
+        "Comisiones de estudio de horarios laborales.",
+        "Un registro municipal de conciliación familiar."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 22 de la Ley Orgánica 3/2007 de Igualdad, las corporaciones locales podrán establecer Planes Municipales de organización del tiempo."
     },
     {
       "id": 220,
@@ -4041,21 +4026,6 @@
       "explicacion": "Conforme al artículo 35 de la Ley Orgánica 3/2007 de Igualdad, se determinan en los planes estratégicos de subvenciones."
     },
     {
-      "id": 150,
-      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "articulo": "Artículo 17",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 56 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se consideran las faltas de asistencia de las empleadas públicas causadas por violencia de género?",
-      "opciones": [
-        "Como faltas injustificadas sujetas a expediente.",
-        "Como permisos retribuidos de carácter obligatorio.",
-        "Como días de asuntos propios acumulables.",
-        "Como faltas justificadas según los servicios sociales o de salud."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Conforme al art. 56 de la Ley Orgánica 3/2007 de Igualdad, dichas faltas se consideran justificadas según los servicios sociales o de salud."
-    },
-    {
       "id": 149,
       "tema": "Tema4 - TREBEP",
       "articulo": "Artículo 96",
@@ -4174,21 +4144,6 @@
       ],
       "indice_correcta": 0,
       "explicacion": "Según el artículo 41 de la Ley Orgánica 3/2007 de Igualdad, corresponde a los municipios colaborar con la Junta de Andalucía en la atención e información."
-    },
-    {
-      "id": 141,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 30",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 30 de la Constitución Española, ¿qué derecho y deber tienen los españoles respecto a España?",
-      "opciones": [
-        "El derecho de exención total ante cualquier catástrofe.",
-        "El derecho y el deber de defender a España.",
-        "El derecho de exigir un servicio civil obligatorio.",
-        "El deber exclusivo de realizar el servicio militar obligatorio."
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Según el artículo 30 de la Constitución Española, los españoles tienen el derecho y el deber de defender a España."
     },
     {
       "id": 140,
@@ -4324,21 +4279,6 @@
       ],
       "indice_correcta": 1,
       "explicacion": "Conforme al artículo 6 del TREBEP, las Cortes Generales y las asambleas de las CCAA aprueban las leyes de Función Pública."
-    },
-    {
-      "id": 131,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 151",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 21 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿a quién corresponde el nombramiento de los Tenientes de Alcalde?",
-      "opciones": [
-        "Al Pleno del Ayuntamiento.",
-        "A la mesa de edad corporativa.",
-        "A la Junta de Gobierno Local.",
-        "Al Alcalde."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Conforme al artículo 21 de la Ley 7/1985 (LBRL), corresponde asimismo al Alcalde el nombramiento de los Tenientes de Alcalde."
     },
     {
       "id": 130,
@@ -4656,21 +4596,6 @@
       "explicacion": "El Presidente de la Diputación de Barcelona tiene tratamiento de Excelencia según el art. 34 del RD 2568/1986 (ROF)."
     },
     {
-      "id": 109,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 41",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 17 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿en qué plazo debe ser convocada la Mesa de Contratación y Empleo a instancias de parte?",
-      "opciones": [
-        "En el plazo de 15 días",
-        "En el plazo de 10 días",
-        "En el plazo de 4 días",
-        "En el plazo de 48 horas"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el artículo 17 del Convenio Colectivo del Ayuntamiento de Córdoba, la Mesa de Contratación será convocada en el plazo de 4 días."
-    },
-    {
       "id": 108,
       "tema": "Tema3 - RD - 2568",
       "articulo": "Artículo 33",
@@ -4789,21 +4714,6 @@
       ],
       "indice_correcta": 1,
       "explicacion": "Según el art. 60.4 de la Ley Orgánica 3/2007, la elaboración de los protocolos es impulsada por la Consejería competente en la materia."
-    },
-    {
-      "id": 100,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 10",
-      "modalidad": "repaso",
-      "pregunta": "Según el Artículo 96 de el TREBEP (Estatuto Básico del Empleado Público), ¿cuál es la duración máxima prevista para la sanción de suspensión firme de funciones?",
-      "opciones": [
-        "Hasta un máximo de 10 años.",
-        "Hasta un máximo de 4 años.",
-        "Hasta un máximo de 6 años.",
-        "Hasta un máximo de 2 años."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el Artículo 96 de el TREBEP, la suspensión firme de funciones tendrá una duración máxima de 6 años."
     },
     {
       "id": 99,
@@ -5151,6 +5061,21 @@
       "explicacion": "Según el Tema 5 de atención al ciudadano, la información general se facilita a cualquier ciudadano sin necesidad de acreditar legitimación."
     },
     {
+      "id": 76,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 17",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 56 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se consideran las faltas de asistencia de las empleadas públicas causadas por violencia de género?",
+      "opciones": [
+        "Como un permiso retribuido de carácter obligatorio para la funcionaria.",
+        "Como una excedencia voluntaria automática sin derecho a reserva.",
+        "Como faltas justificadas en el tiempo y condiciones determinados por servicios sociales o de salud.",
+        "Como faltas injustificadas sujetas a expediente."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 56 de la Ley Orgánica 3/2007, tales faltas se consideran justificadas según los servicios sociales o de salud."
+    },
+    {
       "id": 75,
       "tema": "Tema4 - TREBEP",
       "articulo": "Artículo 55",
@@ -5241,6 +5166,21 @@
       "explicacion": "Según el art. 59 de la Ley Orgánica 3/2007, las Administraciones públicas de Andalucía establecerán redes de intercambio y colaboración."
     },
     {
+      "id": 69,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 151",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 21 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿a quién corresponde el nombramiento de los Tenientes de Alcalde?",
+      "opciones": [
+        "Al Pleno del Ayuntamiento.",
+        "Al Alcalde de la Corporación.",
+        "A la Junta de Gobierno Local.",
+        "A los concejales de la oposición."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 21.2 de la Ley 7/1985 (LBRL), corresponde al Alcalde el nombramiento de los Tenientes de Alcalde."
+    },
+    {
       "id": 68,
       "tema": "Tema - 12 - máquinas - papel",
       "articulo": "Fragmento 26",
@@ -5254,21 +5194,6 @@
       ],
       "indice_correcta": 2,
       "explicacion": "El artículo 26 de la Constitución Española prohíbe expresamente los Tribunales de Honor en el ámbito de la Administración civil y de las organizaciones profesionales."
-    },
-    {
-      "id": 67,
-      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "articulo": "Artículo 18",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 57 de la Ley Orgánica 3/2007 de Igualdad, ¿quién impulsará la formalización de acuerdos de coordinación y cooperación?",
-      "opciones": [
-        "El Ministerio de Hacienda y Administraciones Públicas.",
-        "La Consejería competente en materia de violencia de género.",
-        "El Defensor del Pueblo en colaboración con las Cortes.",
-        "Los Ayuntamientos a través de la Junta de Gobierno Local."
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Conforme al art. 57 de la Ley Orgánica 3/2007 de Igualdad, la Consejería competente en violencia de género impulsará los acuerdos."
     },
     {
       "id": 66,
@@ -5391,6 +5316,21 @@
       "explicacion": "Según el artículo 119 del RD 2568/1986 (ROF), las Comisiones informativas son órganos complementarios de las entidades locales."
     },
     {
+      "id": 58,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 30",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 30 de la Constitución Española, ¿qué derecho y deber tienen los españoles respecto a España?",
+      "opciones": [
+        "El derecho y el deber de defenderla.",
+        "El deber de prestar un servicio militar voluntario.",
+        "La obligación exclusiva de pagar impuestos.",
+        "La obligación de integrarse en la reserva civil."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al Artículo 30 de la Constitución Española, los españoles tienen el derecho y el deber de defender a España."
+    },
+    {
       "id": 57,
       "tema": "Tema5 - convenio - ayun",
       "articulo": "Artículo 9",
@@ -5436,6 +5376,21 @@
       "explicacion": "Conforme al artículo 20 del Convenio Colectivo del Ayuntamiento de Córdoba, quedan excluidos de indemnización los contratos por sustitución y los formativos."
     },
     {
+      "id": 54,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 41",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 17 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿en qué plazo debe ser convocada la Mesa de Contratación y Empleo a instancias de parte?",
+      "opciones": [
+        "En el plazo de 15 días.",
+        "En el plazo de 2 días.",
+        "En el plazo de 4 días.",
+        "En el plazo de 7 días."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 17 del Convenio Colectivo del Ayuntamiento de Córdoba, la Mesa será convocada en el plazo de 4 días."
+    },
+    {
       "id": 53,
       "tema": "Tema1 - Constitucion",
       "articulo": "Artículo 55",
@@ -5449,6 +5404,21 @@
       ],
       "indice_correcta": 0,
       "explicacion": "Según el artículo 6 de la Ley 7/1985 (LBRL), las entidades locales actúan con eficacia, descentralización, desconcentración y coordinación."
+    },
+    {
+      "id": 52,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 18",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 25 ter de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe ser la formación del personal encargado de la atención a las víctimas de violencia de género?",
+      "opciones": [
+        "Opcional y orientada exclusivamente a superiores.",
+        "Voluntaria y generalista para todo el personal.",
+        "Permanente, especializada y con carácter obligatorio.",
+        "Esporádica y centrada solo en trámites fiscales."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 25 ter de la Ley Orgánica 3/2007 de Igualdad, se imparte formación permanente y especializada, con carácter obligatorio, al personal de atención a víctimas."
     },
     {
       "id": 51,
@@ -5526,21 +5496,6 @@
       "explicacion": "El artículo 91 de la Ley 7/1985 de Bases del Régimen Local (LBRL) establece que los procesos de selección deben garantizar los principios de igualdad, mérito, capacidad y publicidad."
     },
     {
-      "id": 46,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 21",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 29 de la Ley Orgánica 3/2007 de Igualdad, ¿qué derecho se garantiza a los menores afectados por violencia de género tras un cambio de residencia?",
-      "opciones": [
-        "La reserva de plaza en centros concertados obligatoriamente.",
-        "El traslado automático de expediente sanitario exclusivamente.",
-        "La escolarización inmediata garantizando la confidencialidad.",
-        "Una ayuda económica directa para material escolar."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Conforme al artículo 29 de la Ley Orgánica 3/2007 de Igualdad, se garantiza la escolarización inmediata y la confidencialidad."
-    },
-    {
       "id": 45,
       "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
       "articulo": "Artículo 4",
@@ -5584,6 +5539,21 @@
       ],
       "indice_correcta": 2,
       "explicacion": "El artículo 60 de la Ley Orgánica 3/2007 de Igualdad establece que la elaboración de los protocolos será impulsada por la Consejería competente en materia de violencia de género."
+    },
+    {
+      "id": 42,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 10",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 96 de el TREBEP (Estatuto Básico del Empleado Público), ¿cuál es la duración máxima prevista para la sanción de suspensión firme de funciones?",
+      "opciones": [
+        "Diez años",
+        "Seis años",
+        "Tres años",
+        "Un año"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 96 de el TREBEP (Estatuto Básico del Empleado Público), la suspensión firme tiene una duración máxima de 6 años."
     },
     {
       "id": 41,
@@ -6021,6 +5991,21 @@
       "explicacion": "Conforme al art. 5 de la Ley 12/2007 de Igualdad de Andalucía, se potencia la presencia de la perspectiva de género en las políticas y normas."
     },
     {
+      "id": 12,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 18",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 57 de la Ley Orgánica 3/2007 de Igualdad, ¿quién impulsará la formalización de acuerdos de coordinación y cooperación?",
+      "opciones": [
+        "La Consejería competente en violencia de género.",
+        "El Defensor del Pueblo de cada Comunidad.",
+        "El Ministerio de Hacienda y Función Pública.",
+        "Los Ayuntamientos de cada municipio afectado."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 57 de la Ley Orgánica 3/2007 de Igualdad, corresponde a la Consejería competente en materia de violencia de género."
+    },
+    {
       "id": 11,
       "tema": "Tema4 - TREBEP",
       "articulo": "Artículo 54",
@@ -6049,21 +6034,6 @@
       ],
       "indice_correcta": 3,
       "explicacion": "En las relaciones con la Administración, las personas jurídicas están obligadas a relacionarse obligatoriamente por medios electrónicos en cualquier trámite."
-    },
-    {
-      "id": 9,
-      "tema": "Tema10 - Relaciones - Administración",
-      "articulo": "Fragmento 14",
-      "modalidad": "negativa",
-      "pregunta": "Según el artículo 94 de la Ley 7/1985 (LBRL), ¿cómo se fija en cómputo anual la jornada de trabajo de los funcionarios locales?",
-      "opciones": [
-        "La que determine libremente cada Alcalde mediante un decreto de alcaldía.",
-        "La establecida por los sindicatos con representación en la mesa sectorial.",
-        "La fijada anualmente por el Pleno de cada Corporación Local en sesión ordinaria.",
-        "La misma que se fije para los funcionarios de la Administración Civil del Estado."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Según el art. 94 de la Ley 7/1985 (LBRL), la jornada anual de los funcionarios locales es la misma fijada para la Administración Civil del Estado."
     },
     {
       "id": 8,
@@ -6139,6 +6109,36 @@
       ],
       "indice_correcta": 0,
       "explicacion": "Conforme al art. 90 de la LBRL, la plantilla comprende todos los puestos reservados a funcionarios, personal laboral y eventual, no solo los eventuales."
+    },
+    {
+      "id": 3,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 14",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 94 de la Ley 7/1985 (LBRL), ¿cómo se fija en cómputo anual la jornada de trabajo de los funcionarios locales?",
+      "opciones": [
+        "La misma que se fije para los funcionarios de la Administración Civil del Estado.",
+        "La que determine libremente cada Alcalde mediante un decreto de alcaldía.",
+        "La fijada anualmente por el Pleno de cada Corporación Local en sesión ordinaria.",
+        "La establecida por los sindicatos con representación en la mesa sectorial."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 94 de la Ley 7/1985 (LBRL), la jornada anual de los funcionarios locales es la misma fijada para la Administración Civil del Estado."
+    },
+    {
+      "id": 2,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 21",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 29 de la Ley Orgánica 3/2007 de Igualdad, ¿qué derecho se garantiza a los menores afectados por violencia de género tras un cambio de residencia?",
+      "opciones": [
+        "El acceso prioritario a becas de comedor y actividades extraescolares.",
+        "La escolarización inmediata y la confidencialidad de su situación.",
+        "La gratuidad de todos los materiales escolares y del transporte.",
+        "Una ayuda económica directa tramitada por la Junta de Andalucía."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 29 de la Ley Orgánica 3/2007 de Igualdad, se garantiza la escolarización inmediata y la confidencialidad."
     },
     {
       "id": 1,

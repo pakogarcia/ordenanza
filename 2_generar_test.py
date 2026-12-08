@@ -1141,9 +1141,18 @@ def guardar_en_banco_preguntas(
     test: PreguntaTest,
     db_path: str = DB_PATH,
 ) -> int:
-    """Guarda una pregunta generada en la caché `banco_preguntas` y devuelve su ID."""
+    """Guarda una pregunta generada en `banco_preguntas` evitando duplicados por enunciado."""
+    preg_limpia = re.sub(r"^(?:🔄\s*)?(?:\[Repaso\]\s*)?", "", test.pregunta).strip()
     with sqlite3.connect(db_path) as conn:
         cursor = conn.cursor()
+        cursor.execute(
+            "SELECT id FROM banco_preguntas WHERE LOWER(TRIM(pregunta)) = LOWER(?) LIMIT 1",
+            (preg_limpia,),
+        )
+        existente = cursor.fetchone()
+        if existente:
+            return int(existente[0])
+
         cursor.execute(
             """
             INSERT INTO banco_preguntas
@@ -1153,7 +1162,7 @@ def guardar_en_banco_preguntas(
             (
                 fragmento_id,
                 modalidad,
-                test.pregunta,
+                preg_limpia,
                 json.dumps(test.opciones, ensure_ascii=False),
                 test.indice_correcta,
                 test.explicacion,

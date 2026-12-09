@@ -218,8 +218,9 @@ def guardar_en_sqlite_preservando_usos(
     db_path: str = DB_PATH,
 ) -> tuple[int, int]:
     """
-    Guarda o actualiza los fragmentos en SQLite conservando el contador `veces_usado`
-    y `fallos_pendientes` de los fragmentos que ya existían en la base de datos.
+    Actualiza `fragmentos` mediante UPSERT por `referencia` conservando intactos los `id`
+    originales, `veces_usado` y `fallos_pendientes`, para no romper nunca las referencias
+    de `banco_preguntas`, `fallos_usuario` ni `respuestas_usuarios`.
     """
     with sqlite3.connect(db_path) as conn:
         cursor = conn.cursor()
@@ -234,7 +235,6 @@ def guardar_en_sqlite_preservando_usos(
             )
             """
         )
-        # Asegurar que la columna fallos_pendientes exista en bases de datos previas
         columnas = {
             info[1] for info in cursor.execute("PRAGMA table_info(fragmentos)").fetchall()
         }
@@ -243,42 +243,48 @@ def guardar_en_sqlite_preservando_usos(
                 "ALTER TABLE fragmentos ADD COLUMN fallos_pendientes INTEGER DEFAULT 0"
             )
 
-        cursor.execute("SELECT referencia, veces_usado, fallos_pendientes FROM fragmentos")
-        usos_previos = {}
-        fallos_previos = {}
-        for ref_existente, veces, fallos in cursor.fetchall():
-            usos_previos[ref_existente] = max(usos_previos.get(ref_existente, 0), veces or 0)
-            fallos_previos[ref_existente] = max(
-                fallos_previos.get(ref_existente, 0), fallos or 0
-            )
+        cursor.execute("SELECT id, referencia FROM fragmentos")
+        existentes_por_ref: dict[str, int] = {}
+        for fid, ref_existente in cursor.fetchall():
+            if ref_existente not in existentes_por_ref:
+                existentes_por_ref[ref_existente] = fid
 
         nuevos = 0
         actualizados = 0
-        registros_finales = []
+        ids_activos: set[int] = set()
 
         for referencia, contenido in todos_los_fragmentos:
-            art_simple = (
-                referencia.split(" | ")[-1] if " | " in referencia else referencia
-            )
-            if referencia in usos_previos:
-                veces = usos_previos[referencia]
-                fallos = fallos_previos.get(referencia, 0)
-                actualizados += 1
-            elif "Tema1" in referencia and art_simple in usos_previos:
-                veces = usos_previos[art_simple]
-                fallos = fallos_previos.get(art_simple, 0)
+            if referencia in existentes_por_ref:
+                fid = existentes_por_ref[referencia]
+                cursor.execute(
+                    "UPDATE fragmentos SET contenido = ? WHERE id = ?",
+                    (contenido, fid),
+                )
+                ids_activos.add(fid)
                 actualizados += 1
             else:
-                veces = 0
-                fallos = 0
+                cursor.execute(
+                    "INSERT INTO fragmentos (referencia, contenido, veces_usado, fallos_pendientes) VALUES (?, ?, 0, 0)",
+                    (referencia, contenido),
+                )
+                ids_activos.add(int(cursor.lastrowid))
                 nuevos += 1
-            registros_finales.append((referencia, contenido, veces, fallos))
 
-        cursor.execute("DELETE FROM fragmentos")
-        cursor.executemany(
-            "INSERT INTO fragmentos (referencia, contenido, veces_usado, fallos_pendientes) VALUES (?, ?, ?, ?)",
-            registros_finales,
-        )
+        # Si algún artículo desapareció al actualizar un PDF, eliminarlo de `fragmentos` y `fallos_usuario`
+        if ids_activos:
+            placeholders = ",".join("?" for _ in ids_activos)
+            cursor.execute(
+                f"DELETE FROM fragmentos WHERE id NOT IN ({placeholders})",
+                list(ids_activos),
+            )
+            try:
+                cursor.execute(
+                    f"DELETE FROM fallos_usuario WHERE fragmento_id NOT IN ({placeholders})",
+                    list(ids_activos),
+                )
+            except sqlite3.OperationalError:
+                pass
+
         conn.commit()
 
     return nuevos, actualizados

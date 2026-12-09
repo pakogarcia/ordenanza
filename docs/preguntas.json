@@ -1,28 +1,28 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-08 19:14 UTC",
-  "total_preguntas": 418,
+  "actualizado_utc": "2026-12-09 07:48 UTC",
+  "total_preguntas": 431,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 52
-    },
-    {
-      "nombre": "Tema1 - Constitucion",
       "total": 55
     },
     {
+      "nombre": "Tema1 - Constitucion",
+      "total": 56
+    },
+    {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 20
+      "total": 21
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 73
+      "total": 75
     },
     {
       "nombre": "Tema3 - RD - 2568",
-      "total": 8
+      "total": 9
     },
     {
       "nombre": "Tema4 - TREBEP",
@@ -34,22 +34,217 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 42
+      "total": 43
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "total": 14
+      "total": 15
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 32
+      "total": 33
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 45
+      "total": 47
     }
   ],
   "preguntas": [
+    {
+      "id": 446,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 12",
+      "modalidad": "repaso",
+      "pregunta": "En materia de relaciones con la Administración pública, según las normas sobre obligaciones electrónicas, ¿cuál de los siguientes colectivos está obligado a relacionarse siempre por medios electrónicos?",
+      "opciones": [
+        "Las personas físicas en cualquier tipo de trámite administrativo.",
+        "Las personas jurídicas en cualquier trámite administrativo.",
+        "Los ciudadanos mayores de edad de forma voluntaria.",
+        "Cualquier interesado que acuda presencialmente al registro."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme a la normativa sobre procedimiento administrativo, las personas jurídicas están siempre obligadas a relacionarse por medios electrónicos."
+    },
+    {
+      "id": 445,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 33",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre uso de maquinaria de oficina, ¿cuál es el componente principal que funde la cola en las máquinas plastificadoras?",
+      "opciones": [
+        "Una resistencia eléctrica externa de contacto",
+        "Un sistema de cuchillas de corte rotativas",
+        "Un depósito de aire caliente a presión",
+        "Dos rodillos que alcanzan una alta temperatura"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al tema de maquinaria de oficina, las plastificadoras usan dos rodillos que alcanzan alta temperatura para fundir la cola."
+    },
+    {
+      "id": 444,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 28 bis",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 28 bis de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué comprende el derecho a la reparación de las víctimas?",
+      "opciones": [
+        "Únicamente una compensación económica por daños y perjuicios.",
+        "La compensación económica, recuperación integral, reparación simbólica y garantías de no repetición.",
+        "Solo las medidas necesarias para su completa recuperación física y psíquica.",
+        "Únicamente acciones de reparación simbólica y medidas de seguridad."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El art. 28 bis de la Ley Orgánica 1/2004 establece que la reparación comprende compensación económica, recuperación, reparación simbólica y garantías de no repetición."
+    },
+    {
+      "id": 443,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 1 bis",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 1 bis de la Ley Orgánica 3/2007 de Igualdad, ¿es obligatoria la interposición de denuncia para que se consideren víctimas de violencia de género y tengan sus derechos?",
+      "opciones": [
+        "No, no es necesaria la interposición de denuncia.",
+        "Sí, en todos los casos ante la autoridad policial o judicial.",
+        "Solo si se trata de violencia física y psicológica.",
+        "Únicamente cuando existan menores de edad afectados."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 1 bis de la Ley Orgánica 3/2007 de Igualdad, se consideran víctimas sin necesidad de interposición de denuncia."
+    },
+    {
+      "id": 442,
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 35",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 35 del RD 2568/1986 (ROF), ¿cuál de los siguientes es considerado un órgano necesario en el Ayuntamiento?",
+      "opciones": [
+        "La Junta de Gobierno",
+        "Los Concejales delegados",
+        "El Consejo Social de la Ciudad",
+        "El Pleno"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 35 del RD 2568/1986 (ROF), el Pleno es uno de los órganos necesarios del Ayuntamiento junto al Alcalde y los Tenientes de Alcalde."
+    },
+    {
+      "id": 441,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 29",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 29 de la Ley Orgánica 3/2007 de Igualdad, ¿quién promoverá el deporte femenino y favorecerá la efectiva apertura de las disciplinas deportivas a las mujeres?",
+      "opciones": [
+        "El Gobierno.",
+        "Las federaciones deportivas autonómicas.",
+        "Los Comités Olímpicos únicamente.",
+        "El Consejo Superior de Deportes exclusivamente."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 29.2 de la Ley Orgánica 3/2007 dispone que el Gobierno promoverá el deporte femenino y favorecerá la efectiva apertura de las disciplinas deportivas a las mujeres."
+    },
+    {
+      "id": 440,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 44",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 44 de la Constitución Española, ¿qué deben promover y tutelar los poderes públicos en relación con los ciudadanos?",
+      "opciones": [
+        "El acceso a la cultura, a la que todos tienen derecho.",
+        "La asistencia sanitaria universal y gratuita.",
+        "Un empleo público estable para todas las personas.",
+        "La gratuidad de todos los servicios educativos."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Los poderes públicos promoverán y tutelarán el acceso a la cultura, a la que todos tienen derecho, según el artículo 44 de la Constitución Española."
+    },
+    {
+      "id": 439,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 23",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre máquinas y material de oficina, ¿cómo se denominan los materiales que utilizan las fotocopias e impresoras para realizar las copias a diferencia de otros aparatos?",
+      "opciones": [
+        "Cintas de transferencia térmica",
+        "Rodillos magnéticos de impresión",
+        "Bobinas de papel térmico continuo",
+        "Cartuchos de tinta o tóner"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el tema sobre máquinas y papel, a diferencia de las fotocopias antiguas, el material utilizado para las copias se llama cartuchos de tinta o láser."
+    },
+    {
+      "id": 438,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 16",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 16 de la Ley 7/1985 (LBRL), ¿qué valor jurídico tienen las certificaciones de los datos del Padrón municipal expedidas por el Ayuntamiento?",
+      "opciones": [
+        "Un documento público y fehaciente para efectos administrativos.",
+        "Una prueba judicial exclusiva para procesos penales.",
+        "Un documento privado sin validez oficial.",
+        "Un mero borrador informativo sin valor legal."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al art. 16 de la Ley 7/1985 (LBRL), las certificaciones padronales tienen carácter de documento público y fehaciente para efectos administrativos."
+    },
+    {
+      "id": 437,
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 9",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 9 de la Ley 12/2007 de Igualdad de Andalucía, señale la afirmación INCORRECTA sobre el lenguaje no sexista e imagen pública:",
+      "opciones": [
+        "Las entidades instrumentales deben adaptar su denominación a un lenguaje no sexista.",
+        "Se debe garantizar un uso no sexista del lenguaje en las Administraciones públicas.",
+        "Las publicaciones de la Junta deben garantizar un trato inclusivo de las mujeres.",
+        "Las entidades privadas están obligadas por esta ley a cambiar su nombre oficial."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El Artículo 9 de la Ley 12/2007 de Igualdad de Andalucía obliga a las entidades instrumentales y corporaciones de derecho público, no a las entidades privadas en general."
+    },
+    {
+      "id": 436,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 39",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 39 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se denominan los servicios que deben ofrecer las Administraciones públicas para dar a conocer los derechos a las víctimas?",
+      "opciones": [
+        "Servicios de asistencia jurídica gratuita.",
+        "Servicios de inspección laboral.",
+        "Servicios de información accesibles.",
+        "Servicios de protección ciudadana."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 39 de la Ley Orgánica 3/2007 de Igualdad, las Administraciones contarán con servicios de información accesibles para las víctimas de violencia de género."
+    },
+    {
+      "id": 435,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 14",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre máquinas de oficina y reproducción en papel, ¿cuáles son los dos grandes grupos en los que se dividen las multicopistas?",
+      "opciones": [
+        "Los mimeógrafos y los facsímiles.",
+        "Las impresoras láser y las fotocopiadoras.",
+        "Los hectógrafos y los ciclostilos.",
+        "Las multicopistas digitales y offset."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el tema sobre máquinas de papel, las multicopistas se dividen en dos grupos: los hectógrafos y los ciclostilos."
+    },
+    {
+      "id": 434,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 30",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 30 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué leyes pueden establecer regímenes especiales para municipios pequeños o rurales?",
+      "opciones": [
+        "Las ordenanzas fiscales aprobadas por el Pleno municipal.",
+        "Las Leyes sobre régimen local de las Comunidades Autónomas.",
+        "Los decretos aprobados por el Gobierno central.",
+        "Las Leyes del Estado exclusivamente."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 30 de la Ley 7/1985 (LBRL), las Leyes sobre régimen local de las Comunidades Autónomas pueden establecer dichos regímenes especiales."
+    },
     {
       "id": 433,
       "tema": "Tema2 - Ley - 7 - 1985",

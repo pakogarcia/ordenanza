@@ -1,5 +1,5 @@
 ============================================================================
-  INVENTARIO DE ARTÍCULOS EN BASE DE DATOS (519 FRAGMENTOS TOTALES)
+  INVENTARIO DE ARTÍCULOS EN BASE DE DATOS (517 FRAGMENTOS TOTALES)
 ============================================================================
 
 📚 Tema - 12 - máquinas - papel -> 47 artículos (preguntados al menos 1 vez: 23)
@@ -11,7 +11,7 @@
    Fragmento 33, Fragmento 34, Fragmento 35, Fragmento 36, Fragmento 37, Fragmento 38, Fragmento 39, Fragmento 40
    Fragmento 41, Fragmento 42, Fragmento 43, Fragmento 44, Fragmento 45, Fragmento 46, Fragmento 47
 
-📚 Tema1 - Constitucion -> 77 artículos (preguntados al menos 1 vez: 62)
+📚 Tema1 - Constitucion -> 75 artículos (preguntados al menos 1 vez: 59)
 ----------------------------------------------------------------------------
    Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6, Art. 7, Art. 8
    Art. 9, Art. 10, Art. 11, Art. 12, Art. 13, Art. 14, Art. 15, Art. 16
@@ -22,7 +22,7 @@
    Art. 49, Art. 50, Art. 51, Art. 52, Art. 53, Art. 54, Art. 55, Art. 137
    Art. 138, Art. 139, Art. 140, Art. 141, Art. 142, Art. 143, Art. 144, Art. 145
    Art. 146, Art. 147, Art. 148, Art. 149, Art. 150, Art. 151, Art. 152, Art. 153
-   Art. 154, Art. 155, Art. 156, Art. 157, Art. 158
+   Art. 154, Art. 155, Art. 116
 
 📚 Tema10 - Relaciones - Administración -> 19 artículos (preguntados al menos 1 vez: 15)
 ----------------------------------------------------------------------------

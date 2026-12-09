@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-09 13:57 UTC",
-  "total_preguntas": 438,
+  "actualizado_utc": "2026-12-09 19:13 UTC",
+  "total_preguntas": 449,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 57
+      "total": 59
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 29
+      "total": 32
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -34,19 +34,19 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 49
+      "total": 51
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 21
+      "total": 22
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 36
+      "total": 38
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "total": 28
+      "total": 29
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
@@ -58,6 +58,171 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 465,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 28",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre máquinas y manejo de papel en el Ayuntamiento de Córdoba, ¿qué elementos imprescindibles componen cualquier tipo de fax?",
+      "opciones": [
+        "Un ordenador, un escáner y una línea telefónica.",
+        "Un teclado numérico y una unidad central de red.",
+        "Una fotocopiadora y un soporte de papel térmico.",
+        "Un teléfono, dos unidades, línea telefónica y papel."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al tema de máquinas y papel del Temario de Porteros/as del Ayto. de Córdoba, los elementos esenciales del fax son: teléfono/teclado, dos unidades, línea y soporte de papel."
+    },
+    {
+      "id": 464,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 31",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 31 de la Ley 31/1995 de Prevención de Riesgos Laborales, el servicio de prevención tendrá carácter:",
+      "opciones": [
+        "Temporal y limitado a la fase inicial de la empresa.",
+        "Interdisciplinario, con medios suficientes y adecuados.",
+        "Estrictamente sanitario sin participación técnica.",
+        "Unilateral y dependiente exclusivamente de la autoridad."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al art. 31 de la Ley 31/1995, el servicio de prevención tendrá carácter interdisciplinario."
+    },
+    {
+      "id": 463,
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 1",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 1 de la Ley 12/2007 para la promoción de la igualdad de género en Andalucía, ¿cuál es el objeto principal de esta ley?",
+      "opciones": [
+        "Hacer efectivo el derecho de igualdad de trato y oportunidades.",
+        "Modificar los artículos de la Constitución Española.",
+        "Crear un nuevo impuesto autonómico para fines sociales.",
+        "Regular exclusivamente el empleo público de las mujeres."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 1 de la Ley 12/2007 de Igualdad de Andalucía, su objeto es hacer efectivo el derecho de igualdad de trato y oportunidades."
+    },
+    {
+      "id": 462,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 35",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 35 de la Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres, ¿qué deben determinar las Administraciones públicas en sus planes estratégicos de subvenciones?",
+      "opciones": [
+        "La obligatoriedad de contratar solo a mujeres en las empresas.",
+        "Los ámbitos donde existan desigualdades entre mujeres y hombres.",
+        "La prohibición de conceder subvenciones a empresas privadas.",
+        "El presupuesto máximo destinado exclusivamente a asociaciones."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 35 de la Ley Orgánica 3/2007, las Administraciones determinarán los ámbitos donde exista desigualdad para valorar actuaciones de igualdad en las bases de subvenciones."
+    },
+    {
+      "id": 461,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 3",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 3 del TREBEP, ¿cómo se rige el personal funcionario de las entidades locales?",
+      "opciones": [
+        "Únicamente por la normativa interna de cada ayuntamiento.",
+        "Por la legislación estatal, autonómica y el propio TREBEP.",
+        "Por las normas dictadas por el Ministerio de Hacienda.",
+        "Exclusivamente por la legislación de la comunidad autónoma."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 3 del TREBEP, este personal se rige por la legislación estatal, autonómica y el TREBEP."
+    },
+    {
+      "id": 460,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 28",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 28 del TREBEP (Estatuto Básico del Empleado Público), ¿qué percibirán los funcionarios?",
+      "opciones": [
+        "Indemnizaciones correspondientes por razón del servicio.",
+        "Un plus de productividad mensual obligatorio.",
+        "Dietas fijas por asistencia a reuniones plenarias.",
+        "Compensaciones por transporte urbano general."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 28 del TREBEP, los funcionarios percibirán las indemnizaciones correspondientes por razón del servicio."
+    },
+    {
+      "id": 459,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 3",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Artículo 3 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿durante qué plazo puede ser denunciado el Convenio por cualquiera de las partes antes de terminar su vigencia?",
+      "opciones": [
+        "Exactamente a los dos años de su entrada en vigor.",
+        "Durante los primeros seis meses del año de su vencimiento.",
+        "En cualquier momento dentro del último mes de vigencia.",
+        "Dentro de los tres meses inmediatos anteriores a su terminación."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al Artículo 3 del Convenio Colectivo del Ayuntamiento de Córdoba, el convenio puede denunciarse dentro de los tres meses anteriores a su terminación."
+    },
+    {
+      "id": 458,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 15",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 15 de Tema11 Ley 31 - 1995, señale la afirmación INCORRECTA sobre los principios de la acción preventiva:",
+      "opciones": [
+        "Se debe anteponer siempre la protección individual a la colectiva.",
+        "Se debe adaptar el trabajo a la persona y tener en cuenta la técnica.",
+        "Hay que evitar los riesgos y evaluar los que no se puedan evitar.",
+        "Se deben dar las debidas instrucciones a los trabajadores."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 15 de la Ley 31/1995, se deben adoptar medidas que antepongan la protección colectiva a la individual."
+    },
+    {
+      "id": 457,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 5",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 5 de Tema11 Ley 31 - 1995, la elaboración de la política preventiva se llevará a cabo con la participación de:",
+      "opciones": [
+        "Unicamente los representantes sindicales de los trabajadores.",
+        "Exclusivamente el Ministerio de Trabajo y Seguridad Social.",
+        "Los empresarios y los trabajadores a través de sus organizaciones representativas.",
+        "Las corporaciones locales y las comunidades autónomas."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al Artículo 5 de Tema11 Ley 31 - 1995, la política preventiva cuenta con la participación de empresarios y trabajadores mediante sus organizaciones."
+    },
+    {
+      "id": 456,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 12",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 12 de la Ley Orgánica 3/2007 de Igualdad, ¿quién es la única persona legitimada para actuar en los litigios que versen sobre acoso sexual y acoso por razón de sexo?",
+      "opciones": [
+        "El Ministerio Fiscal únicamente.",
+        "La persona acosada exclusivamente.",
+        "Cualquier persona con interés legítimo.",
+        "Los sindicatos y representantes legales."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 12 de la Ley Orgánica 3/2007 de Igualdad establece expresamente que la persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso por razón de sexo."
+    },
+    {
+      "id": 455,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 21",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre formatos de imagen y documentos, ¿para qué uso se recomienda específicamente el formato JPG?",
+      "opciones": [
+        "Para almacenar gráficos muy grandes sin pérdida de calidad.",
+        "Para guardar imágenes en mapa de bits de Microsoft Windows.",
+        "Para compartir o mostrar imágenes por Web sin querer editarlas.",
+        "Para documentos portátiles desarrollados por Adobe Systems."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el temario sobre formatos informáticos, se usa JPG para compartir o mostrar imágenes por Web si no se van a editar."
+    },
     {
       "id": 454,
       "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",

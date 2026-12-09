@@ -1,5 +1,5 @@
 ============================================================================
-  INVENTARIO DE ARTÍCULOS EN BASE DE DATOS (511 FRAGMENTOS TOTALES)
+  INVENTARIO DE ARTÍCULOS EN BASE DE DATOS (519 FRAGMENTOS TOTALES)
 ============================================================================
 
 📚 Tema - 12 - máquinas - papel -> 47 artículos (preguntados al menos 1 vez: 23)
@@ -37,6 +37,10 @@
    Art. 18, Art. 19, Art. 20, Art. 21, Art. 22, Art. 23, Art. 24, Art. 25
    Art. 26, Art. 27, Art. 28, Art. 29, Art. 30, Art. 31, Art. 32, Art. 32 bis
    Art. 33, Art. 34, Art. 35, Art. 36, Art. 37, Art. 38, Art. 39, Art. 40
+
+📚 Tema13 - Emergencias Ayto Cordoba -> 8 artículos (preguntados al menos 1 vez: 0)
+----------------------------------------------------------------------------
+   Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6, Art. 7, Art. 8
 
 📚 Tema2 - Ley - 7 - 1985 -> 72 artículos (preguntados al menos 1 vez: 52)
 ----------------------------------------------------------------------------

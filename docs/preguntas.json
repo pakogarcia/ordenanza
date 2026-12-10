@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-10 13:58 UTC",
-  "total_preguntas": 468,
+  "actualizado_utc": "2026-12-10 19:13 UTC",
+  "total_preguntas": 479,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 62
+      "total": 63
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 57
+      "total": 58
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 35
+      "total": 39
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 96
+      "total": 98
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -34,11 +34,11 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 54
+      "total": 55
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 22
+      "total": 23
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
@@ -54,10 +54,175 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 6
+      "total": 7
     }
   ],
   "preguntas": [
+    {
+      "id": 495,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 148",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 148 de la Constitución Española, ¿cuántas materias se enumeran como competencias que podrán asumir las Comunidades Autónomas?",
+      "opciones": [
+        "20 materias.",
+        "25 materias.",
+        "22 materias.",
+        "15 materias."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 148 de la Constitución Española, las Comunidades Autónomas podrán asumir competencias en un total de 22 materias."
+    },
+    {
+      "id": 494,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 19",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario de ofimática y reprografía del Ayto. de Córdoba, ¿para qué tipo de finalidad se recomienda emplear una resolución de 300 ppp?",
+      "opciones": [
+        "Para visualización exclusiva en pantallas de ordenador y web.",
+        "Para impresión de calidad mediana o uso puramente doméstico.",
+        "Para aplicaciones multimedia que requieren baja resolución.",
+        "Para la impresión e imágenes de alta calidad en imprenta."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Temario del Ayto. de Córdoba, la resolución de 300 ppp está destinada a impresión e imágenes de alta calidad."
+    },
+    {
+      "id": 493,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 20",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 20 de Tema11 Ley 31 - 1995, ¿en qué materias debe adoptar medidas necesarias el empresario ante situaciones de emergencia?",
+      "opciones": [
+        "Seguridad vial, mantenimiento y control de accesos.",
+        "Primeros auxilios, lucha contra incendios y evacuación.",
+        "Limpieza, desinfección y seguridad informática.",
+        "Vigilancia nocturna, control de llaves y conserjería."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 20 de Tema11 Ley 31 - 1995, el empresario debe adoptar medidas de primeros auxilios, lucha contra incendios y evacuación."
+    },
+    {
+      "id": 492,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 130",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 130 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cuál de los siguientes cargos tiene la consideración de órgano superior municipal?",
+      "opciones": [
+        "El titular de la asesoría jurídica",
+        "El Secretario general del Pleno",
+        "El Alcalde",
+        "El interventor general municipal"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 130 de la Ley 7/1985 (LBRL), los órganos superiores municipales son el Alcalde y los miembros de la Junta de Gobierno Local."
+    },
+    {
+      "id": 491,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 13",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 13 de el Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es el plazo improrrogable para desarrollar la ejecución de la oferta de empleo público?",
+      "opciones": [
+        "Un plazo improrrogable de dos años.",
+        "Un plazo improrrogable de un año.",
+        "Un plazo improrrogable de cuatro años.",
+        "Un plazo improrrogable de tres años."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 13 de el Convenio Colectivo del Ayuntamiento de Córdoba, la ejecución de la oferta de empleo público debe desarrollarse en un plazo improrrogable de tres años."
+    },
+    {
+      "id": 490,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 23",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 23 de la Ley 7/1985 (LBRL), ¿cómo se integra la Junta de Gobierno Local en los Ayuntamientos?",
+      "opciones": [
+        "Por el Pleno y el conjunto de ediles corporativos.",
+        "Por el Alcalde y todos los Concejales electos.",
+        "Por el Alcalde y un tercio de los Concejales.",
+        "Por los Tenientes de Alcalde exclusivamente."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 23 de la Ley 7/1985 (LBRL), la Junta de Gobierno Local se integra por el Alcalde y un número de Concejales no superior al tercio del número legal de los mismos."
+    },
+    {
+      "id": 489,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 29",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Artículo 29 de Tema11 Ley 31 - 1995, si un ordenanza observa un riesgo grave para la seguridad en su centro de trabajo, ¿qué debe hacer?",
+      "opciones": [
+        "Intentar reparar la avería eléctrica por sus propios medios.",
+        "Informar de inmediato a su superior o al servicio de prevención.",
+        "Esperar a que finalice su turno de trabajo para avisar.",
+        "Abandonar el edificio municipal de forma indefinida."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al Artículo 29 de Tema11 Ley 31 - 1995, el trabajador debe informar de inmediato sobre cualquier situación que entrañe un riesgo."
+    },
+    {
+      "id": 488,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 34",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 34 de Tema11 Ley 31 - 1995, señale la afirmación INCORRECTA sobre los derechos de participación y representación:",
+      "opciones": [
+        "Los trabajadores participan en prevención de riesgos laborales.",
+        "Los delegados de personal defienden los intereses de los empleados.",
+        "En administraciones públicas se constituye un único comité general.",
+        "La participación se canaliza en empresas de 2 o más trabajadores."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 34 del Tema 11 (Ley 31/1995), la participación se canaliza en empresas o centros de trabajo con 6 o más trabajadores, no con 2."
+    },
+    {
+      "id": 487,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 52",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 52 de la Ley Orgánica 3/2007 de Igualdad, ¿qué medida debe adoptar la Administración de la Junta de Andalucía para facilitar la inserción laboral de mujeres víctimas de violencia de género?",
+      "opciones": [
+        "Establecer acuerdos con empresas y organizaciones sindicales.",
+        "Exigir que renuncien a su trabajo anterior para acceder a ayudas.",
+        "Prohibir la contratación de estas mujeres en el sector privado.",
+        "Limitar su acceso a la formación profesional básica."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 52 de la Ley Orgánica 3/2007 de Igualdad establece que la Administración programará formación y acuerdos con empresas y sindicatos para la inserción laboral de estas mujeres."
+    },
+    {
+      "id": 486,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 10",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 10 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿con qué autoridades colaboran las Administraciones públicas para elaborar mapas de riesgos laborales?",
+      "opciones": [
+        "Con las mutuas de accidentes.",
+        "Con los sindicatos de trabajadores.",
+        "Con las autoridades laborales.",
+        "Con las autoridades judiciales."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 10 de la Ley 31/1995, las Administraciones sanitarias colaboran con las autoridades laborales para elaborar mapas de riesgos."
+    },
+    {
+      "id": 485,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 42",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 42 del TREBEP (Estatuto Básico del Empleado Público), ¿cuál es la duración del mandato de los miembros de las Juntas de Personal y Delegados de Personal?",
+      "opciones": [
+        "Cinco años.",
+        "Cuatro años.",
+        "Tres años.",
+        "Dos años."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al Artículo 42 del TREBEP, el mandato de los miembros de las Juntas de Personal y Delegados de Personal es de cuatro años, pudiendo ser reelegidos."
+    },
     {
       "id": 484,
       "tema": "Tema - 12 - máquinas - papel",

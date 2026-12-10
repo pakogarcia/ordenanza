@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-09 19:13 UTC",
-  "total_preguntas": 449,
+  "actualizado_utc": "2026-12-10 07:47 UTC",
+  "total_preguntas": 458,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 59
+      "total": 60
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 55
+      "total": 56
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 32
+      "total": 33
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 93
+      "total": 96
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -34,7 +34,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 51
+      "total": 54
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -58,6 +58,141 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 474,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 1",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 1 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué se considera a los Municipios en la organización territorial del Estado?",
+      "opciones": [
+        "Entidades básicas y cauces de participación ciudadana.",
+        "Órganos superiores de la administración autonómica.",
+        "Entidades dependientes de las Diputaciones.",
+        "Delegaciones territoriales del Gobierno central."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 1 de la Ley 7/1985 (LBRL), los Municipios son entidades básicas de la organización territorial del Estado y cauces de participación."
+    },
+    {
+      "id": 473,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 104 bis",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 104 bis de la Ley 7/1985 (LBRL), ¿con qué periodicidad informa el Presidente de la Entidad Local al Pleno sobre el personal eventual?",
+      "opciones": [
+        "Con carácter semestral",
+        "Con carácter trimestral",
+        "Con carácter mensual",
+        "Con carácter anual"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 104 bis de la Ley 7/1985 (LBRL), el Presidente informará al Pleno con carácter trimestral."
+    },
+    {
+      "id": 472,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 25",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 25 de el TREBEP (Estatuto Básico del Empleado Público), los funcionarios interinos percibirán las retribuciones básicas correspondientes a:",
+      "opciones": [
+        "El Subgrupo o Grupo de adscripción.",
+        "La categoría máxima del cuerpo o escala.",
+        "El Grupo superior al de su nombramiento.",
+        "Un porcentaje fijo del salario mínimo."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Los funcionarios interinos perciben las retribuciones básicas del Subgrupo o Grupo de adscripción, según el artículo 25 de el TREBEP (Estatuto Básico del Empleado Público)."
+    },
+    {
+      "id": 471,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 37",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 37 de la Constitución Española, ¿qué garantiza la ley en relación con la negociación colectiva laboral?",
+      "opciones": [
+        "La negociación exclusiva por parte del Gobierno central.",
+        "La prohibición absoluta de conflictos colectivos en el empleo.",
+        "Un régimen voluntario sin vinculación jurídica para empresarios.",
+        "El derecho a la negociación colectiva y la fuerza vinculante de los convenios."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 37 de la Constitución Española, la ley garantiza el derecho a la negociación colectiva laboral y la fuerza vinculante de los convenios."
+    },
+    {
+      "id": 470,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 35",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 35 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cuántos Delegados de Prevención corresponden a un centro de trabajo que cuenta con 80 trabajadores?",
+      "opciones": [
+        "3 Delegados de Prevención",
+        "1 Delegado de Prevención",
+        "2 Delegados de Prevención",
+        "4 Delegados de Prevención"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 35 de la Ley 31/1995, en los centros de trabajo de 50 a 100 trabajadores corresponde designar 2 Delegados de Prevención."
+    },
+    {
+      "id": 469,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 41",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 41 del TREBEP, señale la afirmación INCORRECTA sobre las garantías de la función representativa del personal:",
+      "opciones": [
+        "Deben guardar sigilo profesional sobre los asuntos de carácter reservado.",
+        "Los representantes disponen de un crédito de horas mensuales retribuidas.",
+        "Tienen derecho a la audiencia en expedientes disciplinarios durante su mandato.",
+        "Pueden ser trasladados libremente por causas del ejercicio de su mandato."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 41 del TREBEP, no pueden ser trasladados ni sancionados por causas relacionadas con el ejercicio de su mandato."
+    },
+    {
+      "id": 468,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 59",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 59 de el TREBEP (Estatuto Básico del Empleado Público), ¿qué porcentaje mínimo de las vacantes se reservará en las ofertas de empleo público para personas con discapacidad?",
+      "opciones": [
+        "Un siete por ciento de las vacantes.",
+        "Un diez por ciento de las vacantes.",
+        "Un cinco por ciento de las vacantes.",
+        "Un dos por ciento de las vacantes."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al art. 59 de el TREBEP (Estatuto Básico del Empleado Público), se reserva un cupo no inferior al 7%."
+    },
+    {
+      "id": 467,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 32",
+      "modalidad": "directa",
+      "pregunta": "En relación con el manejo de las máquinas destructoras de papel en las oficinas, ¿cuál es la capacidad habitual de sus bolsas o recipientes según la materia de estudio?",
+      "opciones": [
+        "Entre 100 y 300 litros",
+        "Entre 10 y 50 litros",
+        "Entre 30 y 160 litros",
+        "Entre 50 y 200 litros"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según la normativa interna sobre uso de maquinaria de oficina, la capacidad de los recipientes de las destructoras se sitúa entre 30 y 160 litros."
+    },
+    {
+      "id": 466,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 99",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 99 de la Ley 7/1985 (LBRL), ¿cuál es el sistema normal de provisión de puestos de trabajo en las entidades locales?",
+      "opciones": [
+        "El comisionamiento de servicios",
+        "El concurso",
+        "La adscripción provisional",
+        "La libre designación"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 99 de la Ley 7/1985 (LBRL), el concurso es el sistema normal de provisión de puestos de trabajo."
+    },
     {
       "id": 465,
       "tema": "Tema - 12 - máquinas - papel",

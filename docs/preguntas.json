@@ -1,24 +1,24 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-10 07:47 UTC",
-  "total_preguntas": 458,
+  "actualizado_utc": "2026-12-10 13:58 UTC",
+  "total_preguntas": 468,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 60
+      "total": 62
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 56
+      "total": 57
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 22
+      "total": 23
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 33
+      "total": 35
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 38
+      "total": 40
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -50,14 +50,164 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 28
+      "total": 29
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 5
+      "total": 6
     }
   ],
   "preguntas": [
+    {
+      "id": 484,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 17",
+      "modalidad": "repaso",
+      "pregunta": "En materia de equipos de oficina, ¿qué tipo de escáner está indicado según el temario específicamente para escanear elementos frágiles?",
+      "opciones": [
+        "Escáneres cenitales.",
+        "Escáneres de tambor.",
+        "Escáneres de mano.",
+        "Escáneres planos de sobremesa."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "En materia de máquinas de oficina, los escáneres cenitales son los destinados específicamente a escanear elementos frágiles."
+    },
+    {
+      "id": 483,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 11",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 11 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué debe adoptar el ente público competente en medios audiovisuales?",
+      "opciones": [
+        "Sanciones económicas inmediatas para todos los canales de televisión.",
+        "La prohibición total de la emisión de publicidad en horario de máxima audiencia.",
+        "Medidas para un tratamiento de la mujer conforme a valores constitucionales.",
+        "El cierre cautelar de las emisoras que incumplan las normas autonómicas."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El art. 11 de la Ley Orgánica 1/2004 establece que el ente público adoptará medidas para asegurar un tratamiento de la mujer conforme a los valores constitucionales."
+    },
+    {
+      "id": 482,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 55",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 55 de la Ley Orgánica 3/2007 de Igualdad, la aprobación de convocatorias de pruebas selectivas para el acceso al empleo público deberá acompañarse de:",
+      "opciones": [
+        "Un informe de impacto de género, salvo en casos de urgencia.",
+        "Un informe de impacto ambiental de la sede del examen.",
+        "Una auditoría retributiva aprobada por el Pleno municipal.",
+        "Un dictamen previo y vinculante del Defensor del Pueblo."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El art. 55 de la Ley Orgánica 3/2007 establece que las convocatorias de pruebas selectivas para el empleo público deben acompañarse de un informe de impacto de género, salvo urgencia."
+    },
+    {
+      "id": 481,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 39",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario de porteros y ordenanzas sobre los tipos de papel, ¿cómo se fabrica el papel prensa debido a que no es necesario garantizar una gran calidad?",
+      "opciones": [
+        "Exclusivamente con fibras vegetales puras.",
+        "A partir de residuos plásticos triturados.",
+        "Mediante un proceso químico de alta blancura.",
+        "Con pasta mecánica que contiene restos."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el temario sobre máquinas y papel, el papel prensa se fabrica con pasta mecánica, que contiene restos al no ser necesaria la blancura del papel."
+    },
+    {
+      "id": 480,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 13",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 13 de la Ley Orgánica 3/2007 de Igualdad, ¿qué perfil debe tener la persona designada en los consejos escolares para impulsar medidas de igualdad?",
+      "opciones": [
+        "Una persona con formación en igualdad de género.",
+        "Un miembro del equipo directivo del centro.",
+        "Un inspector de educación del territorio.",
+        "Un representante del Instituto Andaluz de la Mujer."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 13 de la Ley Orgánica 3/2007 de Igualdad, se designará una persona con formación en igualdad de género."
+    },
+    {
+      "id": 479,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 20",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 20 de la Ley Orgánica 3/2007 de Igualdad, ¿qué obligación general tienen los poderes públicos al elaborar sus estudios y estadísticas?",
+      "opciones": [
+        "Realizar estudios estadísticos exclusivamente dirigidos a la población femenina.",
+        "Publicar los datos desagregados por sexo únicamente cada cinco años.",
+        "Eliminar cualquier referencia al género para mantener la neutralidad informativa.",
+        "Incluir sistemáticamente la variable de sexo en las estadísticas y recogida de datos."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 20 de la Ley Orgánica 3/2007 de Igualdad, los poderes públicos deben incluir sistemáticamente la variable de sexo en sus estadísticas y recogida de datos."
+    },
+    {
+      "id": 478,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 4",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según los criterios de atención ciudadana sobre quejas y peticiones, si un ciudadano acude a la conserjería manifestando una disconformidad con un servicio municipal, ¿ante qué concepto nos encontramos?",
+      "opciones": [
+        "Una queja",
+        "Una reclamación de derechos",
+        "Una iniciativa o sugerencia",
+        "Una petición de gracia"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al temario de relaciones con la administración, la queja es la manifestación de disconformidad ante un servicio o unidad."
+    },
+    {
+      "id": 477,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 13",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 13 de Tema11 Ley 31 - 1995, señale la afirmación INCORRECTA sobre la Comisión Nacional de Seguridad y Salud en el Trabajo:",
+      "opciones": [
+        "Adopta sus acuerdos por mayoría con votos específicos.",
+        "La presidencia corresponde al Ministro de Trabajo exclusivamente.",
+        "La secretaría recae en la Dirección del Instituto Nacional.",
+        "Es un órgano colegiado asesor de las Administraciones públicas."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 13 de Tema11 Ley 31 - 1995, la presidencia corresponde al Secretario general de Empleo y Relaciones Laborales."
+    },
+    {
+      "id": 476,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 9",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 9 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cuál de las siguientes es una función de la Inspección de Trabajo?",
+      "opciones": [
+        "Ejercer la potestad legislativa en materia laboral y sindical.",
+        "Ordenar la paralización inmediata de trabajos ante riesgo grave e inminente.",
+        "Aprobar los presupuestos generales de los servicios de prevención.",
+        "Nombrar a los delegados de prevención en los centros de trabajo."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 9 de la Ley 31/1995, corresponde a la Inspección de Trabajo ordenar la paralización inmediata de trabajos con riesgo grave e inminente."
+    },
+    {
+      "id": 475,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 155 de la Constitución Española, ¿qué órgano debe aprobar por mayoría absoluta las medidas adoptadas por el Gobierno ante el incumplimiento de una Comunidad Autónoma?",
+      "opciones": [
+        "El Tribunal Constitucional",
+        "El Consejo de Ministros",
+        "El Congreso de los Diputados",
+        "El Senado"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 155 de la Constitución Española, las medidas requieren la aprobación por mayoría absoluta del Senado."
+    },
     {
       "id": 474,
       "tema": "Tema2 - Ley - 7 - 1985",

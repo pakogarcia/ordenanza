@@ -1,60 +1,60 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-11 07:47 UTC",
-  "total_preguntas": 492,
+  "actualizado_utc": "2026-12-11 11:32 UTC",
+  "total_preguntas": 493,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 65
-    },
-    {
-      "nombre": "Tema1 - Constitucion",
-      "total": 59
-    },
-    {
-      "nombre": "Tema10 - Relaciones - Administración",
-      "total": 25
-    },
-    {
-      "nombre": "Tema11 Ley 31 - 1995",
-      "total": 40
-    },
-    {
-      "nombre": "Tema13 - Emergencias Ayto Cordoba",
-      "total": 11
-    },
-    {
-      "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 99
-    },
-    {
-      "nombre": "Tema3 - RD - 2568",
-      "total": 4
-    },
-    {
-      "nombre": "Tema4 - TREBEP",
-      "total": 58
-    },
-    {
-      "nombre": "Tema5 - convenio - ayun",
-      "total": 23
-    },
-    {
-      "nombre": "Tema6 - Igualdad - 3 - 2007",
       "total": 41
     },
     {
+      "nombre": "Tema1 - Constitucion",
+      "total": 56
+    },
+    {
+      "nombre": "Tema10 - Relaciones - Administración",
+      "total": 27
+    },
+    {
+      "nombre": "Tema11 Ley 31 - 1995",
+      "total": 9
+    },
+    {
+      "nombre": "Tema13 - Emergencias Ayto Cordoba",
+      "total": 2
+    },
+    {
+      "nombre": "Tema2 - Ley - 7 - 1985",
+      "total": 68
+    },
+    {
+      "nombre": "Tema3 - RD - 2568",
+      "total": 22
+    },
+    {
+      "nombre": "Tema4 - TREBEP",
+      "total": 73
+    },
+    {
+      "nombre": "Tema5 - convenio - ayun",
+      "total": 34
+    },
+    {
+      "nombre": "Tema6 - Igualdad - 3 - 2007",
+      "total": 109
+    },
+    {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "total": 30
+      "total": 19
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 30
+      "total": 32
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 7
+      "total": 1
     }
   ],
   "preguntas": [
@@ -271,7 +271,7 @@
     {
       "id": 494,
       "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 19",
+      "articulo": "Fragmento 15",
       "modalidad": "repaso",
       "pregunta": "Según el temario de ofimática y reprografía del Ayto. de Córdoba, ¿para qué tipo de finalidad se recomienda emplear una resolución de 300 ppp?",
       "opciones": [
@@ -285,8 +285,8 @@
     },
     {
       "id": 493,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 20",
+      "tema": "Tema13 - Emergencias Ayto Cordoba",
+      "articulo": "Artículo 4",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 20 de Tema11 Ley 31 - 1995, ¿en qué materias debe adoptar medidas necesarias el empresario ante situaciones de emergencia?",
       "opciones": [
@@ -345,8 +345,8 @@
     },
     {
       "id": 489,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 29",
+      "tema": "Tema13 - Emergencias Ayto Cordoba",
+      "articulo": "Artículo 4",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el Artículo 29 de Tema11 Ley 31 - 1995, si un ordenanza observa un riesgo grave para la seguridad en su centro de trabajo, ¿qué debe hacer?",
       "opciones": [
@@ -375,8 +375,8 @@
     },
     {
       "id": 487,
-      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "articulo": "Artículo 52",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "directa",
       "pregunta": "Según el artículo 52 de la Ley Orgánica 3/2007 de Igualdad, ¿qué medida debe adoptar la Administración de la Junta de Andalucía para facilitar la inserción laboral de mujeres víctimas de violencia de género?",
       "opciones": [
@@ -480,7 +480,7 @@
     },
     {
       "id": 480,
-      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
       "articulo": "Artículo 13",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 13 de la Ley Orgánica 3/2007 de Igualdad, ¿qué perfil debe tener la persona designada en los consejos escolares para impulsar medidas de igualdad?",
@@ -511,7 +511,7 @@
     {
       "id": 478,
       "tema": "Tema10 - Relaciones - Administración",
-      "articulo": "Fragmento 4",
+      "articulo": "Fragmento 1",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según los criterios de atención ciudadana sobre quejas y peticiones, si un ciudadano acude a la conserjería manifestando una disconformidad con un servicio municipal, ¿ante qué concepto nos encontramos?",
       "opciones": [
@@ -705,8 +705,8 @@
     },
     {
       "id": 465,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 28",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 21",
       "modalidad": "repaso",
       "pregunta": "Según el temario sobre máquinas y manejo de papel en el Ayuntamiento de Córdoba, ¿qué elementos imprescindibles componen cualquier tipo de fax?",
       "opciones": [
@@ -856,7 +856,7 @@
     {
       "id": 455,
       "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 21",
+      "articulo": "Fragmento 22",
       "modalidad": "directa",
       "pregunta": "Según el temario sobre formatos de imagen y documentos, ¿para qué uso se recomienda específicamente el formato JPG?",
       "opciones": [
@@ -870,8 +870,8 @@
     },
     {
       "id": 454,
-      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "articulo": "Artículo 10 bis",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "repaso",
       "pregunta": "Según el art. 10 bis de la Ley Orgánica 3/2007 de Igualdad, los programas dirigidos a hombres para la erradicación de la violencia de género podrán incluir:",
       "opciones": [
@@ -1020,8 +1020,8 @@
     },
     {
       "id": 444,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 2",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 28 bis",
       "modalidad": "repaso",
       "pregunta": "Según el art. 28 bis de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué comprende el derecho a la reparación de las víctimas?",
       "opciones": [
@@ -1035,8 +1035,8 @@
     },
     {
       "id": 443,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 9",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 31",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 1 bis de la Ley Orgánica 3/2007 de Igualdad, ¿es obligatoria la interposición de denuncia para que se consideren víctimas de violencia de género y tengan sus derechos?",
       "opciones": [
@@ -1050,8 +1050,8 @@
     },
     {
       "id": 442,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 26",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 35",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 35 del RD 2568/1986 (ROF), ¿cuál de los siguientes es considerado un órgano necesario en el Ayuntamiento?",
       "opciones": [
@@ -1065,8 +1065,8 @@
     },
     {
       "id": 441,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 2",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 29",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 29 de la Ley Orgánica 3/2007 de Igualdad, ¿quién promoverá el deporte femenino y favorecerá la efectiva apertura de las disciplinas deportivas a las mujeres?",
       "opciones": [
@@ -1096,7 +1096,7 @@
     {
       "id": 439,
       "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 23",
+      "articulo": "Fragmento 22",
       "modalidad": "repaso",
       "pregunta": "Según el temario sobre máquinas y material de oficina, ¿cómo se denominan los materiales que utilizan las fotocopias e impresoras para realizar las copias a diferencia de otros aparatos?",
       "opciones": [
@@ -1110,8 +1110,8 @@
     },
     {
       "id": 438,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 17",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 16",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 16 de la Ley 7/1985 (LBRL), ¿qué valor jurídico tienen las certificaciones de los datos del Padrón municipal expedidas por el Ayuntamiento?",
       "opciones": [
@@ -1125,8 +1125,8 @@
     },
     {
       "id": 437,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 6",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 9",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 9 de la Ley 12/2007 de Igualdad de Andalucía, señale la afirmación INCORRECTA sobre el lenguaje no sexista e imagen pública:",
       "opciones": [
@@ -1140,8 +1140,8 @@
     },
     {
       "id": 436,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 32",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "directa",
       "pregunta": "Según el artículo 39 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se denominan los servicios que deben ofrecer las Administraciones públicas para dar a conocer los derechos a las víctimas?",
       "opciones": [
@@ -1170,8 +1170,8 @@
     },
     {
       "id": 434,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 32",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 30",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 30 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué leyes pueden establecer regímenes especiales para municipios pequeños o rurales?",
       "opciones": [
@@ -1186,7 +1186,7 @@
     {
       "id": 433,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 15",
+      "articulo": "Artículo 129",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 129 de la Ley 7/1985 (LBRL) sobre la asesoría jurídica, ¿a qué órgano corresponde nombrar y separar a su titular?",
       "opciones": [
@@ -1215,8 +1215,8 @@
     },
     {
       "id": 431,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 47",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 11",
       "modalidad": "repaso",
       "pregunta": "Según el temario sobre conservación de material de oficina y papel del Ayuntamiento de Córdoba, ¿cuál es la temperatura ideal establecida para su almacenamiento?",
       "opciones": [
@@ -1230,8 +1230,8 @@
     },
     {
       "id": 430,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 2",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 12",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 12 de la Ley Orgánica 3/2007 de Igualdad, ¿qué incluirá la Administración educativa en los planes de acción tutorial de los distintos niveles?",
       "opciones": [
@@ -1245,8 +1245,8 @@
     },
     {
       "id": 429,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 21",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 20",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 20 de la Ley 7/1985 (LBRL), ¿qué órganos existen obligatoriamente en todos los ayuntamientos con independencia de su población?",
       "opciones": [
@@ -1260,8 +1260,8 @@
     },
     {
       "id": 428,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 29",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 13",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 13 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es el plazo improrrogable para ejecutar la oferta de empleo público o instrumento similar?",
       "opciones": [
@@ -1320,8 +1320,8 @@
     },
     {
       "id": 424,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 94",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 35",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 13 de el TREBEP (Estatuto Básico del Empleado Público), la designación del personal directivo profesional atenderá a los principios de:",
       "opciones": [
@@ -1335,8 +1335,8 @@
     },
     {
       "id": 423,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 4",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 29",
       "modalidad": "directa",
       "pregunta": "Según el artículo 29 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué encuesta debe elaborar la Delegación del Gobierno contra la Violencia de Género?",
       "opciones": [
@@ -1350,8 +1350,8 @@
     },
     {
       "id": 422,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 119",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 85",
       "modalidad": "repaso",
       "pregunta": "Según el art. 85.1 del TREBEP (Estatuto Básico del Empleado Público), ¿cuál de las siguientes NO es una de las situaciones administrativas de los funcionarios de carrera?",
       "opciones": [
@@ -1366,7 +1366,7 @@
     {
       "id": 421,
       "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 19",
+      "articulo": "Fragmento 18",
       "modalidad": "repaso",
       "pregunta": "En materia de resolución de imágenes e impresión, ¿qué resolución en puntos por pulgada (ppp) se considera destinada a imágenes e impresiones de alta calidad en una imprenta?",
       "opciones": [
@@ -1380,8 +1380,8 @@
     },
     {
       "id": 420,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 26",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 27",
       "modalidad": "repaso",
       "pregunta": "Según el art. 32 bis de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se gestionan las medidas de protección social del Plan integral personal de cada víctima?",
       "opciones": [
@@ -1410,8 +1410,8 @@
     },
     {
       "id": 418,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 13",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 59",
       "modalidad": "negativa",
       "pregunta": "Según el artículo 59 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre el disfrute de las vacaciones en situaciones de baja o permiso:",
       "opciones": [
@@ -1425,8 +1425,8 @@
     },
     {
       "id": 417,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 20",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 19",
       "modalidad": "directa",
       "pregunta": "Según el artículo 19 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿a quién corresponde el Gobierno y la administración municipal en régimen general?",
       "opciones": [
@@ -1440,8 +1440,8 @@
     },
     {
       "id": 416,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 13",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 23",
       "modalidad": "directa",
       "pregunta": "Según el artículo 23 de la Ley Orgánica 3/2007 de Igualdad, ¿qué promoverán las entidades locales que cuenten con cuerpos de policía?",
       "opciones": [
@@ -1456,7 +1456,7 @@
     {
       "id": 415,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 23",
+      "articulo": "Artículo 137",
       "modalidad": "directa",
       "pregunta": "Según el art. 137 de la Ley 7/1985 (LBRL), el órgano para la resolución de las reclamaciones económico-administrativas estará constituido por un número:",
       "opciones": [
@@ -1470,8 +1470,8 @@
     },
     {
       "id": 414,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 11",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 21",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 21 de la Ley Orgánica 3/2007 de Igualdad, la Administración de la Junta de Andalucía fomentará la colaboración en materia de formación con:",
       "opciones": [
@@ -1485,8 +1485,8 @@
     },
     {
       "id": 413,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 27",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 25",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 25 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cuál de las siguientes materias es competencia propia del Municipio?",
       "opciones": [
@@ -1500,8 +1500,8 @@
     },
     {
       "id": 412,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 21",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 5",
       "modalidad": "repaso",
       "pregunta": "Según el art. 5 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿qué principio se aplica en la interpretación práctica del convenio en caso de duda?",
       "opciones": [
@@ -1530,7 +1530,7 @@
     },
     {
       "id": 410,
-      "tema": "Tema11 Ley 31 - 1995",
+      "tema": "Tema2 - Ley - 7 - 1985",
       "articulo": "Artículo 1",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el artículo 1 de la Ley 7/1985 (LBRL), un ciudadano acude a la conserjería de un centro cívico preguntando qué entidad es el cauce inmediato de participación en asuntos públicos:",
@@ -1546,7 +1546,7 @@
     {
       "id": 409,
       "tema": "Tema10 - Relaciones - Administración",
-      "articulo": "Fragmento 13",
+      "articulo": "Fragmento 12",
       "modalidad": "negativa",
       "pregunta": "Respecto a la presentación electrónica de solicitudes y las normas de relación con la administración, señale la afirmación INCORRECTA:",
       "opciones": [
@@ -1561,7 +1561,7 @@
     {
       "id": 408,
       "tema": "Tema10 - Relaciones - Administración",
-      "articulo": "Fragmento 3",
+      "articulo": "Fragmento 2",
       "modalidad": "directa",
       "pregunta": "Según el temario sobre atención y relación con la ciudadanía, ¿cuál de las siguientes actuaciones NO corresponde a las funciones de información y orientación del personal subalterno?",
       "opciones": [
@@ -1575,8 +1575,8 @@
     },
     {
       "id": 407,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 20",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 3",
       "modalidad": "directa",
       "pregunta": "Según el artículo 3 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿en qué plazo máximo se debe crear la Comisión de amplia participación que controla el Plan?",
       "opciones": [
@@ -1590,8 +1590,8 @@
     },
     {
       "id": 406,
-      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "articulo": "Artículo 13",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "directa",
       "pregunta": "Según el artículo 53 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se consideran las ausencias al trabajo de una empleada motivadas por violencia de género?",
       "opciones": [
@@ -1621,7 +1621,7 @@
     {
       "id": 403,
       "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 7",
+      "articulo": "Artículo 92",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 92 del TREBEP (Estatuto Básico del Empleado Público), ¿por qué normativa se rige fundamentalmente el personal laboral?",
       "opciones": [
@@ -1650,8 +1650,8 @@
     },
     {
       "id": 401,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 104 bis",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 32",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 32 del TREBEP, ¿cómo se rige la negociación colectiva y representación del personal laboral de las Administraciones Públicas?",
       "opciones": [
@@ -1665,8 +1665,8 @@
     },
     {
       "id": 400,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 29",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 27",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 27 de la Ley 7/1985 (LBRL), ¿cuál es la duración mínima establecida para la delegación de competencias del Estado o Comunidades Autónomas en los Municipios?",
       "opciones": [
@@ -1696,7 +1696,7 @@
     {
       "id": 398,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 1",
+      "articulo": "Artículo 101",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 101 de la Ley 7/1985 (LBRL), ¿por qué procedimientos se proveerán los puestos de trabajo vacantes de los funcionarios de administración local?",
       "opciones": [
@@ -1710,8 +1710,8 @@
     },
     {
       "id": 397,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 40",
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 10 bis",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Un ciudadano consulta en conserjería si las partidas para programas dirigidos a hombres de prevención de violencia reducen las de las víctimas. Conforme al art. 10 bis de la Ley de Igualdad, el ordenanza aclarará que:",
       "opciones": [
@@ -1755,8 +1755,8 @@
     },
     {
       "id": 394,
-      "tema": "Tema13 - Emergencias Ayto Cordoba",
-      "articulo": "Artículo 8",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 100",
       "modalidad": "directa",
       "pregunta": "Según el artículo 100 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿a quién corresponde la selección de los funcionarios de cada Corporación local?",
       "opciones": [
@@ -1785,8 +1785,8 @@
     },
     {
       "id": 392,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 135",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 56",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 56 de el TREBEP (Estatuto Básico del Empleado Público), ¿cuál de los siguientes es un requisito general de edad para participar en procesos selectivos?",
       "opciones": [
@@ -1815,8 +1815,8 @@
     },
     {
       "id": 390,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 14",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 60",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 60 de la Ley Orgánica 3/2007 de Igualdad, ¿qué porcentaje mínimo de plazas se reserva a empleadas públicas en cursos de formación para facilitar su acceso a puestos directivos?",
       "opciones": [
@@ -1831,7 +1831,7 @@
     {
       "id": 388,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 19",
+      "articulo": "Artículo 133",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 133 de la Ley 7/1985 (LBRL), ¿cuál de las siguientes funciones económico-financieras debe mantenerse separada?",
       "opciones": [
@@ -1846,7 +1846,7 @@
     {
       "id": 387,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 12",
+      "articulo": "Artículo 126",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 126 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿quién tiene la competencia para nombrar y separar libremente a los miembros de la Junta de Gobierno Local?",
       "opciones": [
@@ -1860,8 +1860,8 @@
     },
     {
       "id": 386,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 59",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 11",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 11 de la Ley Orgánica 3/2007 de Igualdad, ¿en favor de qué colectivo deben adoptar los Poderes Públicos medidas específicas de acción positiva?",
       "opciones": [
@@ -1890,8 +1890,8 @@
     },
     {
       "id": 384,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 1",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 28",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 28 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cómo se considerará a las mujeres víctimas de violencia de género en el acceso a viviendas protegidas?",
       "opciones": [
@@ -1920,8 +1920,8 @@
     },
     {
       "id": 382,
-      "tema": "Tema13 - Emergencias Ayto Cordoba",
-      "articulo": "Artículo 5",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 97",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 97 de la Ley 7/1985 (LBRL), ¿dónde deben publicarse las bases de las convocatorias de pruebas selectivas para la función pública local?",
       "opciones": [
@@ -1936,7 +1936,7 @@
     {
       "id": 381,
       "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 31",
+      "articulo": "Fragmento 33",
       "modalidad": "negativa",
       "pregunta": "En relación con el uso de las máquinas destructoras de documentos en las oficinas según los apuntes sobre material de oficina, señale la afirmación INCORRECTA:",
       "opciones": [
@@ -1951,7 +1951,7 @@
     {
       "id": 380,
       "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 3",
+      "articulo": "Artículo 88",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 88 de el TREBEP (Estatuto Básico del Empleado Público), los funcionarios que obtengan destino en otra Administración Pública serán declarados en la situación de:",
       "opciones": [
@@ -1965,8 +1965,8 @@
     },
     {
       "id": 379,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 28",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 12",
       "modalidad": "directa",
       "pregunta": "Según el artículo 12 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿qué es la Relación de Puestos de Trabajo (R.P.T.)?",
       "opciones": [
@@ -1981,7 +1981,7 @@
     {
       "id": 377,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 21",
+      "articulo": "Artículo 135",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 135 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué órgano municipal de gran población está facultado para crear un órgano de gestión tributaria?",
       "opciones": [
@@ -1995,8 +1995,8 @@
     },
     {
       "id": 376,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 15",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 61",
       "modalidad": "repaso",
       "pregunta": "Según el art. 61 de la Ley Orgánica 3/2007 de Igualdad, las pruebas de acceso al empleo público de la Administración General del Estado contemplarán:",
       "opciones": [
@@ -2010,8 +2010,8 @@
     },
     {
       "id": 375,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 91",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 9",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 9 del TREBEP, ¿cómo se denominan quienes están vinculados a una Administración Pública por una relación estatutaria para desempeñar servicios permanentes?",
       "opciones": [
@@ -2025,8 +2025,8 @@
     },
     {
       "id": 374,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 7",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 34",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 34 de la Ley Orgánica 3/2007 de Igualdad, ¿qué órgano determina anualmente los contratos que incluirán medidas de igualdad?",
       "opciones": [
@@ -2040,8 +2040,8 @@
     },
     {
       "id": 372,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 9 bis",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 2",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 2 de la Ley Orgánica 3/2007 de Igualdad, ¿en qué ámbito territorial es de aplicación la presente Ley?",
       "opciones": [
@@ -2085,8 +2085,8 @@
     },
     {
       "id": 369,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 2",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 29",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 29 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre el deporte:",
       "opciones": [
@@ -2115,8 +2115,8 @@
     },
     {
       "id": 367,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 9",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "directa",
       "pregunta": "Según el artículo 1 bis de la Ley Orgánica 3/2007 de Igualdad, ¿es obligatoria la interposición de denuncia para que se reconozcan los derechos como víctima de violencia de género?",
       "opciones": [
@@ -2145,8 +2145,8 @@
     },
     {
       "id": 365,
-      "tema": "Tema13 - Emergencias Ayto Cordoba",
-      "articulo": "Artículo 6",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 98",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 98 de la Ley 7/1985 (LBRL), ¿en qué situación quedan quienes obtienen la habilitación de carácter nacional?",
       "opciones": [
@@ -2160,8 +2160,8 @@
     },
     {
       "id": 364,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 56",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 19 bis",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 19 bis de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué debe garantizar el Sistema Público de Salud a las víctimas?",
       "opciones": [
@@ -2175,8 +2175,8 @@
     },
     {
       "id": 363,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 24",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 8",
       "modalidad": "repaso",
       "pregunta": "Conforme al artículo 8 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿de cuánto es el plazo mínimo de antelación para comunicar las modificaciones sustanciales de las condiciones de trabajo?",
       "opciones": [
@@ -2190,8 +2190,8 @@
     },
     {
       "id": 362,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 47",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 21",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 21 del Convenio Colectivo del Ayto. de Córdoba, ¿cómo deben ser los procedimientos de selección y acceso del personal empleado público municipal?",
       "opciones": [
@@ -2205,8 +2205,8 @@
     },
     {
       "id": 361,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 21",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 20",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 20 de la Ley 7/1985 de Bases del Régimen Local (LBRL), señale la afirmación INCORRECTA sobre la organización municipal básica:",
       "opciones": [
@@ -2221,7 +2221,7 @@
     {
       "id": 360,
       "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 23",
+      "articulo": "Fragmento 22",
       "modalidad": "directa",
       "pregunta": "Según el temario sobre máquinas y material de oficina, ¿cómo se denominan los materiales que utilizan las impresoras para realizar las copias a diferencia de las fotocopiadoras?",
       "opciones": [
@@ -2235,8 +2235,8 @@
     },
     {
       "id": 359,
-      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "articulo": "Artículo 10 bis",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 31",
       "modalidad": "directa",
       "pregunta": "Según el artículo 50 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben garantizar las Administraciones públicas respecto a la mujer en los procedimientos de vivienda protegida?",
       "opciones": [
@@ -2250,8 +2250,8 @@
     },
     {
       "id": 358,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 24",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 119",
       "modalidad": "directa",
       "pregunta": "Según el artículo 7 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué deben adoptar las Administraciones educativas para la formación del profesorado?",
       "opciones": [
@@ -2265,8 +2265,8 @@
     },
     {
       "id": 357,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 22",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 5",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 5 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cómo debe ser la escolarización de los hijos afectados por cambio de residencia?",
       "opciones": [
@@ -2280,8 +2280,8 @@
     },
     {
       "id": 356,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 61",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 24",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 24 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿a qué tiene derecho la funcionaria víctima de violencia de género en relación con su trabajo?",
       "opciones": [
@@ -2295,8 +2295,8 @@
     },
     {
       "id": 354,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 64",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 27",
       "modalidad": "repaso",
       "pregunta": "Según el art. 27 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cuál es el importe general de la ayuda de pago único para víctimas con especiales dificultades de empleo?",
       "opciones": [
@@ -2310,8 +2310,8 @@
     },
     {
       "id": 353,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 26",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "repaso",
       "pregunta": "Según el art. 32 bis de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se gestionan las medidas de protección social del Plan integral personal?",
       "opciones": [
@@ -2326,7 +2326,7 @@
     {
       "id": 352,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 20",
+      "articulo": "Artículo 134",
       "modalidad": "repaso",
       "pregunta": "Según el art. 134 de la Ley 7/1985 (LBRL), ¿cómo deben ser los titulares del órgano de gestión económico-financiera y presupuestaria?",
       "opciones": [
@@ -2340,8 +2340,8 @@
     },
     {
       "id": 351,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 30",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 2",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 2 del TREBEP, ¿a qué administraciones públicas se aplica dicho estatuto respecto al personal funcionario y laboral?",
       "opciones": [
@@ -2355,8 +2355,8 @@
     },
     {
       "id": 350,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 25",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 9",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 9 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es la naturaleza y función principal de la Comisión Paritaria?",
       "opciones": [
@@ -2385,8 +2385,8 @@
     },
     {
       "id": 348,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 5",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 15",
       "modalidad": "negativa",
       "pregunta": "Según el artículo 15 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre la inspección educativa:",
       "opciones": [
@@ -2415,8 +2415,8 @@
     },
     {
       "id": 346,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 6",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 33",
       "modalidad": "directa",
       "pregunta": "Según el artículo 33 de la Ley Orgánica 3/2007 de Igualdad, ¿qué pueden establecer las Administraciones públicas en la ejecución de sus contratos?",
       "opciones": [
@@ -2430,8 +2430,8 @@
     },
     {
       "id": 345,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 2",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 12",
       "modalidad": "directa",
       "pregunta": "Según el artículo 12 de la Ley Orgánica 3/2007 de Igualdad, ¿qué incluirá la Administración educativa en los planes de acción tutorial?",
       "opciones": [
@@ -2476,7 +2476,7 @@
     {
       "id": 342,
       "tema": "Tema10 - Relaciones - Administración",
-      "articulo": "Fragmento 12",
+      "articulo": "Fragmento 1",
       "modalidad": "directa",
       "pregunta": "En relación con las obligaciones en la tramitación electrónica administrativa, ¿qué colectivos deben relacionarse obligatoriamente por medios electrónicos con la Administración en cualquier trámite?",
       "opciones": [
@@ -2505,8 +2505,8 @@
     },
     {
       "id": 340,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 21",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 5",
       "modalidad": "directa",
       "pregunta": "Según el artículo 5 de el Convenio Colectivo del Ayuntamiento de Córdoba, ¿qué principio se debe aplicar en la interpretación práctica del convenio en caso de duda?",
       "opciones": [
@@ -2520,8 +2520,8 @@
     },
     {
       "id": 339,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 119",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 85",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 85 del TREBEP, ¿cuál de las siguientes opciones corresponde a una de las situaciones administrativas de los funcionarios de carrera?",
       "opciones": [
@@ -2550,8 +2550,8 @@
     },
     {
       "id": 336,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 31",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 29",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 29.3 de la Ley 7/1985 (LBRL), en el régimen de Concejo Abierto el gobierno y la administración corresponden a un Alcalde y a:",
       "opciones": [
@@ -2581,7 +2581,7 @@
     {
       "id": 334,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 15",
+      "articulo": "Artículo 129",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 129 de la Ley 7/1985 (LBRL), ¿qué órgano es responsable de nombrar y separar al titular de la asesoría jurídica?",
       "opciones": [
@@ -2595,8 +2595,8 @@
     },
     {
       "id": 333,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 15",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 33",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 33 de la Ley 12/2007 de Igualdad de Andalucía, ¿qué debe adoptar la Administración andaluza frente al acoso sexual y por razón de sexo?",
       "opciones": [
@@ -2611,7 +2611,7 @@
     {
       "id": 332,
       "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 47",
+      "articulo": "Fragmento 41",
       "modalidad": "negativa",
       "pregunta": "Respecto a las condiciones de conservación del material de oficina y papel según el temario de porteros y ordenanzas, señale la afirmación INCORRECTA:",
       "opciones": [
@@ -2625,8 +2625,8 @@
     },
     {
       "id": 331,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 41",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 18",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 18 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuáles son los principios constitucionales que rigen el acceso al empleo público del personal laboral?",
       "opciones": [
@@ -2641,7 +2641,7 @@
     {
       "id": 330,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 1",
+      "articulo": "Artículo 101",
       "modalidad": "directa",
       "pregunta": "Según el artículo 101 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿mediante qué procedimientos se deben proveer los puestos de trabajo vacantes de los funcionarios?",
       "opciones": [
@@ -2655,8 +2655,8 @@
     },
     {
       "id": 329,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 52",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 6",
       "modalidad": "directa",
       "pregunta": "Según el artículo 6 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se denomina la situación en que una persona es tratada de manera menos favorable por razón de su sexo?",
       "opciones": [
@@ -2685,8 +2685,8 @@
     },
     {
       "id": 327,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 11",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 21",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 21 de la Ley Orgánica 3/2007 de Igualdad, ¿qué Administración fomentará la colaboración con el Consejo General del Poder Judicial?",
       "opciones": [
@@ -2700,8 +2700,8 @@
     },
     {
       "id": 326,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 104 bis",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 32",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 32 de el TREBEP (Estatuto Básico del Empleado Público), la negociación colectiva del personal laboral se rige por:",
       "opciones": [
@@ -2715,8 +2715,8 @@
     },
     {
       "id": 325,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 29",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 27",
       "modalidad": "repaso",
       "pregunta": "Según el art. 27.1 de la Ley 7/1985 (LBRL), ¿cuál es la duración mínima establecida para la delegación de competencias del Estado o Comunidades Autónomas en los Municipios?",
       "opciones": [
@@ -2730,8 +2730,8 @@
     },
     {
       "id": 324,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 124",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 46",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 46 de el TREBEP (Estatuto Básico del Empleado Público), ¿qué porcentaje mínimo del colectivo convocado se exige a los empleados públicos para convocar una reunión?",
       "opciones": [
@@ -2745,8 +2745,8 @@
     },
     {
       "id": 323,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 1",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 28",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 28 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cómo son consideradas las mujeres víctimas respecto a las residencias públicas para mayores?",
       "opciones": [
@@ -2760,8 +2760,8 @@
     },
     {
       "id": 322,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 10",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 56",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 56 de la Ley Orgánica 3/2007 de Igualdad, ¿con qué finalidad se establece un régimen de excedencias, reducciones de jornada y permisos?",
       "opciones": [
@@ -2776,7 +2776,7 @@
     {
       "id": 321,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 2",
+      "articulo": "Artículo 102",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 102 de la Ley 7/1985 (LBRL), ¿a quién corresponde aprobar las bases y realizar la convocatoria de las pruebas selectivas de personal?",
       "opciones": [
@@ -2791,7 +2791,7 @@
     {
       "id": 320,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 12",
+      "articulo": "Artículo 126",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 126 de la Ley 7/1985 de Bases del Régimen Local (LBRL), señale la afirmación INCORRECTA sobre la Junta de Gobierno Local:",
       "opciones": [
@@ -2806,7 +2806,7 @@
     {
       "id": 319,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 19",
+      "articulo": "Artículo 133",
       "modalidad": "directa",
       "pregunta": "Según el artículo 133 de la Ley 7/1985 (LBRL), ¿cuál es uno de los criterios específicos de la gestión económico-financiera local?",
       "opciones": [
@@ -2820,8 +2820,8 @@
     },
     {
       "id": 318,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 135",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 56",
       "modalidad": "directa",
       "pregunta": "Según el artículo 56 del TREBEP (Estatuto Básico del Empleado Público), ¿cuál es la edad mínima exigida para participar en los procesos selectivos?",
       "opciones": [
@@ -2835,8 +2835,8 @@
     },
     {
       "id": 317,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 55",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 19",
       "modalidad": "directa",
       "pregunta": "Según el artículo 19 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué principio NO corresponde a la organización de los servicios sociales de atención?",
       "opciones": [
@@ -2850,8 +2850,8 @@
     },
     {
       "id": 316,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 2",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 28 bis",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 28 bis de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué derecho tienen las víctimas de violencia de género además de la recuperación?",
       "opciones": [
@@ -2881,7 +2881,7 @@
     {
       "id": 314,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 13",
+      "articulo": "Artículo 127",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 127 de la Ley 7/1985 de Bases del Régimen Local (LBRL), señale la afirmación INCORRECTA sobre las atribuciones de la Junta de Gobierno Local:",
       "opciones": [
@@ -2925,8 +2925,8 @@
     },
     {
       "id": 311,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 14",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 60",
       "modalidad": "directa",
       "pregunta": "Según el art. 60 de la Ley Orgánica 3/2007 de Igualdad, ¿durante qué plazo se otorga preferencia en cursos de formación tras permisos de maternidad o paternidad?",
       "opciones": [
@@ -2940,8 +2940,8 @@
     },
     {
       "id": 310,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 60",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 12",
       "modalidad": "repaso",
       "pregunta": "Según el art. 12.3 de la Ley Orgánica 3/2007 de Igualdad, ¿quién está legitimado en los litigios sobre acoso sexual y acoso por razón de sexo?",
       "opciones": [
@@ -2971,7 +2971,7 @@
     {
       "id": 308,
       "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 7",
+      "articulo": "Artículo 92",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 92 del TREBEP (Estatuto Básico del Empleado Público), ¿por qué normativa se rige principalmente el personal laboral?",
       "opciones": [
@@ -2985,8 +2985,8 @@
     },
     {
       "id": 307,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 91",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 9",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 9 del TREBEP, ¿a quiénes corresponde exclusivamente el ejercicio de funciones que impliquen la participación en la salvaguardia de los intereses generales de las Administraciones Públicas?",
       "opciones": [
@@ -3000,8 +3000,8 @@
     },
     {
       "id": 306,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 7",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 34",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 34 de la Ley Orgánica 3/2007 de Igualdad, ¿qué órgano determina anualmente los contratos de la AGE que incluirán medidas de igualdad?",
       "opciones": [
@@ -3015,8 +3015,8 @@
     },
     {
       "id": 305,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 26",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 35",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 35 de el RD 2568/1986 (ROF), el Ayuntamiento es el órgano de gobierno y administración del Municipio, teniendo el carácter de:",
       "opciones": [
@@ -3045,8 +3045,8 @@
     },
     {
       "id": 303,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 125",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 47",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 47 del TREBEP, ¿cómo podrá ser la jornada de trabajo de los funcionarios públicos?",
       "opciones": [
@@ -3061,7 +3061,7 @@
     {
       "id": 302,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 18",
+      "articulo": "Artículo 132",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 132 de la Ley 7/1985 (LBRL), ¿qué órgano debe crear el Pleno para la defensa de los derechos de los vecinos ante la Administración municipal?",
       "opciones": [
@@ -3090,8 +3090,8 @@
     },
     {
       "id": 300,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 34",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 17",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 17 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué carácter tienen los servicios de atención psicosocial, asesoramiento jurídico y acogida destinados a las víctimas?",
       "opciones": [
@@ -3121,7 +3121,7 @@
     {
       "id": 298,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 6",
+      "articulo": "Artículo 104 bis",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el artículo 104 bis de la Ley 7/1985 (LBRL), ¿con qué frecuencia deben publicar las Corporaciones locales en su sede electrónica el número de puestos de trabajo de personal eventual?",
       "opciones": [
@@ -3135,8 +3135,8 @@
     },
     {
       "id": 297,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 51",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 5",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 5 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre la igualdad de trato y oportunidades en el empleo:",
       "opciones": [
@@ -3150,8 +3150,8 @@
     },
     {
       "id": 296,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 133",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 54",
       "modalidad": "directa",
       "pregunta": "Según el artículo 54 de el TREBEP (Estatuto Básico del Empleado Público), ¿cómo deben tratar los empleados públicos a los ciudadanos, superiores y compañeros?",
       "opciones": [
@@ -3165,8 +3165,8 @@
     },
     {
       "id": 295,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 5",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 35",
       "modalidad": "directa",
       "pregunta": "Según el temario sobre máquinas y material de oficina, ¿qué características definen a las fotocopias profesionales o de alta producción?",
       "opciones": [
@@ -3180,8 +3180,8 @@
     },
     {
       "id": 294,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 15",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 61",
       "modalidad": "directa",
       "pregunta": "Según el artículo 61 de la Ley Orgánica 3/2007 de Igualdad, ¿a quién se dirigen los cursos de formación sobre igualdad de trato impartidos por la Administración?",
       "opciones": [
@@ -3196,7 +3196,7 @@
     {
       "id": 293,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 21",
+      "articulo": "Artículo 135",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 135 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué órgano municipal de los municipios de gran población está facultado para crear un órgano de gestión tributaria?",
       "opciones": [
@@ -3210,8 +3210,8 @@
     },
     {
       "id": 292,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 42",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 3",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 3 del TREBEP (Estatuto Básico del Empleado Público), ¿por qué normativa se rige el personal funcionario de las entidades locales?",
       "opciones": [
@@ -3225,8 +3225,8 @@
     },
     {
       "id": 291,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 130",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 51",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 51 del TREBEP, ¿cómo se regula la jornada de trabajo, permisos y vacaciones del personal laboral?",
       "opciones": [
@@ -3255,8 +3255,8 @@
     },
     {
       "id": 288,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 3",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 20",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según los apuntes de funcionamiento de máquinas de oficina del Temario del Ayuntamiento de Córdoba, ¿qué característica principal diferencia a las fotocopias xerográficas de las electrostáticas?",
       "opciones": [
@@ -3270,8 +3270,8 @@
     },
     {
       "id": 287,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 24",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 8",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 8 de el Convenio Colectivo del Ayuntamiento de Córdoba, señale la afirmación INCORRECTA sobre la organización del trabajo:",
       "opciones": [
@@ -3285,8 +3285,8 @@
     },
     {
       "id": 286,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 29",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 13",
       "modalidad": "directa",
       "pregunta": "Según el artículo 13 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es el plazo improrrogable para la ejecución de la oferta de empleo público?",
       "opciones": [
@@ -3300,8 +3300,8 @@
     },
     {
       "id": 285,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 26",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "directa",
       "pregunta": "Según el artículo 32 bis de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se denomina el plan que impulsa la Junta de Andalucía para proteger a las víctimas de violencia de género?",
       "opciones": [
@@ -3315,8 +3315,8 @@
     },
     {
       "id": 284,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 4",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "directa",
       "pregunta": "Según el artículo 14 de la Ley Orgánica 3/2007 de Igualdad, ¿quiénes deben adoptar protocolos para la detección y atención a la violencia de género en los centros educativos?",
       "opciones": [
@@ -3330,8 +3330,8 @@
     },
     {
       "id": 283,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 15",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 33",
       "modalidad": "repaso",
       "pregunta": "Según el art. 25 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo impulsará la Administración de la Junta de Andalucía la formación de los profesionales de los medios?",
       "opciones": [
@@ -3345,8 +3345,8 @@
     },
     {
       "id": 282,
-      "tema": "Tema13 - Emergencias Ayto Cordoba",
-      "articulo": "Artículo 6",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 98",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 98 de la Ley 7/1985 (LBRL), ¿a qué organismo corresponde la selección, formación y habilitación de los funcionarios de administración local con habilitación de carácter nacional?",
       "opciones": [
@@ -3375,8 +3375,8 @@
     },
     {
       "id": 280,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 30",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 2",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 2 de el TREBEP (Estatuto Básico del Empleado Público), ¿cuál de los siguientes colectivos NO forma parte directa de su ámbito de aplicación principal?",
       "opciones": [
@@ -3390,8 +3390,8 @@
     },
     {
       "id": 279,
-      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "articulo": "Artículo 10",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 49 de la Ley Orgánica 3/2007 de Igualdad, ¿qué finalidad persigue la posibilidad de autorizar permutas de viviendas protegidas?",
       "opciones": [
@@ -3405,8 +3405,8 @@
     },
     {
       "id": 278,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 122",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 41",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 41 del TREBEP sobre los representantes legales de los funcionarios, ¿cuál de las siguientes garantías es correcta?",
       "opciones": [
@@ -3450,8 +3450,8 @@
     },
     {
       "id": 275,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 23",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 22",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 22 de la Ley 7/1985 (LBRL), ¿cómo está integrado el Pleno municipal y quién lo preside?",
       "opciones": [
@@ -3481,7 +3481,7 @@
     {
       "id": 273,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 20",
+      "articulo": "Artículo 134",
       "modalidad": "negativa",
       "pregunta": "Según el art. 134 de la Ley 7/1985 (LBRL), señale la afirmación INCORRECTA sobre la gestión económico-financiera:",
       "opciones": [
@@ -3495,8 +3495,8 @@
     },
     {
       "id": 272,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 61",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 24",
       "modalidad": "directa",
       "pregunta": "Según el artículo 24 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué derecho laboral asiste a la funcionaria víctima de violencia de género?",
       "opciones": [
@@ -3510,8 +3510,8 @@
     },
     {
       "id": 271,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 104",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 31",
       "modalidad": "directa",
       "pregunta": "Según el artículo 31 de el TREBEP (Estatuto Básico del Empleado Público), ¿qué derecho tienen los empleados públicos para la determinación de sus condiciones de trabajo?",
       "opciones": [
@@ -3525,8 +3525,8 @@
     },
     {
       "id": 270,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 22",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 5",
       "modalidad": "directa",
       "pregunta": "Según el artículo 5 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué deben prever las Administraciones competentes ante un cambio de residencia por violencia de género?",
       "opciones": [
@@ -3540,8 +3540,8 @@
     },
     {
       "id": 269,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 119",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 85",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 85 del TREBEP (Estatuto Básico del Empleado Público), ¿cuál de las siguientes opciones es una situación administrativa de los funcionarios de carrera?",
       "opciones": [
@@ -3556,7 +3556,7 @@
     {
       "id": 268,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 11",
+      "articulo": "Artículo 125",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 125 de la Ley 7/1985 (LBRL), ¿qué cargo municipal nombra libremente a los Tenientes de Alcalde entre los concejales de la Junta de Gobierno Local?",
       "opciones": [
@@ -3571,7 +3571,7 @@
     {
       "id": 267,
       "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 19",
+      "articulo": "Fragmento 15",
       "modalidad": "repaso",
       "pregunta": "Según el temario sobre máquinas y papel, ¿cuál es la resolución destinada específicamente a imágenes para pantalla o aplicaciones web?",
       "opciones": [
@@ -3585,8 +3585,8 @@
     },
     {
       "id": 266,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 39",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 11",
       "modalidad": "repaso",
       "pregunta": "Según el Temario de Porteros/as del Ayuntamiento de Córdoba sobre tipos de papel, ¿con qué tipo de pasta se fabrica habitualmente el papel prensa?",
       "opciones": [
@@ -3600,8 +3600,8 @@
     },
     {
       "id": 265,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 12",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 33",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 22 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben incluir las Administraciones educativas en los planes de formación del profesorado?",
       "opciones": [
@@ -3616,7 +3616,7 @@
     {
       "id": 264,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 15",
+      "articulo": "Artículo 129",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 129 de la Ley 7/1985 (LBRL) sobre la asesoría jurídica, su titular será nombrado y separado por:",
       "opciones": [
@@ -3630,8 +3630,8 @@
     },
     {
       "id": 263,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 64",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 27",
       "modalidad": "repaso",
       "pregunta": "Según el art. 27 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cuál es el importe base de la ayuda de pago único para víctimas si no hay discapacidad?",
       "opciones": [
@@ -3690,8 +3690,8 @@
     },
     {
       "id": 259,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 132",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 53",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 53 del TREBEP, ¿cómo deben ajustar los empleados públicos su actuación en relación con la Administración y los ciudadanos?",
       "opciones": [
@@ -3720,8 +3720,8 @@
     },
     {
       "id": 257,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 31",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 29",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 29 de la Ley 7/1985 (LBRL), ¿a quiénes corresponde el gobierno y la administración municipales en el régimen de Concejo Abierto?",
       "opciones": [
@@ -3735,8 +3735,8 @@
     },
     {
       "id": 256,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 29",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 27",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 27 de la Ley 7/1985 (LBRL), ¿cuántos años como mínimo debe comprender la duración de una delegación de competencias a los Municipios?",
       "opciones": [
@@ -3751,7 +3751,7 @@
     {
       "id": 255,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 8",
+      "articulo": "Artículo 122",
       "modalidad": "repaso",
       "pregunta": "Según el art. 122 de la Ley 7/1985 (LBRL), ¿quién convoca y preside el Pleno municipal, salvo los supuestos previstos en la ley?",
       "opciones": [
@@ -3780,8 +3780,8 @@
     },
     {
       "id": 253,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 1",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 28",
       "modalidad": "negativa",
       "pregunta": "Según el artículo 28 de la Ley Orgánica 1/2004 contra la Violencia de Género, señale la afirmación INCORRECTA respecto al acceso a la vivienda y residencias:",
       "opciones": [
@@ -3795,8 +3795,8 @@
     },
     {
       "id": 252,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 10",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 56",
       "modalidad": "directa",
       "pregunta": "Según el artículo 56 de la Ley Orgánica 3/2007 de Igualdad, ¿qué se reconocerá con la misma finalidad de proteger la maternidad y facilitar la conciliación?",
       "opciones": [
@@ -3840,8 +3840,8 @@
     },
     {
       "id": 249,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 6",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 9",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 9 de la Ley 12/2007 de Igualdad de Andalucía, ¿qué deben garantizar las Administraciones públicas de Andalucía en sus políticas?",
       "opciones": [
@@ -3870,8 +3870,8 @@
     },
     {
       "id": 247,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 104 bis",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 32",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 32 del TREBEP, ¿cómo se rige la negociación colectiva y participación del personal laboral de las Administraciones Públicas?",
       "opciones": [
@@ -3900,8 +3900,8 @@
     },
     {
       "id": 245,
-      "tema": "Tema13 - Emergencias Ayto Cordoba",
-      "articulo": "Artículo 5",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 97",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 97 de la Ley 7/1985 (LBRL), ¿dónde deben publicarse las bases de las convocatorias de pruebas selectivas para la función pública local?",
       "opciones": [
@@ -3916,7 +3916,7 @@
     {
       "id": 244,
       "tema": "Tema10 - Relaciones - Administración",
-      "articulo": "Fragmento 13",
+      "articulo": "Fragmento 14",
       "modalidad": "repaso",
       "pregunta": "Según la normativa sobre relaciones electrónicas con la Administración, ¿qué ocurre al presentar un documento en el registro?",
       "opciones": [
@@ -3930,8 +3930,8 @@
     },
     {
       "id": 243,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 9",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 55",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 55 de la Ley Orgánica 3/2007 de Igualdad, la aprobación de convocatorias de pruebas selectivas de empleo público deberá acompañarse de:",
       "opciones": [
@@ -3945,8 +3945,8 @@
     },
     {
       "id": 242,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 11",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 21",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el Artículo 21 de la Ley Orgánica 3/2007 de Igualdad, la Administración fomentará la colaboración para asegurar formación específica en materia de igualdad en los cursos destinados a:",
       "opciones": [
@@ -3960,8 +3960,8 @@
     },
     {
       "id": 241,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 21",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 29 bis de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre la protección de la infancia y la adolescencia:",
       "opciones": [
@@ -3975,8 +3975,8 @@
     },
     {
       "id": 240,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 7",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 34",
       "modalidad": "directa",
       "pregunta": "Según el artículo 34 de la Ley Orgánica 3/2007 de Igualdad, ¿qué órgano determina anualmente los contratos de la Administración General del Estado que obligatoriamente deben incluir medidas de igualdad?",
       "opciones": [
@@ -3991,7 +3991,7 @@
     {
       "id": 239,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 18",
+      "articulo": "Artículo 132",
       "modalidad": "directa",
       "pregunta": "Según el artículo 132 de la Ley 7/1985 (LBRL), ¿qué órgano municipal se crea para la defensa de los derechos de los vecinos ante la Administración local?",
       "opciones": [
@@ -4020,8 +4020,8 @@
     },
     {
       "id": 237,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 60",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 12",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 12 de la Ley Orgánica 3/2007 de Igualdad, ¿quién está legitimado exclusivamente en los litigios sobre acoso sexual y acoso por razón de sexo?",
       "opciones": [
@@ -4035,8 +4035,8 @@
     },
     {
       "id": 236,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 32",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 8",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 8 de la Ley Orgánica 3/2007 de Igualdad, ¿cada cuánto tiempo aprobará el Consejo de Gobierno el Plan integral contra la violencia de género?",
       "opciones": [
@@ -4050,8 +4050,8 @@
     },
     {
       "id": 235,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 2",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 28 bis",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 28 bis de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué derecho se reconoce a las víctimas?",
       "opciones": [
@@ -4065,8 +4065,8 @@
     },
     {
       "id": 234,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 26",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 35",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 35 de el RD 2568/1986 (ROF), ¿cuál de los siguientes es considerado un órgano necesario del Ayuntamiento?",
       "opciones": [
@@ -4080,8 +4080,8 @@
     },
     {
       "id": 233,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 15",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 33",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 33 de la Ley 12/2007 de Igualdad de Andalucía, ¿qué ámbito abarca la adopción de medidas para una protección eficaz frente al acoso sexual?",
       "opciones": [
@@ -4095,8 +4095,8 @@
     },
     {
       "id": 232,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 34",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 17",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 17.3 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué consideración jurídica tienen los servicios de acogida y asistencia social integral?",
       "opciones": [
@@ -4110,8 +4110,8 @@
     },
     {
       "id": 231,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 27",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 55",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 55 de el RD 2568/1986 (ROF), ¿cuál de los siguientes es considerado un órgano necesario de la Diputación Provincial?",
       "opciones": [
@@ -4125,8 +4125,8 @@
     },
     {
       "id": 230,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 24",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 31",
       "modalidad": "caso_practico",
       "pregunta": "Según el art. 31 de la Ley 13/2007 de Medidas de Prevención y Protección Integral contra la Violencia de Género, los planes de colaboración implicarán a:",
       "opciones": [
@@ -4141,7 +4141,7 @@
     {
       "id": 229,
       "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 34",
+      "articulo": "Fragmento 33",
       "modalidad": "negativa",
       "pregunta": "Según el temario sobre maquinaria y materiales de oficina, en relación con las guillotinas manuales para papel, señale la afirmación INCORRECTA:",
       "opciones": [
@@ -4170,8 +4170,8 @@
     },
     {
       "id": 227,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 19",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 1",
       "modalidad": "directa",
       "pregunta": "Según el artículo 1 de la Ley 12/2007 de Igualdad de Andalucía, ¿cuál es el objeto principal de la citada ley?",
       "opciones": [
@@ -4215,8 +4215,8 @@
     },
     {
       "id": 224,
-      "tema": "Tema13 - Emergencias Ayto Cordoba",
-      "articulo": "Artículo 6",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 98",
       "modalidad": "repaso",
       "pregunta": "Según el art. 98 de la Ley 7/1985 (LBRL), ¿en qué cuerpo ingresan quienes obtienen la habilitación de carácter nacional?",
       "opciones": [
@@ -4230,8 +4230,8 @@
     },
     {
       "id": 223,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 41",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 11",
       "modalidad": "repaso",
       "pregunta": "Según el temario sobre características del papel, ¿cómo se denomina también al papel vegetal debido a sus propiedades y usos culinarios?",
       "opciones": [
@@ -4245,8 +4245,8 @@
     },
     {
       "id": 222,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 32",
       "modalidad": "repaso",
       "pregunta": "Según el art. 32 de la Ley 12/2007 de Igualdad de Andalucía, ¿cada cuánto tiempo elaborarán planes de igualdad en el empleo la Administración de la Junta?",
       "opciones": [
@@ -4260,8 +4260,8 @@
     },
     {
       "id": 221,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 89",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 22",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 22 de la Ley Orgánica 3/2007 de Igualdad, ¿qué podrán establecer las corporaciones locales para avanzar hacia un reparto equitativo de los tiempos?",
       "opciones": [
@@ -4275,8 +4275,8 @@
     },
     {
       "id": 220,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 59",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 11",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el artículo 11 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo deben ser las acciones positivas adoptadas por los Poderes Públicos en favor de las mujeres?",
       "opciones": [
@@ -4291,7 +4291,7 @@
     {
       "id": 219,
       "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 6",
+      "articulo": "Fragmento 7",
       "modalidad": "negativa",
       "pregunta": "En relación con los componentes y funcionamiento de las máquinas fotocopiadoras, señale la afirmación INCORRECTA:",
       "opciones": [
@@ -4306,7 +4306,7 @@
     {
       "id": 218,
       "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 7",
+      "articulo": "Artículo 92",
       "modalidad": "directa",
       "pregunta": "Según el artículo 92 de el TREBEP (Estatuto Básico del Empleado Público), ¿por qué norma se rige con carácter general el personal laboral?",
       "opciones": [
@@ -4351,7 +4351,7 @@
     {
       "id": 215,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 21",
+      "articulo": "Artículo 135",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 135 de la Ley 7/1985 (LBRL), ¿qué órgano de los municipios de gran población está facultado para crear un órgano de gestión tributaria?",
       "opciones": [
@@ -4365,8 +4365,8 @@
     },
     {
       "id": 214,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 91",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 9",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 9 de el TREBEP (Estatuto Básico del Empleado Público), ¿cómo se denominan quienes están vinculados a una Administración por una relación estatutaria para servicios permanentes?",
       "opciones": [
@@ -4380,8 +4380,8 @@
     },
     {
       "id": 213,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 36",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 89",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 89 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cómo se integra el personal al servicio de las entidades locales?",
       "opciones": [
@@ -4395,8 +4395,8 @@
     },
     {
       "id": 212,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 86",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 19",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 19 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben incorporar los proyectos de disposiciones de carácter general sometidos al Consejo de Ministros?",
       "opciones": [
@@ -4410,8 +4410,8 @@
     },
     {
       "id": 211,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 23",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 22",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 22 de la Ley 7/1985 (LBRL), ¿a qué órgano municipal corresponde la aprobación inicial del planeamiento general y de las ordenanzas?",
       "opciones": [
@@ -4426,7 +4426,7 @@
     {
       "id": 210,
       "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 18",
+      "articulo": "Fragmento 16",
       "modalidad": "negativa",
       "pregunta": "En relación con los conceptos básicos de escaneo de documentos y manejo de máquinas de oficina, señale la afirmación INCORRECTA:",
       "opciones": [
@@ -4440,8 +4440,8 @@
     },
     {
       "id": 209,
-      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "articulo": "Artículo 10",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "directa",
       "pregunta": "Según el artículo 49 de la Ley Orgánica 3/2007 de Igualdad, ¿cuál es el fin principal de autorizar permutas de viviendas protegidas para mujeres?",
       "opciones": [
@@ -4470,8 +4470,8 @@
     },
     {
       "id": 207,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 30",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 2",
       "modalidad": "directa",
       "pregunta": "Según el artículo 2 de el TREBEP (Estatuto Básico del Empleado Público), ¿a qué personal de las Administraciones Públicas se aplica este Estatuto?",
       "opciones": [
@@ -4485,8 +4485,8 @@
     },
     {
       "id": 206,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 45",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 6",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 6 del TREBEP, ¿qué órganos aprobarán las leyes reguladoras de la Función Pública en el desarrollo de este Estatuto?",
       "opciones": [
@@ -4500,8 +4500,8 @@
     },
     {
       "id": 205,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 12",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 119",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 22 de la Ley Orgánica 3/2007 de Igualdad, ¿quiénes adoptarán medidas para incluir formación en igualdad de género en los planes de profesorado?",
       "opciones": [
@@ -4515,8 +4515,8 @@
     },
     {
       "id": 204,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 15",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 34",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el artículo 25 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo impulsará la Administración la formación de los profesionales de los medios de comunicación?",
       "opciones": [
@@ -4530,8 +4530,8 @@
     },
     {
       "id": 203,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 12",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 13",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 13 de la Ley 12/2007 de Igualdad de Andalucía, señale la afirmación INCORRECTA sobre ayudas y subvenciones:",
       "opciones": [
@@ -4545,8 +4545,8 @@
     },
     {
       "id": 202,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 19",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 5",
       "modalidad": "directa",
       "pregunta": "Según el Temario de Porteros/as del Ayuntamiento de Córdoba (Tema 12), ¿a qué uso o destino corresponden las imágenes con una resolución de 300 ppp?",
       "opciones": [
@@ -4576,7 +4576,7 @@
     {
       "id": 200,
       "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 15",
+      "articulo": "Artículo 129",
       "modalidad": "directa",
       "pregunta": "Según el artículo 129 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿a qué órgano corresponde nombrar y separar al titular de la asesoría jurídica?",
       "opciones": [
@@ -4590,8 +4590,8 @@
     },
     {
       "id": 199,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 42",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 3",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 3 del TREBEP (Estatuto Básico del Empleado Público), ¿cómo se rige el personal funcionario de las entidades locales?",
       "opciones": [
@@ -4605,8 +4605,8 @@
     },
     {
       "id": 198,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 52",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 6",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 6 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se denomina la situación en que una disposición aparentemente neutra pone a un sexo en desventaja?",
       "opciones": [
@@ -4635,8 +4635,8 @@
     },
     {
       "id": 196,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 119",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 85",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 85 del TREBEP (Estatuto Básico del Empleado Público), señale la afirmación INCORRECTA sobre las situaciones administrativas de los funcionarios de carrera:",
       "opciones": [
@@ -4650,8 +4650,8 @@
     },
     {
       "id": 195,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 64",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 27",
       "modalidad": "directa",
       "pregunta": "Según el artículo 27 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cuál es el importe base de la ayuda de pago único para las víctimas de violencia de género?",
       "opciones": [
@@ -4680,8 +4680,8 @@
     },
     {
       "id": 193,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 14",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 24",
       "modalidad": "directa",
       "pregunta": "Según el artículo 24 de la Ley Orgánica 3/2007 de Igualdad, los planes de salud incluirán formación para el personal sanitario para abordar:",
       "opciones": [
@@ -4695,8 +4695,8 @@
     },
     {
       "id": 192,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 11",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 46",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 46 del TREBEP sobre el derecho de reunión, ¿qué porcentaje mínimo del colectivo convocado deben sumar los empleados públicos para poder convocarla?",
       "opciones": [
@@ -4710,8 +4710,8 @@
     },
     {
       "id": 191,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 8",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 39",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 39 de el TREBEP (Estatuto Básico del Empleado Público), ¿qué órganos específicos representan a los funcionarios en las unidades electorales?",
       "opciones": [
@@ -4725,8 +4725,8 @@
     },
     {
       "id": 190,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 31",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 119",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 119 del RD 2568/1986 (ROF), ¿cuál de los siguientes órganos figura como un órgano complementario en todos los municipios?",
       "opciones": [
@@ -4740,8 +4740,8 @@
     },
     {
       "id": 189,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 47",
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 17",
       "modalidad": "repaso",
       "pregunta": "Según la normativa sobre práctica de notificaciones, en los procedimientos iniciados a solicitud del interesado, ¿cómo se debe realizar la notificación?",
       "opciones": [
@@ -4755,8 +4755,8 @@
     },
     {
       "id": 188,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 1",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 33",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 33 de la Ley Orgánica 3/2007 de Igualdad, ¿quién establecerá medidas específicas para la prevención y atención de la violencia de género en los planes de salud?",
       "opciones": [
@@ -4770,8 +4770,8 @@
     },
     {
       "id": 187,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 29",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 35",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 35 del RD 2568/1986 (ROF), ¿cuál de los siguientes es considerado un órgano necesario del Ayuntamiento?",
       "opciones": [
@@ -4785,8 +4785,8 @@
     },
     {
       "id": 186,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 27",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 33",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el artículo 33 del RD 2568/1986 (ROF), al dirigirse formalmente al Alcalde de una capital de provincia como Córdoba, ¿qué tratamiento protocolario le corresponde?",
       "opciones": [
@@ -4800,8 +4800,8 @@
     },
     {
       "id": 185,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 12",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 12",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 12 de la Constitución Española, señale la afirmación INCORRECTA sobre la mayoría de edad:",
       "opciones": [
@@ -4815,8 +4815,8 @@
     },
     {
       "id": 184,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 129",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 3",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 3 de la Ley Orgánica 3/2007 de Igualdad, ¿en qué consiste fundamentalmente el principio de igualdad de trato entre mujeres y hombres?",
       "opciones": [
@@ -4830,8 +4830,8 @@
     },
     {
       "id": 183,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 9",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 18",
       "modalidad": "directa",
       "pregunta": "Según el artículo 18 de la Ley Orgánica 1/2004 de Medidas de Protección Integral contra la Violencia de Género, ¿qué derecho se reconoce a las víctimas en relación con su situación?",
       "opciones": [
@@ -4845,8 +4845,8 @@
     },
     {
       "id": 182,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 6",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 23",
       "modalidad": "directa",
       "pregunta": "Según el artículo 23 de la Ley Orgánica 3/2007 de Igualdad, ¿qué debe incluir el sistema educativo entre sus fines principales?",
       "opciones": [
@@ -4861,7 +4861,7 @@
     {
       "id": 181,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 6",
+      "articulo": "Artículo 1",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 1 de la Ley Orgánica 3/2007 de Igualdad, ¿cuál es uno de los objetos principales de dicha ley en relación con la violencia machista?",
       "opciones": [
@@ -4876,7 +4876,7 @@
     {
       "id": 180,
       "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 22",
+      "articulo": "Artículo 150",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 150.2 de la Constitución Española, ¿mediante qué norma jurídica puede el Estado transferir o delegar facultades de titularidad estatal a las Comunidades Autónomas?",
       "opciones": [
@@ -4890,8 +4890,8 @@
     },
     {
       "id": 179,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 55",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 6",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 6 de la Ley 7/1985 (LBRL), ¿con qué principios deben actuar y servir las entidades locales los intereses públicos?",
       "opciones": [
@@ -4905,8 +4905,8 @@
     },
     {
       "id": 178,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 10",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 27",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 27 de la Ley Orgánica 3/2007 de Igualdad, dentro de la protección de la salud laboral, las Administraciones públicas deben considerar específicamente:",
       "opciones": [
@@ -4920,8 +4920,8 @@
     },
     {
       "id": 177,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 35",
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 1",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el Tema 10 sobre relaciones con la Administración, cuando un ciudadano acude a la conserjería para mostrar su disconformidad con un servicio municipal, ¿ante qué vía nos encontramos?",
       "opciones": [
@@ -4935,8 +4935,8 @@
     },
     {
       "id": 176,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 9",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 12",
       "modalidad": "negativa",
       "pregunta": "Según el art. 57 bis de la Ley Orgánica 3/2007 de Igualdad, ¿cuál de las siguientes afirmaciones sobre la ventanilla única es INCORRECTA?",
       "opciones": [
@@ -4950,8 +4950,8 @@
     },
     {
       "id": 175,
-      "tema": "Tema13 - Emergencias Ayto Cordoba",
-      "articulo": "Artículo 5",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 22",
       "modalidad": "directa",
       "pregunta": "Según el artículo 22 del TREBEP, ¿cómo se clasifican las retribuciones de los funcionarios de carrera?",
       "opciones": [
@@ -4965,8 +4965,8 @@
     },
     {
       "id": 174,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 2",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 34",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 34 de la Ley Orgánica 3/2007 de Igualdad, ¿a qué área específica debe prestar especial atención el Sistema Sanitario Público con las víctimas de violencia de género?",
       "opciones": [
@@ -4980,8 +4980,8 @@
     },
     {
       "id": 173,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 104 bis",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 15",
       "modalidad": "directa",
       "pregunta": "Según el artículo 15 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿qué órgano redacta la propuesta técnica sobre los puestos que precisan vigilancia obligatoria de la salud?",
       "opciones": [
@@ -4996,7 +4996,7 @@
     {
       "id": 172,
       "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 17",
+      "articulo": "Artículo 145",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 145 de la Constitución Española, ¿qué regla se establece en ningún caso respecto a las Comunidades Autónomas?",
       "opciones": [
@@ -5010,8 +5010,8 @@
     },
     {
       "id": 171,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 74",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 32",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 32 de la Ley 12/2007 de Igualdad de Andalucía, ¿con qué periodicidad elaborarán planes de igualdad en el empleo la Administración de la Junta y sus agencias?",
       "opciones": [
@@ -5025,8 +5025,8 @@
     },
     {
       "id": 170,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 28",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 34",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 34 del Real Decreto 2568/1986 (ROF), ¿qué tratamiento corresponde al Presidente de la Diputación Provincial de Barcelona?",
       "opciones": [
@@ -5040,8 +5040,8 @@
     },
     {
       "id": 169,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 14",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 14",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 14 de la Constitución Española, al atender a un ciudadano en la conserjería de un edificio municipal, ¿cómo debe actuar el Ordenanza respecto a la igualdad?",
       "opciones": [
@@ -5055,8 +5055,8 @@
     },
     {
       "id": 168,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 27",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 75",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 75 del TREBEP, señale la afirmación INCORRECTA sobre la regulación de los cuerpos y escalas de funcionarios:",
       "opciones": [
@@ -5070,8 +5070,8 @@
     },
     {
       "id": 167,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 32",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "directa",
       "pregunta": "Según el artículo 46 bis de la Ley Orgánica 3/2007 de Igualdad, ¿quiénes tienen derecho a la prestación económica anual en caso de violencia de género?",
       "opciones": [
@@ -5086,7 +5086,7 @@
     {
       "id": 166,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 34",
+      "articulo": "Artículo 27",
       "modalidad": "directa",
       "pregunta": "Según el artículo 25 bis de la Ley Orgánica 3/2007 de Igualdad, ¿qué Administración promoverá la formación específica en materia de violencia de género en los servicios sociales?",
       "opciones": [
@@ -5101,7 +5101,7 @@
     {
       "id": 165,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 15",
+      "articulo": "Artículo 8",
       "modalidad": "directa",
       "pregunta": "Según el artículo 8 de la Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres, ¿cada cuánto tiempo aprobará el Consejo de Gobierno el Plan integral de sensibilización?",
       "opciones": [
@@ -5116,7 +5116,7 @@
     {
       "id": 164,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 17",
+      "articulo": "Artículo 10",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 10 de la Ley Orgánica 3/2007 de Igualdad, ¿cuál es el objetivo principal que debe impulsar la Administración de la Junta de Andalucía?",
       "opciones": [
@@ -5130,8 +5130,8 @@
     },
     {
       "id": 163,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 26",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 74",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 74 del TREBEP (Estatuto Básico del Empleado Público), ¿cómo estructuran las Administraciones Públicas su organización?",
       "opciones": [
@@ -5145,8 +5145,8 @@
     },
     {
       "id": 162,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 60",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 12",
       "modalidad": "repaso",
       "pregunta": "Según el art. 12 de la Ley 12/2007 de Igualdad de Andalucía, ¿dónde señalarán los órganos de contratación la preferencia en la adjudicación para empresas con medidas de igualdad?",
       "opciones": [
@@ -5160,8 +5160,8 @@
     },
     {
       "id": 161,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 8",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 8",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 8 de la Constitución Española, ¿qué componentes integran las Fuerzas Armadas?",
       "opciones": [
@@ -5175,8 +5175,8 @@
     },
     {
       "id": 160,
-      "tema": "Tema10 - Relaciones - Administración",
-      "articulo": "Fragmento 13",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 93",
       "modalidad": "repaso",
       "pregunta": "Según el art. 93.2 de la Ley 7/1985 (LBRL), ¿quién fija la cuantía global de las retribuciones complementarias de los funcionarios locales?",
       "opciones": [
@@ -5190,8 +5190,8 @@
     },
     {
       "id": 159,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 11",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 42 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se garantizará la atención de emergencia a las víctimas de violencia de género si así lo solicita la víctima?",
       "opciones": [
@@ -5205,8 +5205,8 @@
     },
     {
       "id": 158,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 12",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 44 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se organiza la tipología de los centros de atención integral y acogida?",
       "opciones": [
@@ -5220,8 +5220,8 @@
     },
     {
       "id": 157,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 2",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 2",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el Artículo 2 de la Constitución Española, cuando un ciudadano pregunta en conserjería sobre la organización del Estado, ¿cómo se fundamenta este?",
       "opciones": [
@@ -5235,8 +5235,8 @@
     },
     {
       "id": 156,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 54",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 9 bis",
       "modalidad": "negativa",
       "pregunta": "Según el artículo 9 bis de la Ley 12/2007 de Igualdad de Andalucía, señale la afirmación INCORRECTA sobre la capacitación del personal:",
       "opciones": [
@@ -5250,8 +5250,8 @@
     },
     {
       "id": 155,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 45",
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 15",
       "modalidad": "directa",
       "pregunta": "En materia de notificaciones administrativas, según el temario sobre relaciones con la Administración, ¿cuál es el plazo establecido para realizar la notificación desde que se dicta el acto?",
       "opciones": [
@@ -5265,8 +5265,8 @@
     },
     {
       "id": 154,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 89",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 4",
       "modalidad": "directa",
       "pregunta": "Según el artículo 4 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué etapa educativa contribuirá a desarrollar en el alumnado la capacidad para relacionarse de forma pacífica y valorar la igualdad de oportunidades?",
       "opciones": [
@@ -5295,8 +5295,8 @@
     },
     {
       "id": 152,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 31",
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 1",
       "modalidad": "repaso",
       "pregunta": "Según el Tema de Relaciones y Administración sobre información administrativa, ¿a quién se facilita la información de carácter general?",
       "opciones": [
@@ -5310,8 +5310,8 @@
     },
     {
       "id": 151,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 25",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 35",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 35 de la Ley Orgánica 3/2007 de Igualdad, ¿dónde determinan las Administraciones públicas los ámbitos para valorar la igualdad en las subvenciones?",
       "opciones": [
@@ -5325,8 +5325,8 @@
     },
     {
       "id": 149,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 9",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 26",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 26 de la Ley Orgánica 3/2007 de Igualdad, ¿qué actuación deben desarrollar las administraciones en el ámbito de la creación artística?",
       "opciones": [
@@ -5340,8 +5340,8 @@
     },
     {
       "id": 148,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 13",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 47 bis",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 47 bis de el TREBEP (Estatuto Básico del Empleado Público), señale la afirmación INCORRECTA sobre el teletrabajo:",
       "opciones": [
@@ -5355,8 +5355,8 @@
     },
     {
       "id": 147,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 21",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 55",
       "modalidad": "directa",
       "pregunta": "Según el artículo 55 del TREBEP (Estatuto Básico del Empleado Público), el acceso al empleo público se rige constitucionalmente por los principios de:",
       "opciones": [
@@ -5370,8 +5370,8 @@
     },
     {
       "id": 146,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 86",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 1",
       "modalidad": "directa",
       "pregunta": "Según el art. 1 de la Ley Orgánica 1/2004, ¿cuál es el objeto principal de esta norma?",
       "opciones": [
@@ -5385,8 +5385,8 @@
     },
     {
       "id": 145,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 41",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 41",
       "modalidad": "directa",
       "pregunta": "Según el artículo 41 de la Constitución Española, ¿qué régimen mantendrán los poderes públicos para todos los ciudadanos?",
       "opciones": [
@@ -5400,8 +5400,8 @@
     },
     {
       "id": 144,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 38",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 8",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 8 del TREBEP (Estatuto Básico del Empleado Público), ¿cómo se definen los empleados públicos?",
       "opciones": [
@@ -5415,8 +5415,8 @@
     },
     {
       "id": 143,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 32",
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 2",
       "modalidad": "repaso",
       "pregunta": "En materia de atención al ciudadano, ¿qué tipo de información administrativa orienta sobre los fines, competencias, organización y servicios de la Administración andaluza?",
       "opciones": [
@@ -5430,8 +5430,8 @@
     },
     {
       "id": 142,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 9 bis",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 41 de la Ley Orgánica 3/2007 de Igualdad, ¿qué corresponde asumir a los municipios en relación con las mujeres víctimas de violencia de género?",
       "opciones": [
@@ -5446,7 +5446,7 @@
     {
       "id": 140,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 55",
+      "articulo": "Artículo 26",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 26 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se garantiza el derecho a recibir información a las mujeres extranjeras víctimas de violencia de género?",
       "opciones": [
@@ -5460,8 +5460,8 @@
     },
     {
       "id": 139,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 45",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 90",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 90 de el TREBEP (Estatuto Básico del Empleado Público), ¿qué consecuencia directa produce la sanción de suspensión firme que exceda de seis meses?",
       "opciones": [
@@ -5475,8 +5475,8 @@
     },
     {
       "id": 138,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 12",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 59",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 59 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben establecer las Administraciones públicas de Andalucía contra la violencia de género?",
       "opciones": [
@@ -5490,8 +5490,8 @@
     },
     {
       "id": 137,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 91",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 95",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 95 del TREBEP, si un Ordenanza abandona su puesto en la recepción municipal o no se hace cargo voluntariamente de sus funciones, comete una falta:",
       "opciones": [
@@ -5505,8 +5505,8 @@
     },
     {
       "id": 136,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 31",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 31",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 31 de la Constitución Española, señale la afirmación INCORRECTA sobre el sostenimiento de los gastos públicos:",
       "opciones": [
@@ -5520,8 +5520,8 @@
     },
     {
       "id": 135,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 39",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 39",
       "modalidad": "directa",
       "pregunta": "Según el artículo 39 de la Constitución Española, ¿cómo son considerados los hijos ante la ley con independencia de su filiación?",
       "opciones": [
@@ -5536,7 +5536,7 @@
     {
       "id": 134,
       "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 11",
+      "articulo": "Artículo 139",
       "modalidad": "directa",
       "pregunta": "Según el artículo 139.1 de la Constitución Española, todos los españoles tienen...",
       "opciones": [
@@ -5550,8 +5550,8 @@
     },
     {
       "id": 133,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 43",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 43",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 43 de la Constitución Española, ¿a quién compete organizar y tutelar la salud pública mediante medidas preventivas?",
       "opciones": [
@@ -5565,8 +5565,8 @@
     },
     {
       "id": 132,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 36",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 6",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 6 del TREBEP (Estatuto Básico del Empleado Público), ¿quiénes aprobarán las leyes reguladoras de la Función Pública en desarrollo de este Estatuto?",
       "opciones": [
@@ -5580,8 +5580,8 @@
     },
     {
       "id": 130,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 16",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 50",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 50 del TREBEP, ¿cuántos días hábiles de vacaciones retribuidas tienen derecho a disfrutar los funcionarios públicos cada año natural?",
       "opciones": [
@@ -5595,8 +5595,8 @@
     },
     {
       "id": 129,
-      "tema": "Tema13 - Emergencias Ayto Cordoba",
-      "articulo": "Artículo 8",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 25",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 25 de el TREBEP (Estatuto Básico del Empleado Público), los funcionarios interinos percibirán las retribuciones básicas y pagas extraordinarias correspondientes a:",
       "opciones": [
@@ -5610,8 +5610,8 @@
     },
     {
       "id": 128,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 130",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 4",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 4 de la Ley Orgánica 3/2007 de Igualdad, la igualdad de trato y de oportunidades entre mujeres y hombres es:",
       "opciones": [
@@ -5625,8 +5625,8 @@
     },
     {
       "id": 127,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 147",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 17",
       "modalidad": "repaso",
       "pregunta": "Según el art. 17 de la Ley 7/1985 (LBRL), ¿a quién corresponde la formación, mantenimiento, revisión y custodia del Padrón municipal?",
       "opciones": [
@@ -5640,8 +5640,8 @@
     },
     {
       "id": 126,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 13",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 61",
       "modalidad": "repaso",
       "pregunta": "Según el art. 45 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo facilita la Administración andaluza el ingreso en centros a mujeres víctimas de violencia de género con problemas añadidos?",
       "opciones": [
@@ -5655,8 +5655,8 @@
     },
     {
       "id": 125,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 1",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 1 de la Constitución Española, al informar a un ciudadano en el Ayuntamiento de Córdoba sobre la forma política del Estado, ¿qué le indicarías?",
       "opciones": [
@@ -5670,8 +5670,8 @@
     },
     {
       "id": 124,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 11",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 46",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 46 de el TREBEP (Estatuto Básico del Empleado Público), señale la afirmación INCORRECTA sobre el derecho de reunión:",
       "opciones": [
@@ -5685,8 +5685,8 @@
     },
     {
       "id": 123,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 8",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 39",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 39 de el TREBEP (Estatuto Básico del Empleado Público), ¿qué órgano específico de representación corresponde a las unidades electorales de 50 o más funcionarios?",
       "opciones": [
@@ -5700,8 +5700,8 @@
     },
     {
       "id": 122,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 47",
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 17",
       "modalidad": "directa",
       "pregunta": "Según la normativa sobre práctica de notificaciones administrativas, ¿qué ocurre si el interesado rechaza una notificación?",
       "opciones": [
@@ -5715,8 +5715,8 @@
     },
     {
       "id": 121,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 6",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 33",
       "modalidad": "directa",
       "pregunta": "Según el artículo 37 de la Ley Orgánica 3/2007 de Igualdad, ¿qué profesionales integran las unidades de valoración integral de la violencia de género?",
       "opciones": [
@@ -5730,8 +5730,8 @@
     },
     {
       "id": 120,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 42",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 87",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 87 del TREBEP, ¿qué retribuciones perciben los funcionarios de carrera que se encuentren en la situación de servicios especiales?",
       "opciones": [
@@ -5745,8 +5745,8 @@
     },
     {
       "id": 119,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 125",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 20",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 20 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿qué contratos temporales están EXCLUIDOS del derecho a indemnización por finalización?",
       "opciones": [
@@ -5760,8 +5760,8 @@
     },
     {
       "id": 118,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 31",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 119",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 119 del RD 2568/1986 (ROF), ¿cuál de los siguientes órganos tiene la consideración de complementario en todos los municipios?",
       "opciones": [
@@ -5775,8 +5775,8 @@
     },
     {
       "id": 117,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 52",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 8",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el artículo 8 de la Ley 12/2007 de Igualdad de Andalucía, ¿qué órgano emite el informe de evaluación de impacto de género sobre el proyecto de Ley del Presupuesto?",
       "opciones": [
@@ -5791,7 +5791,7 @@
     {
       "id": 116,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 6",
+      "articulo": "Artículo 1",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 1 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre el objeto de dicha Ley:",
       "opciones": [
@@ -5805,8 +5805,8 @@
     },
     {
       "id": 115,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 1",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 33",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 33 de la Ley Orgánica 3/2007 de Igualdad, ¿qué instrumento establecerá medidas específicas para la prevención y atención de la violencia de género?",
       "opciones": [
@@ -5820,8 +5820,8 @@
     },
     {
       "id": 114,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 29",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 35",
       "modalidad": "directa",
       "pregunta": "Según el artículo 35 del RD 2568/1986 (ROF), ¿cuál de los siguientes órganos NO es considerado un órgano necesario del Ayuntamiento?",
       "opciones": [
@@ -5835,8 +5835,8 @@
     },
     {
       "id": 113,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 127",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 1",
       "modalidad": "directa",
       "pregunta": "Según el artículo 1 de la Ley Orgánica 3/2007 de Igualdad, ¿cuál es el objeto principal de dicha norma?",
       "opciones": [
@@ -5850,8 +5850,8 @@
     },
     {
       "id": 112,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 55",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 6",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 6 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué órganos ejercen el control de legalidad de los acuerdos y actos locales?",
       "opciones": [
@@ -5865,8 +5865,8 @@
     },
     {
       "id": 111,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 143",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 13",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 13 de la Ley 7/1985 (LBRL), ¿cuántos habitantes de población diferenciada se exigen como mínimo para crear nuevos municipios?",
       "opciones": [
@@ -5880,8 +5880,8 @@
     },
     {
       "id": 110,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 28",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 34",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 34 del RD 2568/1986 (ROF), ¿qué tratamiento oficial corresponde al Presidente de la Diputación Provincial de Barcelona?",
       "opciones": [
@@ -5895,8 +5895,8 @@
     },
     {
       "id": 108,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 24 bis",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 62",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el artículo 62 del TREBEP, ¿cuál de los siguientes requisitos NO forma parte del proceso de adquisición de la condición de funcionario de carrera?",
       "opciones": [
@@ -5911,7 +5911,7 @@
     {
       "id": 107,
       "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 1",
+      "articulo": "Artículo 48",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 48 de la Constitución Española, señale la afirmación INCORRECTA sobre la actuación de los poderes públicos respecto a la juventud:",
       "opciones": [
@@ -5926,7 +5926,7 @@
     {
       "id": 106,
       "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 17",
+      "articulo": "Artículo 145",
       "modalidad": "directa",
       "pregunta": "Según el artículo 145 de la Constitución Española, ¿qué está prohibido expresamente en todo caso para las Comunidades Autónomas?",
       "opciones": [
@@ -5940,8 +5940,8 @@
     },
     {
       "id": 105,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 10",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 27",
       "modalidad": "directa",
       "pregunta": "Según el artículo 27 de la Ley Orgánica 3/2007 de Igualdad, dentro de la protección, promoción y mejora de la salud laboral, ¿qué aspecto específico debe ser considerado?",
       "opciones": [
@@ -5956,7 +5956,7 @@
     {
       "id": 104,
       "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 22",
+      "articulo": "Artículo 150",
       "modalidad": "directa",
       "pregunta": "Según el artículo 150 de la Constitución Española, ¿mediante qué tipo de norma podrá el Estado transferir o delegar facultades de titularidad estatal en las Comunidades Autónomas?",
       "opciones": [
@@ -5970,8 +5970,8 @@
     },
     {
       "id": 103,
-      "tema": "Tema10 - Relaciones - Administración",
-      "articulo": "Fragmento 10",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 91",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 91 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cómo debe realizarse la selección de todo el personal al servicio de las corporaciones locales?",
       "opciones": [
@@ -5985,8 +5985,8 @@
     },
     {
       "id": 102,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 100",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 9",
       "modalidad": "repaso",
       "pregunta": "Según el art. 9 de el Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es la naturaleza y función principal de la Comisión Paritaria?",
       "opciones": [
@@ -6000,8 +6000,8 @@
     },
     {
       "id": 101,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 13",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 60",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 60 de la Ley Orgánica 3/2007 de Igualdad, ¿qué órgano impulsa la elaboración de los protocolos de actuación frente a la violencia de género?",
       "opciones": [
@@ -6015,8 +6015,8 @@
     },
     {
       "id": 99,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 11",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 42 de la Ley Orgánica 3/2007 de Igualdad, ¿quién debe realizar preferentemente la atención a las víctimas si estas lo solicitan?",
       "opciones": [
@@ -6030,8 +6030,8 @@
     },
     {
       "id": 98,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 8",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 25",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 25 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben promover las Administraciones públicas en el ámbito de la educación superior respecto a la igualdad?",
       "opciones": [
@@ -6046,7 +6046,7 @@
     {
       "id": 97,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 17",
+      "articulo": "Artículo 10",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 10 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre las actividades culturales, artísticas y deportivas:",
       "opciones": [
@@ -6060,8 +6060,8 @@
     },
     {
       "id": 96,
-      "tema": "Tema10 - Relaciones - Administración",
-      "articulo": "Fragmento 13",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 93",
       "modalidad": "directa",
       "pregunta": "Según el artículo 93 de la Ley 7/1985 (LBRL), ¿quién fija la cuantía global de las retribuciones complementarias de los funcionarios locales?",
       "opciones": [
@@ -6076,7 +6076,7 @@
     {
       "id": 95,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 56",
+      "articulo": "Artículo 27",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 27 de la Ley Orgánica 3/2007 de Igualdad, ¿qué derecho deben garantizar las Administraciones públicas a las mujeres víctimas de violencia de género?",
       "opciones": [
@@ -6090,8 +6090,8 @@
     },
     {
       "id": 94,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 60",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 12",
       "modalidad": "directa",
       "pregunta": "Según el artículo 12 de la Ley 12/2007 de Igualdad de Andalucía, ¿dónde señalan los órganos de contratación la preferencia en la adjudicación para empresas con medidas de igualdad?",
       "opciones": [
@@ -6105,8 +6105,8 @@
     },
     {
       "id": 93,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 26",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 74",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 74 del TREBEP, ¿cómo estructuran las Administraciones Públicas su organización de puestos de trabajo?",
       "opciones": [
@@ -6120,8 +6120,8 @@
     },
     {
       "id": 92,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 98",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 7",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 7 de el Convenio Colectivo del Ayuntamiento de Córdoba, ¿qué consideración tienen los comportamientos de acoso sexual o psicológico en el trabajo?",
       "opciones": [
@@ -6135,8 +6135,8 @@
     },
     {
       "id": 91,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 5",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 30",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 30 del TREBEP, la parte de jornada no realizada por un empleado público...",
       "opciones": [
@@ -6150,8 +6150,8 @@
     },
     {
       "id": 90,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 95",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 8",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 8 de la Ley Orgánica 1/2004 de Medidas de Protección Integral contra la Violencia de Género, ¿qué institución debe estar representada en el Consejo Escolar del Estado?",
       "opciones": [
@@ -6165,8 +6165,8 @@
     },
     {
       "id": 89,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 8",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 8",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 8 de la Constitución Española, señale la afirmación INCORRECTA sobre las Fuerzas Armadas:",
       "opciones": [
@@ -6180,8 +6180,8 @@
     },
     {
       "id": 88,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 12",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "directa",
       "pregunta": "Según el artículo 44 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se definen los centros que prestan protección inmediata y temporal a mujeres y menores en situaciones de crisis?",
       "opciones": [
@@ -6195,8 +6195,8 @@
     },
     {
       "id": 87,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 47",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 47",
       "modalidad": "directa",
       "pregunta": "Según el artículo 47 de la Constitución Española, ¿cómo deben regular los poderes públicos la utilización del suelo?",
       "opciones": [
@@ -6210,8 +6210,8 @@
     },
     {
       "id": 86,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 74",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 32",
       "modalidad": "directa",
       "pregunta": "Según el artículo 32 de la Ley 12/2007 de Igualdad de Andalucía, ¿cada cuánto tiempo se elaborarán los planes de igualdad en el empleo en la Administración pública?",
       "opciones": [
@@ -6225,8 +6225,8 @@
     },
     {
       "id": 85,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 87",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 2",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 2 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cuál de los siguientes fines se persigue expresamente en su articulado?",
       "opciones": [
@@ -6240,8 +6240,8 @@
     },
     {
       "id": 84,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 6",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 55",
       "modalidad": "repaso",
       "pregunta": "Según el art. 55 de la Ley Orgánica 3/2007 de Igualdad, ¿qué realizarán las Administraciones públicas de Andalucía en el ámbito laboral?",
       "opciones": [
@@ -6255,8 +6255,8 @@
     },
     {
       "id": 83,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 26",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 55",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 55 de la Ley Orgánica 3/2007 de Igualdad, ¿con qué documento debe acompañarse la aprobación de convocatorias de pruebas selectivas para el empleo público?",
       "opciones": [
@@ -6270,8 +6270,8 @@
     },
     {
       "id": 82,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 124",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 19",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 19 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cómo se cubre la sustitución temporal de los empleados públicos municipales?",
       "opciones": [
@@ -6285,8 +6285,8 @@
     },
     {
       "id": 81,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 45",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 90",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 90 del TREBEP, ¿qué consecuencia provoca que la situación de suspensión de funciones de un funcionario exceda de seis meses?",
       "opciones": [
@@ -6300,8 +6300,8 @@
     },
     {
       "id": 80,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 121",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 16",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 16 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es la duración máxima del periodo de prueba para el personal no cualificado?",
       "opciones": [
@@ -6316,7 +6316,7 @@
     {
       "id": 79,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 61",
+      "articulo": "Artículo 30",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 30 de la Ley Orgánica 3/2007 de Igualdad, si una ciudadana acude a la oficina de atención municipal aportando un documento acreditativo para la violencia de género, ¿cuál de los siguientes medios es válido?",
       "opciones": [
@@ -6330,8 +6330,8 @@
     },
     {
       "id": 78,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 38",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 8",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 8 de el TREBEP (Estatuto Básico del Empleado Público), señale la afirmación INCORRECTA sobre la clasificación de los empleados públicos:",
       "opciones": [
@@ -6345,8 +6345,8 @@
     },
     {
       "id": 77,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 31",
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 1",
       "modalidad": "directa",
       "pregunta": "Según el Tema 5 sobre derechos y relaciones con las Administraciones Públicas, ¿a quién se facilita la información general?",
       "opciones": [
@@ -6360,8 +6360,8 @@
     },
     {
       "id": 76,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 7",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 56",
       "modalidad": "directa",
       "pregunta": "Según el artículo 56 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se consideran las faltas de asistencia de las empleadas públicas causadas por violencia de género?",
       "opciones": [
@@ -6375,8 +6375,8 @@
     },
     {
       "id": 75,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 134",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 8",
       "modalidad": "directa",
       "pregunta": "Según el artículo 8 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se califica todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad?",
       "opciones": [
@@ -6389,9 +6389,24 @@
       "explicacion": "Según el artículo 8 de la Ley Orgánica 3/2007 de Igualdad, todo trato desfavorable a la mujer por embarazo o maternidad es discriminación directa por razón de sexo."
     },
     {
+      "id": 74,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 25",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 25 de la Ley 7/1985 (LBRL), cuando un ciudadano acude a la conserjería preguntando por el mantenimiento de los parques públicos, ¿es una competencia propia municipal?",
+      "opciones": [
+        "Solo si el municipio supera los 50.000 habitantes.",
+        "No, corresponde exclusivamente a la Administración General del Estado.",
+        "Sí, el medio ambiente urbano y los parques son competencias propias.",
+        "No, es una competencia exclusiva de la Comunidad Autónoma."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 25.2.b de la Ley 7/1985 (LBRL), los parques y jardines públicos son competencias municipales propias."
+    },
+    {
       "id": 73,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 9 bis",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "negativa",
       "pregunta": "Según el artículo 41 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA respecto a las competencias de los municipios en violencia de género:",
       "opciones": [
@@ -6405,8 +6420,8 @@
     },
     {
       "id": 72,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 32",
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 2",
       "modalidad": "directa",
       "pregunta": "En materia de atención al ciudadano y según las normas de oficinas de información administrativa, ¿qué características tiene la información general?",
       "opciones": [
@@ -6421,7 +6436,7 @@
     {
       "id": 71,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 55",
+      "articulo": "Artículo 26",
       "modalidad": "directa",
       "pregunta": "Según el artículo 26 de la Ley Orgánica 3/2007 de Igualdad, las Administraciones públicas de Andalucía deberán garantizar a las mujeres víctimas de violencia de género el derecho a:",
       "opciones": [
@@ -6435,8 +6450,8 @@
     },
     {
       "id": 70,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 12",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 59",
       "modalidad": "directa",
       "pregunta": "Según el artículo 59 de la Ley Orgánica 3/2007 de Igualdad, las Administraciones públicas de Andalucía establecerán redes de:",
       "opciones": [
@@ -6450,8 +6465,8 @@
     },
     {
       "id": 69,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 151",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 21",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 21 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿a quién corresponde el nombramiento de los Tenientes de Alcalde?",
       "opciones": [
@@ -6465,8 +6480,8 @@
     },
     {
       "id": 68,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 26",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 26",
       "modalidad": "repaso",
       "pregunta": "Según el art. 26 de la Constitución Española, ¿cómo se regulan los Tribunales de Honor en el ámbito de la Administración civil?",
       "opciones": [
@@ -6480,8 +6495,8 @@
     },
     {
       "id": 66,
-      "tema": "Tema13 - Emergencias Ayto Cordoba",
-      "articulo": "Artículo 8",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 25",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 25 del TREBEP sobre retribuciones de funcionarios interinos, ¿qué pagas extraordinarias perciben?",
       "opciones": [
@@ -6495,8 +6510,8 @@
     },
     {
       "id": 65,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 13",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 11",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 45 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA respecto a la atención a colectivos especialmente vulnerables:",
       "opciones": [
@@ -6510,8 +6525,8 @@
     },
     {
       "id": 64,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 36",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 6",
       "modalidad": "directa",
       "pregunta": "Según el artículo 6 del TREBEP (Estatuto Básico del Empleado Público), ¿qué órganos deben aprobar las leyes reguladoras de la Función Pública en el ámbito de sus competencias?",
       "opciones": [
@@ -6525,8 +6540,8 @@
     },
     {
       "id": 63,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 16",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 50",
       "modalidad": "directa",
       "pregunta": "Según el artículo 50 del TREBEP (Estatuto Básico del Empleado Público), ¿cuántos días hábiles de vacaciones retribuidas tienen derecho a disfrutar los funcionarios públicos por año natural?",
       "opciones": [
@@ -6540,8 +6555,8 @@
     },
     {
       "id": 62,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 147",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 17",
       "modalidad": "directa",
       "pregunta": "Según el artículo 17 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿a quién corresponde la formación, mantenimiento y custodia del Padrón municipal?",
       "opciones": [
@@ -6555,8 +6570,8 @@
     },
     {
       "id": 61,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 42",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 87",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 87 del TREBEP, ¿en qué situación administrativa se declara a un funcionario de carrera al ser designado miembro del Gobierno de una comunidad autónoma?",
       "opciones": [
@@ -6570,8 +6585,8 @@
     },
     {
       "id": 60,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 130",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 4",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 4 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre la integración del principio de igualdad:",
       "opciones": [
@@ -6585,8 +6600,8 @@
     },
     {
       "id": 59,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 31",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 119",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 119 del RD 2568/1986 (ROF), ¿cuál de los siguientes órganos tiene la consideración de órgano complementario en los municipios?",
       "opciones": [
@@ -6600,8 +6615,8 @@
     },
     {
       "id": 58,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 30",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 30",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 30 de la Constitución Española, ¿qué derecho y deber tienen los españoles respecto a España?",
       "opciones": [
@@ -6615,8 +6630,8 @@
     },
     {
       "id": 57,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 25",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 35",
       "modalidad": "directa",
       "pregunta": "Según el artículo 35 de la Ley Orgánica 3/2007 de Igualdad, las Administraciones públicas incluirán en sus planes estratégicos de subvenciones...",
       "opciones": [
@@ -6630,8 +6645,8 @@
     },
     {
       "id": 56,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 41",
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 1",
       "modalidad": "repaso",
       "pregunta": "Según la normativa sobre derechos de los ciudadanos en sus relaciones con las Administraciones Públicas, ¿cómo deben relacionarse las personas jurídicas?",
       "opciones": [
@@ -6645,8 +6660,8 @@
     },
     {
       "id": 55,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 125",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 20",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 20 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿qué contratos temporales están excluidos de recibir la indemnización por finalización?",
       "opciones": [
@@ -6660,8 +6675,8 @@
     },
     {
       "id": 54,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 122",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 17",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 17 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿en qué plazo debe ser convocada la Mesa de Contratación y Empleo a instancias de parte?",
       "opciones": [
@@ -6675,8 +6690,8 @@
     },
     {
       "id": 53,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 55",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 6",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 6 de la Ley 7/1985 (LBRL), ¿con qué principios deben servir las entidades locales los intereses públicos encomendados?",
       "opciones": [
@@ -6691,7 +6706,7 @@
     {
       "id": 52,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 35",
+      "articulo": "Artículo 14",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 25 ter de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe ser la formación del personal encargado de la atención a las víctimas de violencia de género?",
       "opciones": [
@@ -6705,8 +6720,8 @@
     },
     {
       "id": 51,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 37",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 7",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 7 del TREBEP, señale la afirmación INCORRECTA sobre la normativa aplicable al personal laboral al servicio de las Administraciones públicas:",
       "opciones": [
@@ -6720,8 +6735,8 @@
     },
     {
       "id": 50,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 143",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 13",
       "modalidad": "directa",
       "pregunta": "Según el artículo 13 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué mayoría se requiere para que los plenos de los municipios fusionados aprueben el convenio de fusión?",
       "opciones": [
@@ -6735,8 +6750,8 @@
     },
     {
       "id": 49,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 5",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "directa",
       "pregunta": "Según el artículo 36 de la Ley Orgánica 3/2007 de Igualdad, ¿qué medida deben tener los juzgados especializados en violencia de género para proteger a las víctimas?",
       "opciones": [
@@ -6750,8 +6765,8 @@
     },
     {
       "id": 48,
-      "tema": "Tema11 Ley 31 - 1995",
-      "articulo": "Artículo 28",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 34",
       "modalidad": "directa",
       "pregunta": "Según el art. 34 del RD 2568/1986 (ROF), ¿qué tratamiento ostenta el Presidente de la Diputación Provincial de Barcelona?",
       "opciones": [
@@ -6765,8 +6780,8 @@
     },
     {
       "id": 47,
-      "tema": "Tema10 - Relaciones - Administración",
-      "articulo": "Fragmento 10",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 91",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 91 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cuáles son los principios que deben garantizarse en los sistemas de selección de personal al servicio de las Corporaciones locales?",
       "opciones": [
@@ -6780,8 +6795,8 @@
     },
     {
       "id": 45,
-      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "articulo": "Artículo 11",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el artículo 42 de la Ley Orgánica 3/2007 de Igualdad, ante una situación de violencia de género, ¿quién debe garantizar la atención y acogida inmediata?",
       "opciones": [
@@ -6796,7 +6811,7 @@
     {
       "id": 44,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 11",
+      "articulo": "Artículo 5",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 5 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre el fomento de las investigaciones:",
       "opciones": [
@@ -6810,8 +6825,8 @@
     },
     {
       "id": 43,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 13",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 60",
       "modalidad": "directa",
       "pregunta": "Según el artículo 60 de la Ley Orgánica 3/2007 de Igualdad, ¿qué órgano tiene la responsabilidad de impulsar la elaboración de los protocolos de actuación frente a la violencia de género?",
       "opciones": [
@@ -6825,8 +6840,8 @@
     },
     {
       "id": 42,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 92",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 96",
       "modalidad": "directa",
       "pregunta": "Según el artículo 96 de el TREBEP (Estatuto Básico del Empleado Público), ¿cuál es la duración máxima prevista para la sanción de suspensión firme de funciones?",
       "opciones": [
@@ -6841,7 +6856,7 @@
     {
       "id": 41,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 25",
+      "articulo": "Artículo 17",
       "modalidad": "directa",
       "pregunta": "Según el art. 17 de la Ley Orgánica 3/2007 de Igualdad, ¿en qué fecha se señala el Día Internacional de la Eliminación de la Violencia contra la Mujer?",
       "opciones": [
@@ -6855,8 +6870,8 @@
     },
     {
       "id": 40,
-      "tema": "Tema13 - Emergencias Ayto Cordoba",
-      "articulo": "Artículo 6",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 23",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 23 del TREBEP, ¿cómo se integran las retribuciones básicas de los empleados públicos?",
       "opciones": [
@@ -6870,8 +6885,8 @@
     },
     {
       "id": 39,
-      "tema": "Tema13 - Emergencias Ayto Cordoba",
-      "articulo": "Artículo 1",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 11",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 11 de el TREBEP (Estatuto Básico del Empleado Público), ¿cómo se formaliza la relación de empleo del personal laboral?",
       "opciones": [
@@ -6885,8 +6900,8 @@
     },
     {
       "id": 38,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 46",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 46",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 46 de la Constitución Española, ¿cómo deben actuar los poderes públicos respecto al patrimonio histórico, cultural y artístico?",
       "opciones": [
@@ -6900,8 +6915,8 @@
     },
     {
       "id": 37,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 33",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 33",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Un ciudadano acude a la oficina de atención al ciudadano preguntando si el Ayuntamiento puede expropiar un terreno privado para construir un parque público. Según el art. 33 de la Constitución Española, ¿qué es necesario para ello?",
       "opciones": [
@@ -6915,8 +6930,8 @@
     },
     {
       "id": 36,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 98",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 7",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 7 de el Convenio Colectivo del Ayuntamiento de Córdoba, señale la afirmación INCORRECTA sobre el acoso en el trabajo:",
       "opciones": [
@@ -6930,8 +6945,8 @@
     },
     {
       "id": 35,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 13",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 21",
       "modalidad": "directa",
       "pregunta": "Según el artículo 21 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cómo se consideran las ausencias o faltas de puntualidad al trabajo motivadas por la situación física o psicológica derivada de dicha violencia?",
       "opciones": [
@@ -6945,8 +6960,8 @@
     },
     {
       "id": 34,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 70",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 31",
       "modalidad": "directa",
       "pregunta": "Según el artículo 31 de la Ley 12/2007 de Igualdad de Andalucía, ¿qué materias incluirán obligatoriamente los temarios de las pruebas selectivas para acceder al empleo público en la Junta?",
       "opciones": [
@@ -6960,8 +6975,8 @@
     },
     {
       "id": 33,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 26",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 74",
       "modalidad": "directa",
       "pregunta": "Según el artículo 74 del TREBEP, ¿cómo estructuran las Administraciones Públicas su organización?",
       "opciones": [
@@ -6975,8 +6990,8 @@
     },
     {
       "id": 32,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 18",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 26",
       "modalidad": "repaso",
       "pregunta": "Según el art. 26 de la Ley Orgánica 1/2004, ¿conforme a qué artículo se realizará la acreditación de las circunstancias para reconocer los derechos de movilidad o excedencia de las funcionarias?",
       "opciones": [
@@ -6990,8 +7005,8 @@
     },
     {
       "id": 31,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 100",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 9",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 9 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es la única función que tiene asignada la Comisión Paritaria?",
       "opciones": [
@@ -7005,8 +7020,8 @@
     },
     {
       "id": 30,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 76",
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 35",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 39 de la Ley 12/2007 de Igualdad de Andalucía, ¿qué porcentaje mínimo de plazas se reserva en los cursos de formación para facilitar la promoción profesional?",
       "opciones": [
@@ -7020,8 +7035,8 @@
     },
     {
       "id": 29,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 14",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 48",
       "modalidad": "repaso",
       "pregunta": "Según el art. 48 del TREBEP (Estatuto Básico del Empleado Público), ¿de cuántos días al año disponen los funcionarios públicos como permiso por asuntos particulares?",
       "opciones": [
@@ -7035,8 +7050,8 @@
     },
     {
       "id": 28,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 26",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 55",
       "modalidad": "repaso",
       "pregunta": "Según el art. 55 de la Ley Orgánica 3/2007 de Igualdad, la aprobación de convocatorias de pruebas selectivas para el acceso al empleo público deberá acompañarse obligatoriamente de:",
       "opciones": [
@@ -7050,8 +7065,8 @@
     },
     {
       "id": 27,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 9",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 9",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 9.1 de la Constitución Española, ¿a qué están sujetos los ciudadanos y los poderes públicos?",
       "opciones": [
@@ -7065,8 +7080,8 @@
     },
     {
       "id": 26,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 1",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 10",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 10 de la Ley Orgánica 1/2004, contra la Violencia de Género, se considerará publicidad ilícita la que utilice la imagen de la mujer con carácter:",
       "opciones": [
@@ -7080,8 +7095,8 @@
     },
     {
       "id": 25,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 124",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 19",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 19 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cómo se cubre la fórmula de sustitución temporal del personal municipal?",
       "opciones": [
@@ -7095,8 +7110,8 @@
     },
     {
       "id": 24,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 5",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 30",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 30 del TREBEP, ¿qué efecto produce la parte de jornada no realizada sobre las retribuciones del empleado público?",
       "opciones": [
@@ -7110,8 +7125,8 @@
     },
     {
       "id": 23,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 121",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 16",
       "modalidad": "repaso",
       "pregunta": "Según el art. 16 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es la duración máxima del periodo de prueba para el personal no cualificado?",
       "opciones": [
@@ -7125,8 +7140,8 @@
     },
     {
       "id": 22,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 18",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 52",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Conforme al art. 52 del TREBEP (Estatuto Básico del Empleado Público), un Ordenanza del Ayuntamiento de Córdoba que atiende en conserjería debe actuar sin trato de favor a conocidos. ¿A qué principio del Código de Conducta responde principalmente?",
       "opciones": [
@@ -7140,8 +7155,8 @@
     },
     {
       "id": 21,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 5",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 14",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 14 de la Ley Orgánica 1/2004 contra la Violencia de Género, señale la afirmación INCORRECTA sobre la actuación de los medios de comunicación:",
       "opciones": [
@@ -7155,8 +7170,8 @@
     },
     {
       "id": 20,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 45",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 90",
       "modalidad": "directa",
       "pregunta": "Según el artículo 90 del Estatuto Básico del Empleado Público (TREBEP), la suspensión firme de funciones impuesta por una sanción disciplinaria no podrá exceder de:",
       "opciones": [
@@ -7170,8 +7185,8 @@
     },
     {
       "id": 19,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 6",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 55",
       "modalidad": "directa",
       "pregunta": "Según el artículo 55 de la Ley Orgánica 3/2007 de Igualdad, ¿en qué materia impulsarán las Administraciones públicas acciones de concienciación y sensibilización en el ámbito empresarial?",
       "opciones": [
@@ -7185,8 +7200,8 @@
     },
     {
       "id": 18,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 87",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 2",
       "modalidad": "directa",
       "pregunta": "Según el artículo 2 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cómo se denominan las medidas encaminadas a tener en cuenta las necesidades de todas las mujeres?",
       "opciones": [
@@ -7200,8 +7215,8 @@
     },
     {
       "id": 17,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 56",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 11",
       "modalidad": "repaso",
       "pregunta": "Según el art. 11 de la Ley 12/2007 de Igualdad de Andalucía, ¿qué debe garantizarse en el nombramiento de titulares de órganos directivos?",
       "opciones": [
@@ -7215,8 +7230,8 @@
     },
     {
       "id": 16,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 21",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 31",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 31 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo deben actuar las Administraciones públicas al definir y ejecutar el planeamiento urbanístico?",
       "opciones": [
@@ -7230,8 +7245,8 @@
     },
     {
       "id": 15,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 151",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 21",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 21 de la Ley 7/1985 de Bases del Régimen Local (LBRL), señale la afirmación INCORRECTA sobre las atribuciones del Alcalde:",
       "opciones": [
@@ -7245,8 +7260,8 @@
     },
     {
       "id": 14,
-      "tema": "Tema - 12 - máquinas - papel",
-      "articulo": "Fragmento 26",
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 26",
       "modalidad": "directa",
       "pregunta": "Según el artículo 26 de la Constitución Española, ¿cómo se regulan los Tribunales de Honor en la Administración civil?",
       "opciones": [
@@ -7260,8 +7275,8 @@
     },
     {
       "id": 13,
-      "tema": "Tema4 - TREBEP",
-      "articulo": "Artículo 49",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 5",
       "modalidad": "directa",
       "pregunta": "Según el art. 5 de la Ley 12/2007 de Igualdad de Andalucía, ¿qué deben potenciar los poderes públicos respecto a la igualdad de género?",
       "opciones": [
@@ -7275,8 +7290,8 @@
     },
     {
       "id": 12,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "articulo": "Artículo 8",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 57",
       "modalidad": "directa",
       "pregunta": "Según el artículo 57 de la Ley Orgánica 3/2007 de Igualdad, ¿quién impulsará la formalización de acuerdos de coordinación y cooperación?",
       "opciones": [
@@ -7290,8 +7305,8 @@
     },
     {
       "id": 11,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 133",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 7",
       "modalidad": "repaso",
       "pregunta": "Según el art. 7 de la Ley Orgánica 3/2007 de Igualdad, el acoso sexual y el acoso por razón de sexo se considerarán:",
       "opciones": [
@@ -7305,8 +7320,8 @@
     },
     {
       "id": 10,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 41",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 12",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] En la oficina de atención ciudadana del Ayuntamiento de Córdoba, el representante de una empresa (persona jurídica) pretende presentar una solicitud en papel. En materia de relaciones con la Administración, ¿es correcta esta presentación?",
       "opciones": [
@@ -7320,8 +7335,8 @@
     },
     {
       "id": 8,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 122",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 17",
       "modalidad": "directa",
       "pregunta": "Según el artículo 17 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿en qué plazo debe ser convocada la Mesa de Contratación y Empleo a instancias del Comité de Empresa o de la Corporación?",
       "opciones": [
@@ -7335,8 +7350,8 @@
     },
     {
       "id": 7,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 55",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 6",
       "modalidad": "directa",
       "pregunta": "Según el art. 6 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿quién ejerce el control de legalidad de los acuerdos y actos de las entidades locales?",
       "opciones": [
@@ -7350,8 +7365,8 @@
     },
     {
       "id": 6,
-      "tema": "Tema2 - Ley - 7 - 1985",
-      "articulo": "Artículo 125",
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 20",
       "modalidad": "directa",
       "pregunta": "Según el art. 20 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿qué contratos de duración determinada quedan exceptuados del derecho a indemnización tras su finalización normal?",
       "opciones": [
@@ -7365,8 +7380,8 @@
     },
     {
       "id": 5,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 5",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 32",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el art. 32 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cómo deben actuar los poderes públicos en relación con las actuaciones de prevención y asistencia?",
       "opciones": [
@@ -7380,8 +7395,8 @@
     },
     {
       "id": 4,
-      "tema": "Tema10 - Relaciones - Administración",
-      "articulo": "Fragmento 9",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 90",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 90 de la Ley 7/1985 de Bases del Régimen Local (LBRL), señale la afirmación INCORRECTA sobre la plantilla y organización de personal:",
       "opciones": [
@@ -7395,8 +7410,8 @@
     },
     {
       "id": 3,
-      "tema": "Tema10 - Relaciones - Administración",
-      "articulo": "Fragmento 14",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 94",
       "modalidad": "directa",
       "pregunta": "Según el artículo 94 de la Ley 7/1985 (LBRL), ¿cómo se fija en cómputo anual la jornada de trabajo de los funcionarios locales?",
       "opciones": [
@@ -7411,7 +7426,7 @@
     {
       "id": 2,
       "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 58",
+      "articulo": "Artículo 29",
       "modalidad": "directa",
       "pregunta": "Según el artículo 29 de la Ley Orgánica 3/2007 de Igualdad, ¿qué derecho se garantiza a los menores afectados por violencia de género tras un cambio de residencia?",
       "opciones": [
@@ -7425,8 +7440,8 @@
     },
     {
       "id": 1,
-      "tema": "Tema10 - Relaciones - Administración",
-      "articulo": "Fragmento 10",
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 91",
       "modalidad": "directa",
       "pregunta": "Según el artículo 91 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué principios deben garantizarse en los procesos de selección de personal de las entidades locales?",
       "opciones": [

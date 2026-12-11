@@ -1,24 +1,24 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-10 19:13 UTC",
-  "total_preguntas": 479,
+  "actualizado_utc": "2026-12-11 07:47 UTC",
+  "total_preguntas": 492,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 63
+      "total": 65
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 58
+      "total": 59
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 23
+      "total": 25
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 39
+      "total": 40
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 98
+      "total": 99
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -34,7 +34,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 55
+      "total": 58
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -42,15 +42,15 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 40
+      "total": 41
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "total": 29
+      "total": 30
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 29
+      "total": 30
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
@@ -58,6 +58,201 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 508,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 3",
+      "modalidad": "repaso",
+      "pregunta": "En materia de atención al ciudadano y relaciones con la Administración, ¿cuál de las siguientes actuaciones NO corresponde realizar al personal de información y orientación?",
+      "opciones": [
+        "Explicar qué trámite hay que realizar para una solicitud.",
+        "Indicar los requisitos y la documentación necesaria.",
+        "Interpretar jurídicamente el sentido de una norma.",
+        "Ayudar al ciudadano a rellenar un impreso oficial."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según los apuntes de atención al ciudadano, informar NO incluye interpretar jurídicamente una norma ni decidir sobre el fondo."
+    },
+    {
+      "id": 507,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 5",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre máquinas y material de oficina, ¿qué características presentan las fotocopiadoras portátiles o personales?",
+      "opciones": [
+        "Son máquinas de alta producción diseñadas para grapar a doble cara.",
+        "Tienen las mismas funciones y opciones que las fotocopiadoras profesionales.",
+        "Permiten ampliar, reducir y sacar copias en formatos DINA 3, DINA 4 y DINA 5.",
+        "Solo sacan copias de un original sin poder ampliar ni reducir la imagen."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al temario de máquinas y papel, las fotocopiadoras portátiles son pequeñas y solo sacan copias sin ampliar ni reducir."
+    },
+    {
+      "id": 506,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 26",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 26 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cómo se realiza la acreditación de las situaciones de violencia para las funcionarias?",
+      "opciones": [
+        "En los términos establecidos en el artículo 23 de dicha Ley.",
+        "A través de una resolución judicial firme dictada por el juzgado penal.",
+        "Por declaración jurada ante el órgano de personal correspondiente.",
+        "Mediante certificado médico obligatorio emitido por la Seguridad Social."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al art. 26 de la Ley Orgánica 1/2004, la acreditación se realiza en los términos establecidos en el art. 23."
+    },
+    {
+      "id": 505,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 149",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 149 de la Constitución Española, ¿cuál de las siguientes materias corresponde a una competencia exclusiva del Estado?",
+      "opciones": [
+        "El mantenimiento de caminos vecinales y rurales",
+        "La legislación laboral y la legislación civil",
+        "La gestión de los servicios sociales municipales",
+        "La autorización de licencias de obras menores"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 149 de la Constitución Española, el Estado tiene competencia exclusiva sobre materias como la legislación laboral y civil."
+    },
+    {
+      "id": 504,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 35",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre máquinas y papel en las propiedades del papel, ¿qué indica exactamente el gramaje?",
+      "opciones": [
+        "La cantidad de aire que tiene el papel.",
+        "El grosor total medido entre ambas caras.",
+        "El peso del papel por metro cuadrado.",
+        "La rigidez y estabilidad frente a la tinta."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el temario del Ayto. de Córdoba (Tema 12), el gramaje indica el peso del papel por metro cuadrado."
+    },
+    {
+      "id": 503,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 18",
+      "modalidad": "repaso",
+      "pregunta": "Según la normativa sobre práctica de notificaciones, en relación al domicilio, ¿quién puede recibirla en el mismo si no está el interesado?",
+      "opciones": [
+        "Únicamente los familiares directos que convivan con el interesado.",
+        "Cualquier vecino del edificio mayor de edad.",
+        "Cualquier persona mayor de 14 años que se encuentre allí y haga constar su identidad.",
+        "Cualquier persona presente, sin importar su edad."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según la normativa sobre régimen de notificaciones, en el domicilio puede recibirla el interesado o cualquier persona mayor de 14 años presente que acredite su identidad."
+    },
+    {
+      "id": 502,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 29",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 29 del TREBEP, ¿cómo se consideran a todos los efectos las cantidades destinadas a financiar aportaciones a planes de pensiones?",
+      "opciones": [
+        "Retribución diferida.",
+        "Indemnización por jubilación.",
+        "Complemento de productividad.",
+        "Incentivo de rendimiento anual."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 29 de el TREBEP (Estatuto Básico del Empleado Público), estas cantidades tienen la consideración de retribución diferida."
+    },
+    {
+      "id": 501,
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 4",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 4 de la Ley 12/2007 de Igualdad de Andalucía, ¿cuál de los siguientes es un principio general de actuación de los poderes públicos?",
+      "opciones": [
+        "La exclusión de los hombres en los planes de empleo local.",
+        "La limitación de los derechos laborales de las mujeres.",
+        "El fomento de la corresponsabilidad en el reparto de tareas.",
+        "La supresión de las ayudas dirigidas al medio rural."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 4 de la Ley 12/2007 de Igualdad de Andalucía, se fomenta la corresponsabilidad y el reparto equilibrado de tareas."
+    },
+    {
+      "id": 500,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 51",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el artículo 51 del TREBEP, ¿cómo se regula la jornada de trabajo, los permisos y las vacaciones del personal laboral del Ayuntamiento?",
+      "opciones": [
+        "Por este capítulo y la legislación laboral aplicable.",
+        "Únicamente por el Estatuto de los Trabajadores.",
+        "Por el Reglamento de Funcionarios del Ayuntamiento.",
+        "Exclusivamente por los acuerdos sindicales locales."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 51 del TREBEP, el régimen de jornada, permisos y vacaciones del personal laboral se rige por dicho capítulo y la legislación laboral correspondiente."
+    },
+    {
+      "id": 499,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 32",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 32 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre la política española de cooperación para el desarrollo:",
+      "opciones": [
+        "Incluirá el principio de igualdad entre mujeres y hombres en sus herramientas de planificación.",
+        "Se elaborará una Estrategia Sectorial de Igualdad para la cooperación española al desarrollo.",
+        "No se contempla ninguna medida concreta para el seguimiento de la igualdad efectiva.",
+        "La Administración planteará un proceso progresivo de integración del enfoque de género."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El art. 32 de la Ley Orgánica 3/2007 exige medidas concretas de seguimiento y evaluación, por lo que afirmar que no se contemplan es falso."
+    },
+    {
+      "id": 498,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 60",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 60 del TREBEP (Estatuto Básico del Empleado Público), ¿cómo debe ser la pertenencia de los miembros a los órganos de selección?",
+      "opciones": [
+        "Por delegación de los jefes de servicio.",
+        "En representación del sindicato mayoritario.",
+        "A propuesta de los partidos políticos locales.",
+        "Siempre a título individual, sin representaciones."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al Artículo 60 del TREBEP, la pertenencia a los órganos de selección será siempre a título individual."
+    },
+    {
+      "id": 497,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 37",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 37 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿quién debe sufragar el coste de la formación en materia preventiva de los Delegados de Prevención?",
+      "opciones": [
+        "El empresario en todo caso",
+        "Los sindicatos representativos",
+        "Los propios Delegados de Prevención",
+        "La Inspección de Trabajo"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 37 de la Ley 31/1995, el coste de la formación preventiva nunca recae en los Delegados de Prevención."
+    },
+    {
+      "id": 496,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 103",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 103 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cómo es seleccionado el personal laboral de las Corporaciones Locales?",
+      "opciones": [
+        "Por el Ministerio de Administraciones Públicas con carácter obligatorio.",
+        "Por la propia Corporación ateniéndose al art. 91 y al principio de igualdad.",
+        "Por sorteo público entre todas las personas inscritas en el INEM.",
+        "Exclusivamente por la Junta de Andalucía mediante oposición libre y directa."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El personal laboral es seleccionado por la propia Corporación respetando la igualdad. Artículo 103 de la Ley 7/1985 (LBRL)."
+    },
     {
       "id": 495,
       "tema": "Tema1 - Constitucion",

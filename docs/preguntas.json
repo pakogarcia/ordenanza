@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-11 11:32 UTC",
-  "total_preguntas": 493,
+  "actualizado_utc": "2026-12-11 13:57 UTC",
+  "total_preguntas": 503,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 41
+      "total": 44
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -14,11 +14,11 @@
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 27
+      "total": 28
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 9
+      "total": 11
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 68
+      "total": 69
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -50,14 +50,164 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 32
+      "total": 34
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 1
+      "total": 2
     }
   ],
   "preguntas": [
+    {
+      "id": 518,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 21",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 21 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿qué plazo tiene la autoridad laboral para anular o ratificar el acuerdo de paralización de la actividad adoptado por los representantes de los trabajadores?",
+      "opciones": [
+        "72 horas",
+        "12 horas",
+        "24 horas",
+        "48 horas"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 21 de la Ley 31/1995, la autoridad laboral debe anular o ratificar el acuerdo de paralización de la actividad en un plazo máximo de 24 horas."
+    },
+    {
+      "id": 517,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 32",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 32 de Tema11 Ley 31 - 1995, ¿cuál de las siguientes prohibiciones afecta a las Mutuas Colaboradoras con la Seguridad Social en relación con la prevención?",
+      "opciones": [
+        "Desarrollar funciones correspondientes a los servicios de prevención ajenos.",
+        "Prestar servicios de prevención a los trabajadores propios de la Mutua.",
+        "Participar en campañas públicas de información sobre riesgos laborales.",
+        "Colaborar con la Inspección de Trabajo en la investigación de accidentes."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Artículo 32 de Tema11 Ley 31 - 1995, las Mutuas no pueden desarrollar funciones de servicios de prevención ajenos ni invertir en su capital."
+    },
+    {
+      "id": 516,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 94",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 94 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cómo se fija la jornada anual de trabajo de los funcionarios locales?",
+      "opciones": [
+        "La misma que se fije para la Administración Civil del Estado.",
+        "La que decida libremente cada Pleno municipal en sesión ordinaria.",
+        "La que establezca cada Comunidad Autónoma mediante un decreto ley.",
+        "Un cómputo fijo e invariable de mil quinientas horas anuales."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al Artículo 94 de la Ley 7/1985 (LBRL), la jornada anual de los funcionarios locales es la misma que la del Estado."
+    },
+    {
+      "id": 515,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 32",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 32 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué deben elaborar los poderes públicos para garantizar la ordenación de sus actuaciones en la prevención, asistencia y persecución de la violencia de género?",
+      "opciones": [
+        "Protocolos de actuación judicial.",
+        "Planes de colaboración.",
+        "Planes de igualdad municipal.",
+        "Reglamentos de servicios sociales."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 32 de la Ley Orgánica 1/2004 contra la Violencia de Género establece que los poderes públicos elaborarán planes de colaboración para coordinar sus actuaciones en esta materia."
+    },
+    {
+      "id": 514,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 14",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre máquinas de oficina y reproducción en papel, ¿cuál es el grupo de multicopistas donde se utiliza un original escrito con tinta soluble en agua transportada a una placa con cola o gelatina?",
+      "opciones": [
+        "Las fotocopiadoras.",
+        "Las impresoras láser.",
+        "Los hectógrafos.",
+        "Los ciclostilos."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el temario sobre máquinas y papel, en los hectógrafos el original con tinta soluble en agua se transporta a una placa con gelatina."
+    },
+    {
+      "id": 513,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 22",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el artículo 22 de la Ley Orgánica 3/2007 de Igualdad, ¿qué medida deben adoptar las Administraciones educativas respecto a los planes de formación del profesorado?",
+      "opciones": [
+        "Establecer una ayuda económica anual para material escolar.",
+        "Organizar exclusivamente cursos sobre nuevas tecnologías.",
+        "Implantar talleres voluntarios de educación física mixta.",
+        "Incluir formación específica en materia de igualdad de género."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 22 de la Ley Orgánica 3/2007 de Igualdad establece que se incluirá formación específica en igualdad de género en los planes de formación del profesorado."
+    },
+    {
+      "id": 512,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 7",
+      "modalidad": "negativa",
+      "pregunta": "En relación con el régimen de capacidad de obrar ante la Administración y según los apuntes sobre relaciones administrativas, señale la afirmación INCORRECTA:",
+      "opciones": [
+        "Los menores de edad nunca pueden actuar sin la asistencia de sus representantes.",
+        "Las personas físicas pueden actuar si ostentan capacidad de obrar según las normas civiles.",
+        "Los menores pueden actuar por sí mismos cuando la ley lo permita sin sus representantes.",
+        "Los grupos sin personalidad jurídica actúan cuando una Ley lo declare expresamente."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el temario sobre relaciones con la Administración, los menores de edad sí pueden actuar y defender sus intereses cuando la ley lo permita expresamente sin asistencia de sus representantes."
+    },
+    {
+      "id": 511,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 31",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 31 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué unidades establecerá el Gobierno en las Fuerzas y Cuerpos de Seguridad del Estado?",
+      "opciones": [
+        "Unidades dedicadas exclusivamente a la recaudación de multas.",
+        "Unidades de inspección de tráfico y seguridad vial urbana.",
+        "Unidades de control de fronteras y extranjería.",
+        "Unidades especializadas en la prevención de la violencia de género."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El art. 31.1 de la Ley Orgánica 1/2004 establece unidades especializadas en la prevención de la violencia de género."
+    },
+    {
+      "id": 510,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 42",
+      "modalidad": "directa",
+      "pregunta": "Según el Temario de Porteros y Ordenanzas del Ayuntamiento de Córdoba sobre tipos de papel, ¿qué elemento aporta la resistencia principal al cartón?",
+      "opciones": [
+        "La capa de estucado externo",
+        "La capa exterior lisa",
+        "La capa interior ondulada",
+        "El gramaje de fibra virgen"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el Temario de Porteros/as del Ayto. de Córdoba, la capa interior ondulada es la que aporta la resistencia característica al cartón."
+    },
+    {
+      "id": 509,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 27",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre máquinas y medios de oficina, ¿cuál es el canal y el instrumento necesario para realizar el envío de información mediante el fax?",
+      "opciones": [
+        "Una conexión de fibra óptica y un terminal telemático.",
+        "La línea telefónica y dos unidades de fax conectadas a ella.",
+        "Una red informática local y un ordenador con escáner.",
+        "La red postal y un aparato receptor de teletipo."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el tema sobre máquinas y medios de oficina, el canal de envío es la línea telefónica y los instrumentos son dos unidades de fax conectadas a dicha línea."
+    },
     {
       "id": 508,
       "tema": "Tema10 - Relaciones - Administración",

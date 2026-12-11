@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-11 13:57 UTC",
-  "total_preguntas": 503,
+  "actualizado_utc": "2026-12-11 19:13 UTC",
+  "total_preguntas": 512,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 44
+      "total": 45
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -18,15 +18,15 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 11
+      "total": 13
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
-      "total": 2
+      "total": 3
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 69
+      "total": 70
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -34,7 +34,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 73
+      "total": 74
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -46,18 +46,153 @@
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "total": 19
+      "total": 20
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 34
+      "total": 35
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 2
+      "total": 3
     }
   ],
   "preguntas": [
+    {
+      "id": 527,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 20",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 20 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿qué debe adoptar el empresario ante situaciones de emergencia?",
+      "opciones": [
+        "La contratación directa de servicios externos sin personal propio",
+        "Medidas necesarias en primeros auxilios, lucha contra incendios y evacuación",
+        "Únicamente un plan de seguros para todos los trabajadores del centro",
+        "Solo la evacuación obligatoria del edificio en caso de aviso"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 20 de la Ley 31/1995, el empresario debe adoptar medidas de primeros auxilios, lucha contra incendios y evacuación."
+    },
+    {
+      "id": 526,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 26",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 26.1 de la Ley 7/1985 (LBRL), ¿a partir de qué población los municipios deben prestar servicio de biblioteca pública y parque?",
+      "opciones": [
+        "Más de 20.000 habitantes",
+        "Cualquier municipio, sin límite",
+        "Más de 5.000 habitantes",
+        "Más de 50.000 habitantes"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 26 de la Ley 7/1985 (LBRL), los municipios con población superior a 5.000 habitantes deben prestar servicio de parque y biblioteca pública."
+    },
+    {
+      "id": 525,
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 9 bis",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 9 bis de la Ley 12/2007 de Igualdad de Andalucía, ¿cómo debe ser la formación del personal en materia de igualdad?",
+      "opciones": [
+        "Únicamente teórica para departamentos de personal.",
+        "Temporal y limitada a los nuevos nombramientos.",
+        "Opcional, esporádica y exclusiva para directivos.",
+        "Básica, progresiva y permanente con enfoque feminista."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El art. 9 bis de la Ley 12/2007 establece que la formación en igualdad debe ser básica, progresiva y permanente, con enfoque feminista y transformador."
+    },
+    {
+      "id": 524,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 76",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 76 de el TREBEP (Estatuto Básico del Empleado Público), ¿qué titulación se exige para el acceso al Subgrupo C2?",
+      "opciones": [
+        "Título universitario de Grado.",
+        "Título de Técnico Superior.",
+        "Título de Bachiller o Técnico.",
+        "Título de Graduado en Educación Secundaria Obligatoria."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 76 del TREBEP, para el acceso al Subgrupo C2 se exige el título de Graduado en Educación Secundaria Obligatoria."
+    },
+    {
+      "id": 523,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 13",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 13 de la Ley Orgánica 1/2004, ¿qué deben hacer las Administraciones Públicas respecto a los medios de comunicación y la desigualdad?",
+      "opciones": [
+        "Prohibir la emisión de publicidad en todos los canales privados.",
+        "Controlar directamente los contenidos informativos de la televisión.",
+        "Sancionar a los periodistas que no estén colegiados oficialmente.",
+        "Velar por la protección de derechos y erradicar conductas de desigualdad."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 13 de la Ley Orgánica 1/2004, las Administraciones velarán por erradicar conductas de desigualdad en los medios."
+    },
+    {
+      "id": 522,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 51",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 51 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre los programas de inserción laboral y formación para el empleo de mujeres víctimas de violencia de género:",
+      "opciones": [
+        "Las acciones formativas con compromiso de contratación no son prioritarias para ellas.",
+        "Se dará prioridad a las víctimas en programas de formación e inserción laboral.",
+        "Se establecerán itinerarios personalizados de inserción para estas mujeres.",
+        "Se incluirán acciones en planes de formación para mejorar su empleabilidad."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El Artículo 51 de la Ley Orgánica 3/2007 de Igualdad establece explícitamente que se dará prioridad a las víctimas, especialmente en acciones formativas con compromiso de contratación."
+    },
+    {
+      "id": 521,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 36",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 36 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cuál es el plazo general establecido para que los Delegados de Prevención emitan sus informes?",
+      "opciones": [
+        "20 días.",
+        "15 días.",
+        "10 días.",
+        "30 días."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 36 de la Ley 31/1995, el plazo general de emisión de informes por parte de los Delegados de Prevención es de 15 días."
+    },
+    {
+      "id": 520,
+      "tema": "Tema13 - Emergencias Ayto Cordoba",
+      "articulo": "Artículo 6",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 6 de Tema13 - Emergencias Ayto Cordoba, en caso de que se declare un incendio en un edificio municipal, ¿qué elemento está prohibido utilizar durante la evacuación?",
+      "opciones": [
+        "Las puertas de emergencia",
+        "Las escaleras principales",
+        "Los ascensores",
+        "Las rutas señalizadas"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el Artículo 6 de Tema13 - Emergencias Ayto Cordoba, en caso de incendio está prohibido utilizar los ascensores durante la evacuación."
+    },
+    {
+      "id": 519,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 10",
+      "modalidad": "directa",
+      "pregunta": "Según el Temario de Porteros/as y Ordenanzas del Ayuntamiento de Córdoba respecto al uso de las fotocopiadoras, ¿qué volumen aproximado de hojas suele aceptar la bandeja manual?",
+      "opciones": [
+        "Unas 10 hojas.",
+        "Unas 50 hojas.",
+        "Unas 100 hojas.",
+        "Unas 500 hojas."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Temario del Ayto. de Córdoba, la bandeja manual es un compartimento que suele aceptar un volumen de unas 50 hojas."
+    },
     {
       "id": 518,
       "tema": "Tema11 Ley 31 - 1995",

@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-12 13:57 UTC",
-  "total_preguntas": 532,
+  "actualizado_utc": "2026-12-12 19:12 UTC",
+  "total_preguntas": 539,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 48
+      "total": 49
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 56
+      "total": 58
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 15
+      "total": 16
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -34,7 +34,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 76
+      "total": 77
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 111
+      "total": 113
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -58,6 +58,111 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 554,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 8",
+      "modalidad": "repaso",
+      "pregunta": "En el funcionamiento de una fotocopiadora según el temario sobre máquinas y papel, ¿cómo se denomina el dispositivo fotorreceptor que recibe la imagen y la transfiere al papel?",
+      "opciones": [
+        "El panel de control",
+        "El tambor",
+        "La bandeja de salida",
+        "El fusor"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el temario sobre máquinas y papel, el tambor es el dispositivo fotorreceptor que recibe la imagen de entrada y la transfiere al papel."
+    },
+    {
+      "id": 553,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 155 de la Constitución Española, ¿qué órgano debe aprobar por mayoría absoluta las medidas para obligar a una Comunidad Autónoma al cumplimiento de sus obligaciones?",
+      "opciones": [
+        "El Tribunal Constitucional",
+        "El Congreso de los Diputados",
+        "El Senado",
+        "El Gobierno de la Nación"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 155 de la Constitución Española, el Senado debe aprobar por mayoría absoluta las medidas adoptadas por el Gobierno."
+    },
+    {
+      "id": 552,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 15",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 15 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo deben integrar las Administraciones Públicas el principio de igualdad de trato entre mujeres y hombres?",
+      "opciones": [
+        "De manera opcional en las ordenanzas de carácter fiscal.",
+        "Únicamente cuando lo solicite formalmente la ciudadanía.",
+        "Solo en la definición del presupuesto anual del municipio.",
+        "De forma activa en sus normativas, políticas públicas y actividades."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al art. 15 de la Ley Orgánica 3/2007, las Administraciones integrarán la igualdad de forma activa en sus normas, políticas y actividades."
+    },
+    {
+      "id": 551,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 21",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 21 de el TREBEP (Estatuto Básico del Empleado Público), señale la afirmación INCORRECTA sobre las retribuciones:",
+      "opciones": [
+        "Las retribuciones básicas se reflejan en la ley de presupuestos.",
+        "El incremento de la masa salarial laboral va en la ley de presupuestos.",
+        "Se permiten incrementos retributivos superiores al límite general.",
+        "Las cuantías globales de las complementarias se reflejan en presupuestos."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al Artículo 21 de el TREBEP, no se pueden acordar incrementos superiores a los límites de la Ley de Presupuestos."
+    },
+    {
+      "id": 550,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 19",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 19 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben incorporar los proyectos de disposiciones de carácter general que se sometan al Consejo de Ministros?",
+      "opciones": [
+        "Un certificado de impacto ambiental previo.",
+        "Una memoria económica de sostenibilidad financiera.",
+        "Un informe sobre su impacto por razón de género.",
+        "Un informe preceptivo de la Junta de Andalucía."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 19 de la Ley Orgánica 3/2007 de Igualdad, los proyectos de disposiciones de carácter general deben incorporar un informe de impacto de género."
+    },
+    {
+      "id": 549,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 144",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 144 de la Constitución Española, ¿mediante qué tipo de norma podrán las Cortes Generales autorizar la constitución de una Comunidad Autónoma por interés nacional?",
+      "opciones": [
+        "Ley orgánica.",
+        "Real Decreto-Ley.",
+        "Ley de bases.",
+        "Ley ordinaria."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 144 de la Constitución Española, las Cortes Generales podrán autorizarlo mediante ley orgánica."
+    },
+    {
+      "id": 548,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 17",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 17 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cuándo se deben utilizar obligatoriamente los equipos de protección individual?",
+      "opciones": [
+        "Siempre que el trabajador lo solicite por comodidad en su puesto de trabajo.",
+        "Cuando los riesgos no se puedan evitar o limitar suficientemente por medios técnicos.",
+        "Únicamente cuando se trabaje al aire libre y en condiciones meteorológicas adversas.",
+        "Solamente cuando lo ordene de forma expresa el comité de empresa del centro."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al art. 17 de la Ley 31/1995, los EPI se usan cuando los riesgos no se pueden evitar o limitar por protección colectiva."
+    },
     {
       "id": 547,
       "tema": "Tema - 12 - máquinas - papel",

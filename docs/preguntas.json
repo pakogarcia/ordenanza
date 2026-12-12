@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-12 07:48 UTC",
-  "total_preguntas": 523,
+  "actualizado_utc": "2026-12-12 13:57 UTC",
+  "total_preguntas": 532,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 46
+      "total": 48
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 14
+      "total": 15
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,15 +26,15 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 72
+      "total": 74
     },
     {
       "nombre": "Tema3 - RD - 2568",
-      "total": 22
+      "total": 23
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 75
+      "total": 76
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -46,7 +46,7 @@
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "total": 21
+      "total": 22
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
@@ -54,10 +54,145 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 5
+      "total": 6
     }
   ],
   "preguntas": [
+    {
+      "id": 547,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 7",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre máquinas y material de oficina, ¿cómo se denomina el tóner en el cual el mismo cartucho integra el tóner y el tambor?",
+      "opciones": [
+        "Tóner de alta capacidad",
+        "Tóner líquido en cubetas",
+        "Tóner bicomponente",
+        "Tóner monocomponente"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el temario sobre máquinas y papel, el tóner monocomponente integra el tóner y el tambor en el mismo cartucho."
+    },
+    {
+      "id": 546,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 99",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 99 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cuál es el sistema normal de provisión de puestos de trabajo?",
+      "opciones": [
+        "La libre designación.",
+        "El concurso.",
+        "El concurso específico.",
+        "La adscripción provisional."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 99 de la Ley 7/1985 (LBRL), el concurso es el sistema normal de provisión de puestos de trabajo."
+    },
+    {
+      "id": 545,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 32",
+      "modalidad": "repaso",
+      "pregunta": "Según el manual de utilización de equipos de oficina, ¿cuál es la velocidad de funcionamiento habitual de las máquinas destructoras de papel?",
+      "opciones": [
+        "Entre 6 y 15 metros por minuto.",
+        "Entre 2 y 5 metros por minuto.",
+        "Entre 20 y 50 metros por minuto.",
+        "Entre 60 y 100 metros por minuto."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según los apuntes sobre el manejo de máquinas destructoras de papel, estas funcionan a velocidades que oscilan generalmente entre los 6 y 15 metros por minuto."
+    },
+    {
+      "id": 544,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 59",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 59 del TREBEP, ¿qué porcentaje mínimo de las vacantes en la OEP se reservará para personas con discapacidad?",
+      "opciones": [
+        "Un dos por ciento de las vacantes",
+        "Un cinco por ciento de las vacantes",
+        "Un siete por ciento de las vacantes",
+        "Un diez por ciento de las vacantes"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 59 de el TREBEP (Estatuto Básico del Empleado Público), se reserva un cupo no inferior al 7% para personas con discapacidad."
+    },
+    {
+      "id": 543,
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 3",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 3.3 de la Ley 12/2007 de Igualdad de Andalucía, ¿cómo se denomina la situación que garantiza que ni hombres ni mujeres superen el 60% en un órgano?",
+      "opciones": [
+        "Cuota paritaria flexible",
+        "Discriminación positiva",
+        "Transversalidad de género",
+        "Representación equilibrada"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Se entiende por representación equilibrada aquella donde ninguno de los sexos supera el 60% ni baja del 40%, según el artículo 3.3 de la Ley 12/2007."
+    },
+    {
+      "id": 542,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 103 bis",
+      "modalidad": "negativa",
+      "pregunta": "Según el artículo 103 bis de la Ley 7/1985 (LBRL), señale la afirmación INCORRECTA sobre la masa salarial del personal laboral del sector público local:",
+      "opciones": [
+        "Se publica en el Boletín Oficial en el plazo máximo de 20 días.",
+        "Se deben respetar los límites de la Ley de Presupuestos.",
+        "Las Corporaciones locales aprobarán anualmente la masa salarial.",
+        "La aprobación se publica únicamente en el tablón de edictos."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Se publica en la sede electrónica y en el BOP o de la Comunidad Autónoma uniprovincial, según el art. 103 bis de la Ley 7/1985 (LBRL)."
+    },
+    {
+      "id": 541,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 6",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 6 de la Ley Orgánica 3/2007 de Igualdad, los datos de las investigaciones sobre violencia de género deben consignarse:",
+      "opciones": [
+        "Exclusivamente por número total de casos y provincia de residencia.",
+        "Agrupados únicamente por el tipo de violencia ejercida.",
+        "Desagregados por sexo, edad, medio rural y urbano y discapacidad.",
+        "Sin desagregación para garantizar el anonimato de las víctimas."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 6 de la Ley Orgánica 3/2007 de Igualdad, los datos deben consignarse desagregados por sexo, edad, medio rural y urbano y discapacidad."
+    },
+    {
+      "id": 540,
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 55",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 55 del RD 2568/1986 (ROF), ¿cómo se define a la Diputación como entidad local en cuanto a su naturaleza jurídica?",
+      "opciones": [
+        "Como un órgano de gobierno y administración con carácter de Corporación de Derecho Público.",
+        "Como un ente de participación ciudadana y consulta local.",
+        "Como una entidad pública empresarial dependiente de la Comunidad Autónoma.",
+        "Como un organismo autónomo de carácter administrativo y corporativo."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 55 del RD 2568/1986 (ROF), la Diputación es el órgano de gobierno y administración de la Provincia como Corporación de Derecho Público."
+    },
+    {
+      "id": 539,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 40",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 40 de Tema11 Ley 31 - 1995, ¿a quién debe informar la Inspección de Trabajo y Seguridad Social sobre los resultados de sus visitas?",
+      "opciones": [
+        "Exclusivamente al Alcalde del municipio.",
+        "A los Delegados de Prevención.",
+        "A todos los trabajadores del centro.",
+        "Solamente a los sindicatos mayoritarios."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 40 de Tema11 Ley 31 - 1995, la Inspección informará a los Delegados de Prevención sobre los resultados de las visitas."
+    },
     {
       "id": 538,
       "tema": "Tema2 - Ley - 7 - 1985",

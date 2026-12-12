@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-11 19:13 UTC",
-  "total_preguntas": 512,
+  "actualizado_utc": "2026-12-12 07:48 UTC",
+  "total_preguntas": 523,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 45
+      "total": 46
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -14,11 +14,11 @@
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 28
+      "total": 29
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 13
+      "total": 14
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 70
+      "total": 72
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -34,7 +34,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 74
+      "total": 75
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -42,11 +42,11 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 109
+      "total": 111
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "total": 20
+      "total": 21
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
@@ -54,10 +54,175 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 3
+      "total": 5
     }
   ],
   "preguntas": [
+    {
+      "id": 538,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 15",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 15 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿en qué momento exacto se adquiere la condición de vecino de un municipio?",
+      "opciones": [
+        "En el momento de su inscripción en el Padrón municipal.",
+        "Cuando el Pleno aprueba el alta en el padrón.",
+        "A los treinta días de residir en el término municipal.",
+        "Al obtener el documento nacional de identidad."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "La condición de vecino se adquiere en el mismo momento de su inscripción en el Padrón municipal, según el art. 15 de la Ley 7/1985 (LBRL)."
+    },
+    {
+      "id": 537,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 10",
+      "modalidad": "repaso",
+      "pregunta": "En materia de relaciones con la Administración pública, según los apuntes sobre identificación y firma, ¿en cuál de los siguientes supuestos es obligatoria la firma?",
+      "opciones": [
+        "Formular solicitudes.",
+        "Para realizar cualquier trámite general.",
+        "Para consultar el estado de un expediente.",
+        "Para recibir información general en la oficina."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Tema 10 sobre relaciones con la Administración, la firma solo es obligatoria en 5 supuestos, entre ellos formular solicitudes."
+    },
+    {
+      "id": 536,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 13",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 13 de la Ley Orgánica 3/2007 de Igualdad, en los procedimientos sobre discriminación por razón de sexo, ¿a quién corresponde probar su ausencia?",
+      "opciones": [
+        "A la persona demandada.",
+        "A la fiscalía especializada.",
+        "Al órgano judicial de oficio.",
+        "A la persona actora."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al art. 13 de la Ley Orgánica 3/2007 de Igualdad, corresponde a la persona demandada probar la ausencia de discriminación."
+    },
+    {
+      "id": 535,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 5",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 5 de Tema11 Ley 31 - 1995, ¿con qué finalidad se elaborará la política preventiva respecto a empresarios y trabajadores?",
+      "opciones": [
+        "Con la aprobación directa del Ministerio de Trabajo.",
+        "Con la supervisión de las Cámaras de Comercio.",
+        "Con la participación de sus organizaciones más representativas.",
+        "Con la consulta exclusiva a los sindicatos minoritarios."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 5 de Tema11 Ley 31 - 1995, la elaboración de la política preventiva se lleva a cabo con la participación de empresarios y trabajadores."
+    },
+    {
+      "id": 534,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 21",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre formatos de imagen digital, ¿qué formato es ideal para compartir o mostrar imágenes por la Web sin querer editarlas?",
+      "opciones": [
+        "JPG",
+        "BMP",
+        "GIF",
+        "TIF"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el tema sobre máquinas y formatos de imagen, se usa JPG para compartir o mostrar imágenes por Web si no se van a editar."
+    },
+    {
+      "id": 533,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 28",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 28 del TREBEP (Estatuto Básico del Empleado Público), ¿qué derecho tienen reconocido los funcionarios en relación con las indemnizaciones?",
+      "opciones": [
+        "Percibir indemnizaciones por razón del servicio.",
+        "Recibir una paga extra mensual por servicios.",
+        "Solicitar indemnizaciones por gastos personales.",
+        "Cobrar indemnizaciones solo por jubilación."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 28 del TREBEP (Estatuto Básico del Empleado Público), los funcionarios percibirán las indemnizaciones correspondientes por razón del servicio."
+    },
+    {
+      "id": 532,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 35 bis",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 35 bis de la Ley Orgánica 3/2007 de Igualdad, ¿en qué momento exacto tienen derecho las víctimas de violencia de género a recibir asesoramiento jurídico gratuito?",
+      "opciones": [
+        "En el momento inmediatamente previo a la interposición de la denuncia.",
+        "Solo cuando lo autorice el juzgado de guardia.",
+        "Únicamente tras la celebración del juicio oral.",
+        "Una vez que la sentencia sea firme."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 35 bis de la Ley Orgánica 3/2007, las víctimas tienen derecho a recibir asesoramiento jurídico gratuito en el momento previo a la denuncia."
+    },
+    {
+      "id": 531,
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 7",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 7 de la Ley 12/2007 de Igualdad de Andalucía, señale la afirmación INCORRECTA respecto al Plan Estratégico:",
+      "opciones": [
+        "El Instituto Andaluz de la Mujer asesorará en la elaboración de los planes.",
+        "El Consejo de Gobierno formulará y aprobará el Plan Estratégico autonómico.",
+        "No será inferior a cuatro años la periodicidad de aprobación del Plan Estratégico.",
+        "Las entidades locales elaborarán el Plan Estratégico autonómico de igualdad."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 7 de la Ley 12/2007, el Plan Estratégico lo formula y aprueba el Consejo de Gobierno de la Junta, no las entidades locales."
+    },
+    {
+      "id": 530,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 16",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 16 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben procurar los Poderes Públicos en los nombramientos y designaciones de los cargos de responsabilidad que les correspondan?",
+      "opciones": [
+        "La designación exclusiva de personal funcionario.",
+        "La presencia equilibrada de mujeres y hombres.",
+        "La elección de personas con mayor antigüedad.",
+        "La paridad absoluta en todos los departamentos."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 16 de la Ley Orgánica 3/2007 de Igualdad establece que los Poderes Públicos procurarán atender al principio de presencia equilibrada de mujeres y hombres en sus nombramientos."
+    },
+    {
+      "id": 529,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 9",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 9 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo apoyará la Administración de la Junta de Andalucía a las asociaciones de mujeres y colectivos similares?",
+      "opciones": [
+        "Mediante subvenciones directas anuales para el mantenimiento de sedes.",
+        "Asumiendo la gestión directa de todas sus actividades y programas.",
+        "Apoyando sus iniciativas destinadas a erradicar la violencia de género.",
+        "Otorgando un local municipal gratuito en cada capital de provincia."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 9 de la Ley Orgánica 3/2007 de Igualdad establece el apoyo a iniciativas de asociaciones de mujeres y colectivos dedicados a erradicar la violencia de género."
+    },
+    {
+      "id": 528,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 92",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 92 de la Ley 7/1985 (LBRL), ¿cómo deben ser desempeñados con carácter general los puestos de trabajo en la Administración local?",
+      "opciones": [
+        "Por personal funcionario",
+        "Por personal laboral fijo",
+        "Por personal eventual",
+        "Por cargos de libre designación"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 92.2 de la Ley 7/1985 (LBRL), los puestos en la Administración local serán desempeñados por funcionarios."
+    },
     {
       "id": 527,
       "tema": "Tema11 Ley 31 - 1995",

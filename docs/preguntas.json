@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-12 19:12 UTC",
-  "total_preguntas": 539,
+  "actualizado_utc": "2026-12-13 07:47 UTC",
+  "total_preguntas": 547,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 49
+      "total": 51
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 58
+      "total": 60
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 16
+      "total": 18
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 113
+      "total": 114
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -54,10 +54,130 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 6
+      "total": 7
     }
   ],
   "preguntas": [
+    {
+      "id": 562,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 28",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre máquinas de oficina y fax, ¿cuáles son los elementos imprescindibles para cualquier tipo de transmisión por fax?",
+      "opciones": [
+        "Dos teléfonos, una centralita digital y un rollo de papel térmico.",
+        "Un teléfono, dos unidades, una línea telefónica y un soporte de papel.",
+        "Una única unidad multifunción y un soporte digital de almacenamiento.",
+        "Un ordenador, un escáner y una conexión a internet de alta velocidad."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al temario de ordenanzas sobre máquinas de oficina, los elementos imprescindibles del fax son teléfono, dos unidades, línea y papel."
+    },
+    {
+      "id": 561,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 20",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 20 de la Ley Orgánica 3/2007 de Igualdad, en la elaboración de estudios y estadísticas, ¿qué obligación general deben cumplir los poderes públicos?",
+      "opciones": [
+        "Publicar los datos de género exclusivamente una vez al año.",
+        "Limitar las encuestas únicamente a los colectivos de mujeres.",
+        "Realizar estudios solo cuando lo solicite el Gobierno.",
+        "Incluir sistemáticamente la variable de sexo en los datos."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 20 de la Ley Orgánica 3/2007 de Igualdad, los poderes públicos deben incluir sistemáticamente la variable de sexo en sus estadísticas y estudios."
+    },
+    {
+      "id": 560,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 10",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 10 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿con qué autoridades colaboran las Administraciones sanitarias para elaborar mapas de riesgos?",
+      "opciones": [
+        "Con las autoridades educativas.",
+        "Con las autoridades policiales.",
+        "Con las autoridades judiciales.",
+        "Con las autoridades laborales."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 10 de la Ley 31/1995, las Administraciones sanitarias implantan sistemas de información junto con las autoridades laborales."
+    },
+    {
+      "id": 559,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 11",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según los criterios de mantenimiento del Tema 12 sobre máquinas de oficina, si un Ordenanza observa que la parte interior de la fotocopiadora municipal presenta una avería o requiere manipulación, debe:",
+      "opciones": [
+        "Manipularla inmediatamente con herramientas básicas.",
+        "Limpiarla a fondo con un paño húmedo y neutro.",
+        "Apagarla y solicitar la intervención de un técnico.",
+        "Desmontar la bandeja de alimentación para revisarla."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al Tema 12 sobre manejo de máquinas y papel, la parte interior de la fotocopiadora nunca debe ser manipulada por el personal, debiendo realizarlo siempre un técnico."
+    },
+    {
+      "id": 558,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 10",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 10 de la Constitución Española, señale la afirmación INCORRECTA sobre la dignidad y los derechos fundamentales:",
+      "opciones": [
+        "La dignidad de la persona es fundamento del orden político.",
+        "El libre desarrollo de la personalidad depende de la autorización del Gobierno.",
+        "Las normas de derechos fundamentales se interpretarán según los tratados internacionales.",
+        "Los derechos inviolables son fundamento de la paz social."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El libre desarrollo de la personalidad es un fundamento reconocido directamente en el Artículo 10 de la Constitución Española."
+    },
+    {
+      "id": 557,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 54",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 54 de la Constitución Española, ¿con qué carácter se instituye el Defensor del Pueblo?",
+      "opciones": [
+        "Un miembro del Gobierno central.",
+        "Un órgano judicial supremo del Estado.",
+        "Un representante directo de la Corona.",
+        "Un alto comisionado de las Cortes Generales."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 54 de la Constitución Española, el Defensor del Pueblo es un alto comisionado de las Cortes Generales."
+    },
+    {
+      "id": 556,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 16",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 16 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cuáles son los instrumentos esenciales para la gestión del plan de prevención?",
+      "opciones": [
+        "La evaluación de riesgos y la planificación de la actividad preventiva.",
+        "El presupuesto anual y la memoria de actividades de la empresa.",
+        "El registro de accidentes y la auditoría externa obligatoria.",
+        "Los reconocimientos médicos y la formación de los trabajadores."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 16 de la Ley 31/1995, los instrumentos esenciales para la gestión del plan son la evaluación de riesgos y la planificación."
+    },
+    {
+      "id": 555,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 29 ter",
+      "modalidad": "directa",
+      "pregunta": "Según el art. 29 ter de la Ley Orgánica 3/2007 de Igualdad, ¿cómo garantiza la Junta de Andalucía el acceso de estas personas a centros residenciales?",
+      "opciones": [
+        "Solo cuando alcancen la mayoría de edad legal.",
+        "En situaciones de emergencia, especialmente ante muerte de la víctima.",
+        "Mediante solicitud ordinaria con antelación de seis meses.",
+        "Únicamente previa resolución judicial de protección."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El art. 29 ter de la Ley Orgánica 3/2007 garantiza el acceso a centros residenciales en situaciones de emergencia, especialmente ante resultado de muerte."
+    },
     {
       "id": 554,
       "tema": "Tema - 12 - máquinas - papel",

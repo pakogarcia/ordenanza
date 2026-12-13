@@ -1,28 +1,28 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-13 13:57 UTC",
-  "total_preguntas": 554,
+  "actualizado_utc": "2026-12-13 19:12 UTC",
+  "total_preguntas": 564,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 53
+      "total": 55
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 61
+      "total": 62
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 29
+      "total": 30
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 19
+      "total": 22
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
-      "total": 3
+      "total": 4
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
@@ -34,7 +34,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 78
+      "total": 79
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 115
+      "total": 116
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -58,6 +58,156 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 579,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 7",
+      "modalidad": "repaso",
+      "pregunta": "Según la normativa de procedimiento administrativo sobre la capacidad de obrar, ¿quiénes pueden actuar válidamente ante la Administración?",
+      "opciones": [
+        "Solo las uniones y entidades sin personalidad jurídica expresa.",
+        "Cualquier ciudadano sin necesidad de cumplir ninguna norma civil.",
+        "Personas físicas o jurídicas que ostenten capacidad de obrar con arreglo a las normas civiles.",
+        "Únicamente las personas físicas mayores de edad."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según la normativa aplicable sobre relaciones con la Administración, tienen capacidad de obrar las personas físicas o jurídicas que la ostenten con arreglo a las normas civiles."
+    },
+    {
+      "id": 578,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 37",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 37 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿quién debe sufragar el coste de la formación de los Delegados de Prevención?",
+      "opciones": [
+        "El coste se sufraga mediante aportaciones sindicales.",
+        "Los Delegados de Prevención asumen la mitad del coste.",
+        "Los Delegados pagan la formación y se les reembolsa.",
+        "El coste nunca recae en los Delegados de Prevención."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 37 de Tema11 Ley 31 - 1995, el coste de la formación en materia preventiva nunca recae en los Delegados de Prevención."
+    },
+    {
+      "id": 577,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 14",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre máquinas de oficina y reproducción en papel, ¿cómo se denominan aquellas multicopistas donde el original con tinta soluble en agua se transporta a una placa cubierta con un coloide?",
+      "opciones": [
+        "Ciclostilos.",
+        "Cercas de cera.",
+        "Hectógrafos.",
+        "Clichés porosos."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el temario sobre máquinas y papel, en los hectógrafos el original con tinta soluble en agua se transporta a una placa con coloide para sacar copias."
+    },
+    {
+      "id": 576,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 42",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 42 de el TREBEP (Estatuto Básico del Empleado Público), ¿cuál es la duración del mandato de los miembros de las Juntas de Personal y Delegados de Personal?",
+      "opciones": [
+        "Cuatro años",
+        "Cinco años",
+        "Tres años",
+        "Dos años"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 42 de el TREBEP (Estatuto Básico del Empleado Público), el mandato de dichos representantes será de cuatro años, pudiendo ser reelegidos."
+    },
+    {
+      "id": 575,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 42",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre máquinas y papel, ¿cómo está formado habitualmente el cartón para aportar la resistencia que lo caracteriza?",
+      "opciones": [
+        "Por fibras cortas de papel con una capa de estucado.",
+        "Por tres capas onduladas unidas entre sí.",
+        "Por dos capas de papel lisas y una interior ondulada.",
+        "Por una única capa de papel fino llamado kraft."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al tema de máquinas y papel, el cartón cuenta con tres capas: dos exteriores lisas y una interior ondulada."
+    },
+    {
+      "id": 574,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 2",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el artículo 2 de la Ley Orgánica 3/2007 de Igualdad, las obligaciones establecidas en dicha ley, ¿a quiénes resultan de aplicación en territorio español?",
+      "opciones": [
+        "Únicamente a las empresas públicas y autoridades locales.",
+        "Exclusivamente a los ciudadanos de nacionalidad española.",
+        "Solo a las personas físicas mayores de edad domiciliadas.",
+        "A toda persona física o jurídica que se encuentre o actúe en él."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 2 de la Ley Orgánica 3/2007 de Igualdad, las obligaciones se aplican a toda persona física o jurídica en territorio español."
+    },
+    {
+      "id": 573,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 42",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 42 de la Constitución Española, señale la afirmación INCORRECTA sobre la protección de la familia:",
+      "opciones": [
+        "Excluye expresamente a los hijos nacidos fuera del matrimonio de la ley.",
+        "Garantiza la igualdad de los hijos ante la ley con independencia de su filiación.",
+        "Garantiza la protección integral de la familia como institución fundamental.",
+        "Establece una atención especial a las familias numerosas."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 42 de la Constitución Española establece la igualdad de todos los hijos ante la ley, con independencia de su filiación."
+    },
+    {
+      "id": 572,
+      "tema": "Tema13 - Emergencias Ayto Cordoba",
+      "articulo": "Artículo 7",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 7 de Tema 13 - Emergencias Ayto Córdoba, ¿cuál es el medio principal establecido para transmitir información sobre emergencias al resto de las personas que se encuentran en el edificio o centro de trabajo?",
+      "opciones": [
+        "A través de cartelería con consignas.",
+        "A través de reuniones informativas.",
+        "Mediante avisos por megafonía interna.",
+        "Mediante mensajes de texto a móviles."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El Artículo 7 de Tema 13 - Emergencias Ayto Córdoba establece que la forma de transmitir información al resto de personas del edificio o centro de trabajo es mediante cartelería."
+    },
+    {
+      "id": 571,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 38",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 38 de Tema11 Ley 31 - 1995, ¿cuál es la frecuencia de reunión establecida para el Comité de Seguridad y Salud?",
+      "opciones": [
+        "Semestralmente",
+        "Trimestralmente",
+        "Mensualmente",
+        "Anualmente"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El Comité de Seguridad y Salud se reunirá trimestralmente y siempre que lo solicite alguna de las representaciones, según el Artículo 38 de Tema11 Ley 31 - 1995."
+    },
+    {
+      "id": 570,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 8",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 8 de Tema11 Ley 31 - 1995, ¿qué organismo actúa como centro de referencia nacional en relación con las Instituciones de la Unión Europea?",
+      "opciones": [
+        "El Ministerio de Trabajo y Economía Social.",
+        "La Inspección de Trabajo y Seguridad Social.",
+        "El Instituto Nacional de Seguridad e Higiene en el Trabajo.",
+        "La Comisión Nacional de Seguridad y Salud en el Trabajo."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al Artículo 8 de Tema11 Ley 31 - 1995, el INSHT actúa como centro de referencia nacional ante la UE."
+    },
     {
       "id": 569,
       "tema": "Tema - 12 - máquinas - papel",

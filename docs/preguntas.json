@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-13 07:47 UTC",
-  "total_preguntas": 547,
+  "actualizado_utc": "2026-12-13 13:57 UTC",
+  "total_preguntas": 554,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 51
+      "total": 53
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 60
+      "total": 61
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 18
+      "total": 19
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -34,15 +34,15 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 77
+      "total": 78
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 34
+      "total": 35
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 114
+      "total": 115
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -58,6 +58,111 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 569,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 19",
+      "modalidad": "repaso",
+      "pregunta": "Según el Temario de Porteros/as del Ayto. de Córdoba, ¿qué resolución de imagen se destina específicamente a pantalla o aplicaciones web?",
+      "opciones": [
+        "150 ppp",
+        "600 ppp",
+        "300 ppp",
+        "72 ppp a 96 ppp"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Tema 12 del Temario del Ayto. de Córdoba, la resolución de 72 ppp a 96 ppp se destina a pantalla o aplicaciones web."
+    },
+    {
+      "id": 568,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 35",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre máquinas y papel, ¿qué propiedad del papel indica el peso del mismo por metro cuadrado?",
+      "opciones": [
+        "El espesor del papel",
+        "El gramaje",
+        "La rugosidad",
+        "El volumen"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el temario de porteros/as del Ayto. de Córdoba, el gramaje es la propiedad que indica el peso del papel por metro cuadrado."
+    },
+    {
+      "id": 567,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 10",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 10 del Convenio Colectivo del Ayuntamiento de Córdoba, ante un cambio de gestión de un servicio, ¿con qué antelación mínima debe entregarse la propuesta al Comité de Empresa?",
+      "opciones": [
+        "Quince días.",
+        "Un mes.",
+        "Dos meses.",
+        "Diez días."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 10 del Convenio Colectivo del Ayuntamiento de Córdoba, la Corporación debe entregar la propuesta con una antelación mínima de un mes."
+    },
+    {
+      "id": 566,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 63",
+      "modalidad": "negativa",
+      "pregunta": "Según el artículo 63 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre la evaluación de la igualdad en el empleo público:",
+      "opciones": [
+        "Se remitirá a los Ministerios de Trabajo y de Administraciones Públicas.",
+        "Se especificará la distribución de la plantilla mediante desagregación por sexo.",
+        "Los Departamentos Ministeriales remitirán información anualmente.",
+        "La información sobre la aplicación de la igualdad será de carácter decenal."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 63 de la Ley Orgánica 3/2007 establece que la información se remite al menos anualmente, no de forma decenal."
+    },
+    {
+      "id": 565,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 116",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 116 de la Constitución Española, ¿cuál es el plazo máximo inicial establecido para el estado de alarma?",
+      "opciones": [
+        "Sesenta días.",
+        "Diez días.",
+        "Quince días.",
+        "Treinta días."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 116.2 de la Constitución Española, el estado de alarma se declara por un plazo máximo de quince días."
+    },
+    {
+      "id": 564,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 27",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 27 de la Ley 31/1995 sobre prevención de riesgos laborales, ¿a quiénes debe informar el empresario sobre los riesgos de los jóvenes menores de 18 años?",
+      "opciones": [
+        "A los jóvenes y a sus padres o tutores que hayan intervenido en la contratación.",
+        "Solo a los propios trabajadores menores de edad por mayoría de edad.",
+        "Únicamente a la Inspección de Trabajo y Seguridad Social.",
+        "Exclusivamente a los representantes sindicales de la empresa."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 27 de la Ley 31/1995, el empresario informará a los jóvenes y a sus padres o tutores que hayan intervenido en la contratación."
+    },
+    {
+      "id": 563,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 12",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 12 del TREBEP, ¿cómo es el nombramiento y cese del personal eventual?",
+      "opciones": [
+        "Libre, produciéndose el cese cuando lo haga la autoridad que lo nombró.",
+        "Sometido a los principios de mérito y capacidad.",
+        "Reglado y sujeto a concurso.",
+        "Temporal por un plazo máximo de dos años prorrogables."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 12 del TREBEP, el nombramiento y cese del personal eventual son libres."
+    },
     {
       "id": 562,
       "tema": "Tema - 12 - máquinas - papel",

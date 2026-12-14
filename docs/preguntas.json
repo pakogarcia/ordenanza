@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-14 07:47 UTC",
-  "total_preguntas": 575,
+  "actualizado_utc": "2026-12-14 13:58 UTC",
+  "total_preguntas": 581,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 56
+      "total": 57
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 76
+      "total": 78
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -34,11 +34,11 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 80
+      "total": 81
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 35
+      "total": 37
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
@@ -58,6 +58,96 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 596,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 60",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 60 de el TREBEP (Estatuto Básico del Empleado Público), ¿cómo debe ser la pertenencia de los miembros a los órganos de selección?",
+      "opciones": [
+        "A título individual, sin representar a nadie.",
+        "Por delegación del órgano político municipal.",
+        "En representación del sindicato mayoritario.",
+        "A propuesta de los jefes de servicio."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 60 de el TREBEP (Estatuto Básico del Empleado Público), la pertenencia a los órganos de selección es siempre a título individual."
+    },
+    {
+      "id": 595,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 32",
+      "modalidad": "repaso",
+      "pregunta": "En relación al manejo de las máquinas destructoras de papel en la oficina, ¿cuál es la capacidad general que suelen tener sus bolsas o recipientes?",
+      "opciones": [
+        "Entre 50 y 200 litros.",
+        "Entre 100 y 300 litros.",
+        "Entre 30 y 160 litros.",
+        "Entre 10 y 50 litros."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el temario sobre maquinaria de oficina, la mayoría de las destructoras tienen bolsas o recipientes con una capacidad de entre 30 y 160 litros."
+    },
+    {
+      "id": 594,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 27",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 27 de la Ley 7/1985 (LBRL), ¿cuál es la duración mínima establecida para una delegación de competencias del Estado o CCAA en los Municipios?",
+      "opciones": [
+        "Será siempre de diez años improrrogables.",
+        "No podrá ser inferior a tres años.",
+        "Se establece obligatoriamente por un año.",
+        "No podrá ser inferior a cinco años."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al art. 27 de la Ley 7/1985 (LBRL), la duración de la delegación no podrá ser inferior a cinco años."
+    },
+    {
+      "id": 593,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 1",
+      "modalidad": "negativa",
+      "pregunta": "Según el artículo 1 del Convenio Colectivo del Ayuntamiento de Córdoba, señale la afirmación INCORRECTA sobre el ámbito funcional:",
+      "opciones": [
+        "Regula las relaciones sociales del personal al servicio de la entidad.",
+        "Regula exclusivamente las relaciones de los funcionarios de carrera.",
+        "Regula las relaciones económicas entre el Ayuntamiento y su personal.",
+        "Regula las relaciones laborales del personal al servicio del Ayuntamiento."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El art. 1 del Convenio Colectivo del Ayuntamiento de Córdoba regula las relaciones del personal de naturaleza laboral, no solo de funcionarios."
+    },
+    {
+      "id": 592,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 11",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 11 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿quién aprueba anualmente la plantilla de personal municipal?",
+      "opciones": [
+        "La Junta de Gobierno Local",
+        "La Mesa General de Negociación",
+        "El Pleno de la Corporación",
+        "El Ayuntamiento a través del Presupuesto"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 11 del Convenio Colectivo del Ayuntamiento de Córdoba, corresponde al Ayuntamiento aprobar anualmente la plantilla a través del Presupuesto."
+    },
+    {
+      "id": 591,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 125",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 125 de la Ley 7/1985 (LBRL), ¿de entre qué miembros del Ayuntamiento nombra el Alcalde a los Tenientes de Alcalde?",
+      "opciones": [
+        "De entre los concejales de la Junta de Gobierno Local.",
+        "De entre los funcionarios de carrera del Ayuntamiento.",
+        "De entre los vecinos empadronados en el municipio.",
+        "De entre todos los concejales del Pleno municipal."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 125 de la Ley 7/1985 (LBRL), el Alcalde nombra a los Tenientes de Alcalde entre los concejales que formen parte de la Junta de Gobierno Local."
+    },
     {
       "id": 590,
       "tema": "Tema10 - Relaciones - Administración",

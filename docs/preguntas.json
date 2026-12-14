@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-14 13:58 UTC",
-  "total_preguntas": 581,
+  "actualizado_utc": "2026-12-14 19:14 UTC",
+  "total_preguntas": 590,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 57
+      "total": 58
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 64
+      "total": 66
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 24
+      "total": 26
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 78
+      "total": 81
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 116
+      "total": 117
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -58,6 +58,141 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 605,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 21",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 21 de Tema11 Ley 31 - 1995 de Prevención de Riesgos Laborales, si se produce un riesgo grave e inminente, ¿qué plazo tiene la autoridad laboral para anular o ratificar la paralización acordada por los representantes de los trabajadores?",
+      "opciones": [
+        "48 horas",
+        "24 horas",
+        "72 horas",
+        "12 horas"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 21 de Tema11 Ley 31 - 1995, la autoridad laboral debe anular o ratificar el acuerdo de paralización en el plazo de 24 horas."
+    },
+    {
+      "id": 604,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 144",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 144 de la Constitución Española, ¿mediante qué tipo de norma podrán las Cortes Generales autorizar la constitución de una Comunidad Autónoma cuando su ámbito territorial no supere el de una provincia?",
+      "opciones": [
+        "Una ley ordinaria",
+        "Un decreto legislativo",
+        "Una ley orgánica",
+        "Un Real Decreto-Ley"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 144 de la Constitución Española, las Cortes Generales podrán hacerlo mediante ley orgánica."
+    },
+    {
+      "id": 603,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 92",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 92 de la Ley 7/1985 (LBRL), con carácter general, los puestos de trabajo en la Administración local y sus Organismos Autónomos serán desempeñados por:",
+      "opciones": [
+        "Personal funcionario.",
+        "Personal interino.",
+        "Personal laboral fijo.",
+        "Personal eventual."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al art. 92.2 de la Ley 7/1985 (LBRL), los puestos en la Administración local serán desempeñados por personal funcionario con carácter general."
+    },
+    {
+      "id": 602,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 29",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 29 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿quiénes integran la asamblea vecinal en el régimen de Concejo Abierto?",
+      "opciones": [
+        "Los vecinos mayores de edad residentes en el municipio.",
+        "Únicamente los vecinos empadronados en el municipio.",
+        "Todos los electores del municipio.",
+        "Los miembros de la Corporación municipal."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 29 de la Ley 7/1985 de Bases del Régimen Local (LBRL), en el régimen de Concejo Abierto, la asamblea vecinal está formada por todos los electores."
+    },
+    {
+      "id": 601,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 155 de la Constitución Española, ¿qué órgano debe aprobar por mayoría absoluta las medidas necesarias para obligar a una Comunidad Autónoma?",
+      "opciones": [
+        "El Senado",
+        "El Consejo de Ministros",
+        "El Congreso de los Diputados",
+        "El Tribunal Constitucional"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 155 de la Constitución Española, las medidas requieren la aprobación por mayoría absoluta del Senado."
+    },
+    {
+      "id": 600,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 124",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 124 de la Ley 7/1985 (LBRL), si un ciudadano pregunta en conserjería quién tiene la competencia para dictar bandos en el Ayuntamiento de Córdoba, usted le informará correctamente que dicha función corresponde a:",
+      "opciones": [
+        "El Pleno del Ayuntamiento.",
+        "El Alcalde.",
+        "Los Tenientes de Alcalde.",
+        "La Junta de Gobierno Local."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 124 de la Ley 7/1985 (LBRL), corresponde al Alcalde dictar bandos, decretos e instrucciones para el gobierno y administración municipal."
+    },
+    {
+      "id": 599,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 24",
+      "modalidad": "negativa",
+      "pregunta": "Según el temario sobre máquinas y tipos de impresoras, respecto a las impresoras térmicas utilizadas en comercios, señale la afirmación INCORRECTA:",
+      "opciones": [
+        "Utilizan un papel especial que reacciona a través del calor.",
+        "La cabeza de impresión cuenta con elementos resistivos que queman el papel.",
+        "Son impresoras de gran tamaño diseñadas para oficinas amplias.",
+        "Tienen un funcionamiento similar al que emplean los aparatos de fax."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el temario sobre máquinas de oficina, las impresoras térmicas son mucho más pequeñas que las demás, no de gran tamaño."
+    },
+    {
+      "id": 598,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 18",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 18 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cómo debe informar el empresario a cada trabajador en las empresas con representantes sindicales?",
+      "opciones": [
+        "Solo si el trabajador lo solicita por escrito previo.",
+        "Directamente sobre los riesgos específicos de su puesto.",
+        "Mediante publicación en el tablón de anuncios municipal.",
+        "A través exclusivamente de los representantes sindicales."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 18 de la Ley 31/1995, aunque la información se facilite a través de los representantes, debe informarse directamente a cada trabajador sobre sus riesgos."
+    },
+    {
+      "id": 597,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 18",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 18 de la Ley Orgánica 3/2007 de Igualdad, ¿a qué órgano se da cuenta del informe periódico sobre actuaciones relativas al principio de igualdad?",
+      "opciones": [
+        "Al Consejo de Ministros.",
+        "A los Tribunales de Justicia.",
+        "Al Defensor del Pueblo.",
+        "A las Cortes Generales."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 18 de la Ley Orgánica 3/2007 de Igualdad, del informe periódico elaborado por el Gobierno se dará cuenta a las Cortes Generales."
+    },
     {
       "id": 596,
       "tema": "Tema4 - TREBEP",

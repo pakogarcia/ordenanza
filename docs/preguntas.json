@@ -1,24 +1,24 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-13 19:12 UTC",
-  "total_preguntas": 564,
+  "actualizado_utc": "2026-12-14 07:47 UTC",
+  "total_preguntas": 575,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 55
+      "total": 56
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 62
+      "total": 64
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 30
+      "total": 31
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 22
+      "total": 24
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 74
+      "total": 76
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -34,7 +34,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 79
+      "total": 80
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -50,14 +50,179 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 35
+      "total": 36
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 7
+      "total": 8
     }
   ],
   "preguntas": [
+    {
+      "id": 590,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 3",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre atención y relación con la ciudadanía, ¿cuál de las siguientes actuaciones NO corresponde a las funciones del personal de información y recepción?",
+      "opciones": [
+        "Ayudar a cumplimentar un impreso.",
+        "Orientar sobre el derecho de petición.",
+        "Interpretar jurídicamente una norma.",
+        "Recoger quejas y reclamaciones."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el tema de relaciones con la administración, la interpretación jurídica de las normas queda excluida de las funciones de información."
+    },
+    {
+      "id": 589,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 52",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 52 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se actúa en las convocatorias de ayudas a proyectos para el trabajo autónomo respecto a las mujeres víctimas de violencia de género?",
+      "opciones": [
+        "Se duplicará la cuantía económica fija.",
+        "Se excluirán temporalmente de las ayudas.",
+        "Se priorizarán aquellos presentados por ellas.",
+        "Se exigirá una fianza específica previa."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 52 de la Ley Orgánica 3/2007 de Igualdad, se priorizarán los proyectos presentados por mujeres víctimas de violencia de género."
+    },
+    {
+      "id": 588,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 36",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 36 de la Ley 31/1995 (Tema 11), ¿cuál es el plazo general establecido para que los Delegados de Prevención emitan sus informes?",
+      "opciones": [
+        "Un plazo general de 20 días.",
+        "Un plazo general de 15 días.",
+        "Un plazo general de 30 días.",
+        "Un plazo general de 10 días."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 36 de la Ley 31/1995 de Prevención de Riesgos Laborales, el plazo general de emisión de informes es de 15 días."
+    },
+    {
+      "id": 587,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 26",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 26 de la Ley 7/1985 (LBRL), ¿a partir de qué población los municipios deben prestar servicio de parque público, biblioteca y tratamiento de residuos?",
+      "opciones": [
+        "Población superior a 20.000 habitantes",
+        "Población superior a 50.000 habitantes",
+        "Población superior a 5.000 habitantes",
+        "En todos los municipios obligatoriamente"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 26.1.b) de la Ley 7/1985 (LBRL), los municipios con población superior a 5.000 habitantes deben prestar servicio de parque, biblioteca y tratamiento de residuos."
+    },
+    {
+      "id": 586,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 32",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 32 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué elaborarán los poderes públicos para garantizar la actuación coordinada?",
+      "opciones": [
+        "Planes de empleo local.",
+        "Programas de inserción laboral.",
+        "Planes de colaboración.",
+        "Protocolos de policía municipal."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Los poderes públicos elaborarán planes de colaboración para ordenar las actuaciones en prevención, asistencia y persecución (Art. 32 LO 1/2004)."
+    },
+    {
+      "id": 585,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 10",
+      "modalidad": "repaso",
+      "pregunta": "Según el Temario de Porteros/as y Ordenanzas del Ayuntamiento de Córdoba sobre el manejo de fotocopiadoras, ¿qué capacidad aproximada de hojas suele aceptar la bandeja manual?",
+      "opciones": [
+        "Unas 250 hojas",
+        "Unas 50 hojas",
+        "Unas 100 hojas",
+        "Unas 10 hojas"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Temario del Ayto. de Córdoba (Área de Reprografía), la bandeja manual suele aceptar un volumen aproximado de unas 50 hojas."
+    },
+    {
+      "id": 584,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 5",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 5 de la Ley 7/1985 (LBRL), para cumplir sus fines, las Entidades locales poseen plena capacidad jurídica para:",
+      "opciones": [
+        "Otorgar el indulto particular a los vecinos sancionados.",
+        "Aprobar leyes orgánicas de ámbito municipal.",
+        "Adquirir, poseer, enajenar bienes y celebrar contratos.",
+        "Ejercer la potestad legislativa en su territorio."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 5 de la Ley 7/1985 (LBRL), las Entidades locales tienen plena capacidad jurídica para celebrar contratos y adquirir o enajenar bienes."
+    },
+    {
+      "id": 583,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 15",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 15 de la Constitución Española, señale la afirmación INCORRECTA sobre el derecho a la vida y a la integridad:",
+      "opciones": [
+        "La pena de muerte se mantiene vigente con carácter general para delitos graves.",
+        "Nadie puede ser sometido a tortura ni a tratos inhumanos o degradantes.",
+        "Queda abolida la pena de muerte, salvo en las leyes penales militares de guerra.",
+        "Todos tienen derecho a la vida y a la integridad física y moral."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 15 de la Constitución Española, la pena de muerte está abolida, salvo lo dispuesto en leyes penales militares en tiempo de guerra."
+    },
+    {
+      "id": 582,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 152",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 152 de la Constitución Española, ¿cómo es nombrado el Presidente de una Comunidad Autónoma?",
+      "opciones": [
+        "Por el Consejo de Gobierno de la Comunidad.",
+        "Por el Rey, tras ser elegido por la Asamblea.",
+        "Por el Presidente del Gobierno central.",
+        "Directamente por sufragio universal de los ciudadanos."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 152 de la Constitución Española, el Presidente es elegido por la Asamblea y nombrado por el Rey."
+    },
+    {
+      "id": 581,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 28",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 28 de Tema11 Ley 31 - 1995 de prevención de riesgos laborales, ¿cómo debe ser el nivel de protección en seguridad y salud para los trabajadores temporales?",
+      "opciones": [
+        "El mismo nivel de protección que el resto de trabajadores.",
+        "Inferior al del resto de trabajadores de la empresa.",
+        "Exclusivo y gestionado únicamente por la empresa de trabajo temporal.",
+        "Dependiente del número de horas trabajadas en la jornada."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 28 de Tema11 Ley 31 - 1995, los trabajadores temporales tendrán el mismo nivel de protección en seguridad y salud que el resto de trabajadores."
+    },
+    {
+      "id": 580,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 29",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 29 del TREBEP (Estatuto Básico del Empleado Público), ¿cómo se consideran a todos los efectos las cantidades destinadas a financiar planes de pensiones?",
+      "opciones": [
+        "Complemento de productividad.",
+        "Incentivo de rendimiento.",
+        "Indemnización por traslado.",
+        "Retribución diferida."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 29 del TREBEP (Estatuto Básico del Empleado Público), las cantidades destinadas a financiar planes de pensiones tienen la consideración de retribución diferida."
+    },
     {
       "id": 579,
       "tema": "Tema10 - Relaciones - Administración",

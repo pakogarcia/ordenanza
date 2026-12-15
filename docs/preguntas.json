@@ -1,32 +1,32 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-15 07:47 UTC",
-  "total_preguntas": 599,
+  "actualizado_utc": "2026-12-15 13:58 UTC",
+  "total_preguntas": 611,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 59
+      "total": 61
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 67
+      "total": 69
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 31
+      "total": 32
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 30
+      "total": 31
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
-      "total": 4
+      "total": 5
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 81
+      "total": 82
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -38,11 +38,11 @@
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 37
+      "total": 38
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 117
+      "total": 119
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -54,10 +54,190 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 9
+      "total": 10
     }
   ],
   "preguntas": [
+    {
+      "id": 626,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 28",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre el funcionamiento de las máquinas de fax, ¿cuál de los siguientes elementos NO se considera imprescindible para realizar una transmisión de información?",
+      "opciones": [
+        "Un escáner de alta resolución.",
+        "Dos unidades: una emisora y otra receptora.",
+        "Un teléfono o teclado incorporado.",
+        "Una línea telefónica."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el temario sobre máquinas de fax, los elementos imprescindibles son el teléfono/teclado, las dos unidades (emisora y receptora), la línea telefónica y el soporte de papel."
+    },
+    {
+      "id": 625,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 13",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 13 de la Ley Orgánica 3/2007 de Igualdad, en los procedimientos con alegaciones por discriminación sexual, ¿a quién corresponde probar su ausencia?",
+      "opciones": [
+        "Al Ministerio Fiscal obligatoriamente.",
+        "A la parte actora en todo caso.",
+        "A la persona demandada. (CORRECTA)",
+        "Al órgano judicial de oficio."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 13 de la Ley Orgánica 3/2007 de Igualdad, corresponde a la persona demandada probar la ausencia de discriminación."
+    },
+    {
+      "id": 624,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 54",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 54 de la Constitución Española, ¿de quién es alto comisionado el Defensor del Pueblo?",
+      "opciones": [
+        "De las Cortes Generales.",
+        "Del Consejo General del Poder Judicial.",
+        "Del Tribunal Constitucional.",
+        "Del Gobierno de la Nación."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El Defensor del Pueblo se instituye como alto comisionado de las Cortes Generales según el artículo 54 de la Constitución Española."
+    },
+    {
+      "id": 623,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 29 ter",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 29 ter de la Ley Orgánica 3/2007 de Igualdad, ¿qué garantiza la Junta de Andalucía a las personas mayores o dependientes bajo la tutela de una víctima de violencia de género?",
+      "opciones": [
+        "Una ayuda económica directa e inmediata a cargo de la comunidad autónoma.",
+        "Su protección social ante cualquier manifestación de violencia de género.",
+        "La exención total en el pago de tasas e impuestos autonómicos y locales.",
+        "Un puesto de trabajo reservado en las administraciones públicas andaluzas."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 29 ter de la Ley Orgánica 3/2007 de Igualdad, se garantiza la protección social ante la violencia de género a estas personas."
+    },
+    {
+      "id": 622,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 63",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 63 de la Ley Orgánica 3/2007 de Igualdad, ¿con qué periodicidad mínima deben los Ministerios remitir información sobre el principio de igualdad en el empleo público?",
+      "opciones": [
+        "Al menos mensualmente",
+        "Cada dos años",
+        "Al menos anualmente",
+        "Cada cuatro años"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 63 de la Ley Orgánica 3/2007 de Igualdad, la remisión de información se realiza al menos anualmente."
+    },
+    {
+      "id": 621,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 10",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 10 del Convenio Colectivo del Ayuntamiento de Córdoba, ante un cambio en la gestión de un servicio, ¿con qué antelación mínima debe entregar la Corporación la propuesta al Comité de Empresa?",
+      "opciones": [
+        "Con una antelación mínima de quince días.",
+        "Con una antelación mínima de un mes.",
+        "Con una antelación mínima de dos meses.",
+        "Con una antelación mínima de diez días."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 10 del Convenio Colectivo del Ayuntamiento de Córdoba, la propuesta se debe entregar al Comité de Empresa con una antelación mínima de un mes."
+    },
+    {
+      "id": 620,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 116",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 116 de la Constitución Española, ¿cuál es el plazo máximo de duración inicial para el estado de alarma declarado por el Gobierno?",
+      "opciones": [
+        "Sesenta días",
+        "Treinta días",
+        "Quince días",
+        "Diez días"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 116 de la Constitución Española, el estado de alarma se declara por un plazo máximo de quince días."
+    },
+    {
+      "id": 619,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 39",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 39 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿qué facultad tiene el Comité de Seguridad y Salud para conocer la situación preventiva real en el centro de trabajo donde presta servicios un Ordenanza?",
+      "opciones": [
+        "Modificar el mobiliario sin consultar a nadie.",
+        "Sancionar a los trabajadores que incumplan normas.",
+        "Cambiar el horario laboral de los empleados.",
+        "Realizar visitas a los centros de trabajo."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El art. 39 de la Ley 31/1995 establece que el Comité está facultado para conocer directamente la situación preventiva realizando visitas al centro de trabajo."
+    },
+    {
+      "id": 618,
+      "tema": "Tema13 - Emergencias Ayto Cordoba",
+      "articulo": "Artículo 8",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 8 de Tema13 - Emergencias Ayto Cordoba, señale la afirmación INCORRECTA sobre la actuación ante la recepción de un paquete sospechoso:",
+      "opciones": [
+        "No abrir, manipular ni vaciar el sobre o paquete.",
+        "Si el paquete es sospechoso de explosivo, cerrar puertas y ventanas.",
+        "Llame al Jefe/a de Emergencia tras asegurar la zona.",
+        "Lávese las manos con agua y jabón sin tocarse la cara."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El Artículo 8 de Tema13 - Emergencias Ayto Cordoba indica que, si se sospecha de un artefacto explosivo, en lugar de cerrar, hay que abrir puertas y ventanas para minimizar la onda expansiva."
+    },
+    {
+      "id": 617,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 36",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre máquinas y papel, ¿cuáles son los gramajes más comunes para el papel tipo repro u offset?",
+      "opciones": [
+        "Entre 70 y 90 gramos.",
+        "Entre 130 y 150 gramos.",
+        "Entre 100 y 120 gramos.",
+        "Entre 30 y 50 gramos."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el temario sobre máquinas y papel, los gramajes más comunes en el papel repro se encuentran entre los 70 y los 90 gramos."
+    },
+    {
+      "id": 616,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 128",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 128 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿a quién corresponde en todo caso la presidencia de un distrito?",
+      "opciones": [
+        "Al secretario general del ayuntamiento.",
+        "A un vecino elegido por sorteo.",
+        "A un concejal.",
+        "Al Alcalde del municipio."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 128.3 de la Ley 7/1985 de Bases del Régimen Local (LBRL), la presidencia del distrito corresponderá en todo caso a un concejal."
+    },
+    {
+      "id": 615,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 14",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre relaciones y administración, ¿qué documento recibe un ciudadano como recibo acreditativo tras presentar una solicitud en un registro?",
+      "opciones": [
+        "Una fotocopia simple sin sellar.",
+        "Un certificado firmado por el Alcalde.",
+        "Una copia autenticada con fecha, hora y número de registro.",
+        "Un justificante de pago de tasas."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el temario de relaciones y administración, el justificante es la copia autenticada del documento con fecha, hora y número de registro."
+    },
     {
       "id": 614,
       "tema": "Tema11 Ley 31 - 1995",

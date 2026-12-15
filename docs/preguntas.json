@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-15 13:58 UTC",
-  "total_preguntas": 611,
+  "actualizado_utc": "2026-12-15 19:13 UTC",
+  "total_preguntas": 621,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
@@ -18,15 +18,15 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 31
+      "total": 35
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
-      "total": 5
+      "total": 6
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 82
+      "total": 85
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 119
+      "total": 120
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -54,10 +54,160 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 10
+      "total": 11
     }
   ],
   "preguntas": [
+    {
+      "id": 636,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 104 bis",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 104 bis de la Ley 7/1985 (LBRL), ¿con qué periodicidad publica la Corporación local el número de puestos de trabajo reservados a personal eventual?",
+      "opciones": [
+        "Semestralmente.",
+        "Anualmente.",
+        "Trimestralmente.",
+        "Mensualmente."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 104 bis de la Ley 7/1985 (LBRL), las Corporaciones locales publicarán semestralmente dichos puestos."
+    },
+    {
+      "id": 635,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 99",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 99 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cuál es el sistema normal de provisión de puestos de trabajo en las Administraciones Locales?",
+      "opciones": [
+        "La libre designación",
+        "La adscripción provisional",
+        "El concurso",
+        "La promoción interna"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 99 de la Ley 7/1985 de Bases del Régimen Local (LBRL), el concurso es el sistema normal de provisión de puestos de trabajo."
+    },
+    {
+      "id": 634,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 38",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 38 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿con qué periodicidad se reunirá ordinariamente el Comité de Seguridad y Salud?",
+      "opciones": [
+        "Mensualmente",
+        "Trimestralmente",
+        "Semestralmente",
+        "Anualmente"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 38 de la Ley 31/1995, el Comité de Seguridad y Salud se reunirá trimestralmente y siempre que lo solicite alguna de las representaciones."
+    },
+    {
+      "id": 633,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 8",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 8 de Tema11 Ley 31 - 1995, el Instituto Nacional de Seguridad e Higiene en el Trabajo actúa como el órgano:",
+      "opciones": [
+        "Científico técnico especializado de la Administración General del Estado.",
+        "Legislativo exclusivo para la elaboración de leyes sanitarias y laborales.",
+        "Judicial superior competente en materia laboral de la Administración.",
+        "Político de control y dirección de las empresas de seguridad y salud."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 8 de Tema11 Ley 31 - 1995, el INSHT es el órgano científico técnico especializado de la Administración General del Estado."
+    },
+    {
+      "id": 632,
+      "tema": "Tema13 - Emergencias Ayto Cordoba",
+      "articulo": "Artículo 7",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 7 de Tema13 - Emergencias Ayto Cordoba, ¿cuál es el número de teléfono asignado para contactar con los Bomberos en caso de emergencia?",
+      "opciones": [
+        "061",
+        "092",
+        "091",
+        "080"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 7 de Tema13 - Emergencias Ayto Cordoba, el número de teléfono para contactar con los Bomberos es el 080."
+    },
+    {
+      "id": 631,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 136",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 136 de la Ley 7/1985 (LBRL), ¿cómo ejerce sus funciones la Intervención general municipal al fiscalizar la gestión económico-financiera?",
+      "opciones": [
+        "Supeditada a las directrices de los cargos directivos del Ayuntamiento.",
+        "Con dependencia funcional del Pleno corporativo y de la concejalía de hacienda.",
+        "Con plena autonomía respecto de los órganos y entidades cuya gestión fiscalice.",
+        "Bajo la dependencia jerárquica directa del Alcalde y de la Junta de Gobierno."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 136 de la Ley 7/1985 (LBRL), la Intervención general municipal actúa con plena autonomía respecto a los órganos cuya gestión fiscaliza."
+    },
+    {
+      "id": 630,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 12",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 12 de la Ley 31/1995, señale la afirmación INCORRECTA sobre la participación de empresarios y trabajadores en la prevención de riesgos laborales:",
+      "opciones": [
+        "Se realiza a través de las organizaciones empresariales y sindicales.",
+        "La participación es exclusiva de los trabajadores, sin incluir empresarios.",
+        "Será desarrollada por las Administraciones públicas competentes.",
+        "Es un principio básico de la política de prevención de riesgos laborales."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El Artículo 12 de la Ley 31/1995 establece expresamente que la participación incluye tanto a empresarios como a trabajadores a través de sus organizaciones representativas."
+    },
+    {
+      "id": 629,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 1",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 1 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿qué elementos integran la normativa sobre prevención de riesgos laborales?",
+      "opciones": [
+        "La Ley 31/1995, sus disposiciones de desarrollo y otras normas con medidas preventivas.",
+        "Solo la Ley 31/1995 y sus disposiciones reglamentarias.",
+        "Solo las normas dictadas por el Ministerio de Trabajo y Seguridad Social.",
+        "Únicamente los convenios colectivos vigentes en cada sector laboral."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El Artículo 1 de la Ley 31/1995 establece que la normativa se compone de la propia ley, sus disposiciones de desarrollo y otras normas legales o convencionales con medidas preventivas."
+    },
+    {
+      "id": 628,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 10",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 10 de la Ley Orgánica 3/2007 de Igualdad, ¿qué consecuencia jurídica tienen los actos y cláusulas de los negocios jurídicos que constituyan o causen discriminación por razón de sexo?",
+      "opciones": [
+        "Deberán ser revisados por el Alcalde.",
+        "Serán válidos pero sujetos a una multa.",
+        "Se considerarán nulos y sin efecto.",
+        "Se considerarán anulables tras un año."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 10 de la Ley Orgánica 3/2007 de Igualdad establece expresamente que los actos y cláusulas que causen discriminación por razón de sexo se considerarán nulos y sin efecto."
+    },
+    {
+      "id": 627,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 3",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 3 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se denomina aquella violencia de género ejercida sobre los hijos, hijas u otras personas como instrumento para dañar a la mujer?",
+      "opciones": [
+        "Feminicidio.",
+        "Ciberviolencia.",
+        "Violencia económica.",
+        "Violencia vicaria."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 3 de la Ley Orgánica 3/2007, la violencia vicaria es la ejercida sobre los hijos, hijas u otras personas como instrumento para dañar a la mujer."
+    },
     {
       "id": 626,
       "tema": "Tema - 12 - máquinas - papel",

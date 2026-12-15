@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-14 19:14 UTC",
-  "total_preguntas": 590,
+  "actualizado_utc": "2026-12-15 07:47 UTC",
+  "total_preguntas": 599,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 58
+      "total": 59
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 66
+      "total": 67
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 26
+      "total": 30
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -34,7 +34,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 81
+      "total": 83
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -54,10 +54,145 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 8
+      "total": 9
     }
   ],
   "preguntas": [
+    {
+      "id": 614,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 32",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 32 de la Ley 31/1995, ¿qué prohibición se establece para las Mutuas Colaboradoras con la Seguridad Social respecto a la prevención?",
+      "opciones": [
+        "Realizar reconocimientos médicos a los trabajadores.",
+        "Desarrollar funciones de servicios de prevención ajenos.",
+        "Colaborar con la Inspección de Trabajo y Seguridad Social.",
+        "Emitir informes sobre siniestralidad laboral en las empresas."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 32 de la Ley 31/1995, las Mutuas no pueden desarrollar funciones de servicios de prevención ajenos ni invertir en empresas de prevención."
+    },
+    {
+      "id": 613,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 17",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 17 de la Ley 31/1995, ¿cuándo deben utilizarse los equipos de protección individual (EPI)?",
+      "opciones": [
+        "Únicamente durante las labores de mantenimiento.",
+        "Cuando los riesgos no se puedan evitar por medios técnicos.",
+        "Siempre que el trabajador lo prefiera voluntariamente.",
+        "Sólo cuando lo ordene expresamente el Ministerio."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Los EPI se usan cuando los riesgos no se pueden evitar o limitar por medios técnicos según el art. 17 de la Ley 31/1995."
+    },
+    {
+      "id": 612,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 40",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 40 de Tema11 Ley 31 - 1995, en las visitas de la Inspección de Trabajo, ¿dónde debe informar la Inspección al empresario sobre los resultados?",
+      "opciones": [
+        "Mediante diligencia en el Libro de Visitas.",
+        "Mediante publicación en el Boletín Oficial.",
+        "A través de un correo electrónico certificado.",
+        "En una carta certificada con acuse de recibo."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 40 de Tema11 Ley 31 - 1995, la Inspección informará al empresario mediante diligencia en el Libro de Visitas."
+    },
+    {
+      "id": 611,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 59",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 59 del TREBEP, ¿qué porcentaje mínimo de las vacantes en las ofertas de empleo público se reservará para personas con discapacidad?",
+      "opciones": [
+        "Un diez por ciento",
+        "Un siete por ciento",
+        "Un dos por ciento",
+        "Un cinco por ciento"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 59 del TREBEP, se reservará un cupo no inferior al 7% de las vacantes para personas con discapacidad."
+    },
+    {
+      "id": 610,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 3",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 3 del TREBEP, ¿cómo se rige el personal funcionario destinado en una Entidad Local como el Ayuntamiento de Córdoba?",
+      "opciones": [
+        "Por las normas que dicte el Pleno de la Diputación Provincial.",
+        "Exclusivamente por los convenios colectivos propios del municipio.",
+        "Únicamente por la legislación autonómica de la Junta de Andalucía.",
+        "Por la legislación estatal, el TREBEP y la de las comunidades autónomas."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al art. 3 del TREBEP, el personal funcionario local se rige por la legislación estatal, el TREBEP y la autonómica."
+    },
+    {
+      "id": 609,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 48",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 48 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre las viviendas protegidas y ayudas para víctimas de violencia de género:",
+      "opciones": [
+        "El Gobierno podrá promover procesos específicos de adjudicación mediante convenios.",
+        "Las ayudas para acceder a la vivienda no dependen de la situación socioeconómica.",
+        "Las mujeres mayores y con discapacidad son colectivo preferente en residencias.",
+        "Se podrá establecer un cupo de reserva de viviendas para víctimas."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 48 de la Ley Orgánica 3/2007, las ayudas se establecen considerando la situación socioeconómica de las mujeres, por lo que la afirmación contraria es incorrecta."
+    },
+    {
+      "id": 608,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 11",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 11 de Tema11 Ley 31 - 1995, la Administración laboral velará para que la información de la Inspección de Trabajo se ponga en conocimiento de:",
+      "opciones": [
+        "La autoridad sanitaria competente y la de industria.",
+        "Unicamente los juzgados de lo social de la provincia.",
+        "El comité de empresa del centro de trabajo afectado.",
+        "El Ministerio de Hacienda y Administraciones Públicas."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Artículo 11 de Tema11 Ley 31 - 1995, la información obtenida debe ponerse en conocimiento de la autoridad sanitaria y de industria."
+    },
+    {
+      "id": 607,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 37",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre materiales de oficina y papel, ¿por qué motivo el papel estucado ofrece unos resultados de impresión de mayor definición y brillo?",
+      "opciones": [
+        "Porque absorbe completamente la tinta hacia el interior.",
+        "Porque el gramaje es extremadamente grueso y opaco.",
+        "Porque contiene una cantidad superior de fibra larga.",
+        "Porque la tinta queda retenida en la superficie de la hoja."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el temario sobre máquinas y papel, el papel estucado ofrece mejor definición porque la tinta queda en la superficie."
+    },
+    {
+      "id": 606,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 51",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 51 de la Constitución Española, ¿qué deben garantizar los poderes públicos en relación con los consumidores y usuarios?",
+      "opciones": [
+        "Su intervención directa en las empresas.",
+        "La prohibición del comercio interior.",
+        "Su defensa mediante procedimientos eficaces.",
+        "La gratuidad total de los productos comerciales."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Los poderes públicos garantizan la defensa de consumidores y usuarios protegiendo su seguridad, salud e intereses económicos (art. 51 CE)."
+    },
     {
       "id": 605,
       "tema": "Tema11 Ley 31 - 1995",

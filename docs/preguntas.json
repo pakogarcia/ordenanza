@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-15 19:13 UTC",
-  "total_preguntas": 621,
+  "actualizado_utc": "2026-12-16 07:47 UTC",
+  "total_preguntas": 628,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 61
+      "total": 62
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 69
+      "total": 70
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,15 +18,15 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 35
+      "total": 36
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
-      "total": 6
+      "total": 7
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 85
+      "total": 86
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -34,7 +34,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 83
+      "total": 84
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -54,10 +54,115 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 11
+      "total": 12
     }
   ],
   "preguntas": [
+    {
+      "id": 643,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 5",
+      "modalidad": "repaso",
+      "pregunta": "Conforme al art. 5 de la Ley 7/1985 (LBRL), las Entidades locales, para el cumplimiento de sus fines, tendrán:",
+      "opciones": [
+        "Limitada capacidad jurídica sujeta a la autorización del Estado.",
+        "Exclusivamente capacidad para celebrar contratos de obras públicas.",
+        "Capacidad jurídica delegada por las Comunidades Autónomas.",
+        "Plena capacidad jurídica para realizar actos patrimoniales y contractuales."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 5 de la Ley 7/1985 (LBRL), las Entidades locales tienen plena capacidad jurídica para sus fines."
+    },
+    {
+      "id": 642,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 27",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 27 de la Ley 31/1995 de Prevención de Riesgos Laborales, antes de la incorporación de jóvenes menores de 18 años, el empresario deberá efectuar:",
+      "opciones": [
+        "Una evaluación de los puestos de trabajo.",
+        "Una autorización judicial especial.",
+        "Un curso presencial de cien horas.",
+        "Un examen médico general obligatorio."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 27 de la Ley 31/1995, el empresario debe efectuar una evaluación de los puestos antes de incorporar a menores de 18 años."
+    },
+    {
+      "id": 641,
+      "tema": "Tema13 - Emergencias Ayto Cordoba",
+      "articulo": "Artículo 2",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Artículo 2 de Tema13 - Emergencias Ayto Cordoba, ¿qué finalidad tiene el manual de emergencias facilitado a los empleados municipales?",
+      "opciones": [
+        "Establecer las sanciones para los empleados que no acudan a un simulacro",
+        "Regular de forma exclusiva la evacuación de los grandes edificios públicos",
+        "Sustituir por completo a los Planes de Autoprotección de cada centro",
+        "Ofrecer información general y divulgativa sobre cómo actuar en emergencias"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al Artículo 2 de Tema13 - Emergencias Ayto Cordoba, el manual tiene carácter divulgativo sin sustituir a los Planes de Autoprotección."
+    },
+    {
+      "id": 640,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 24",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 24 de el TREBEP, señale qué NO es un factor para fijar las retribuciones complementarias:",
+      "opciones": [
+        "El número de familiares a cargo del funcionario.",
+        "La progresión alcanzada en la carrera administrativa.",
+        "La especial dificultad técnica o responsabilidad del puesto.",
+        "Los servicios extraordinarios prestados fuera de jornada."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El número de familiares no se contempla en el Artículo 24 de el TREBEP como factor para las retribuciones complementarias."
+    },
+    {
+      "id": 639,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 4",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre máquinas y papel, ¿cómo se denominan también aquellas fotocopiadoras donde la imagen proyectada por un rayo de luz se distribuye con un polvo pigmentado llamado tóner?",
+      "opciones": [
+        "Fotocopiadoras láser de alta definición.",
+        "Fotocopiadoras digitales en red.",
+        "Fotocopiadoras analógicas.",
+        "Fotocopiadoras de transferencia térmica."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al temario sobre máquinas y papel, las fotocopiadoras que utilizan un tambor giratorio y tóner también son llamadas Analógicas."
+    },
+    {
+      "id": 638,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 47",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 47 de la Ley Orgánica 3/2007 de Igualdad, ¿qué factor debe incluir la Junta de Andalucía para conceder ayudas a familias con escasos recursos que faciliten el acceso al sistema educativo?",
+      "opciones": [
+        "El número de hijos menores de edad escolar.",
+        "La residencia en zonas rurales desfavorecidas.",
+        "La violencia de género en el entorno familiar.",
+        "La situación de desempleo de larga duración."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 47 de la Ley Orgánica 3/2007 de Igualdad establece que la violencia de género en el entorno familiar es factor de valoración para dichas ayudas."
+    },
+    {
+      "id": 637,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 16",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 16 de la Constitución Española, ¿puede alguien ser obligado a declarar sobre su ideología, religión o creencias?",
+      "opciones": [
+        "Sí, si lo requiere la autoridad judicial.",
+        "Nadie podrá ser obligado a declarar.",
+        "Solo si media autorización del Gobierno.",
+        "Sí, en casos de urgencia social."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 16 de la Constitución Española establece expresamente que nadie podrá ser obligado a declarar sobre su ideología, religión o creencias."
+    },
     {
       "id": 636,
       "tema": "Tema2 - Ley - 7 - 1985",

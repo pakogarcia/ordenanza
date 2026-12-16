@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-16 13:57 UTC",
-  "total_preguntas": 635,
+  "actualizado_utc": "2026-12-16 19:12 UTC",
+  "total_preguntas": 641,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
@@ -10,7 +10,7 @@
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 73
+      "total": 74
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,15 +18,15 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 38
+      "total": 39
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
-      "total": 8
+      "total": 9
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 86
+      "total": 88
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -50,7 +50,7 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 36
+      "total": 37
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
@@ -58,6 +58,96 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 656,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 125",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 125 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿quién es el encargado de nombrar a los Tenientes de Alcalde en el ámbito municipal?",
+      "opciones": [
+        "El Alcalde",
+        "El Pleno del Ayuntamiento",
+        "Los concejales por votación",
+        "La Junta de Gobierno Local"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Artículo 125 de la Ley 7/1985 (LBRL), el Alcalde nombra a los Tenientes de Alcalde entre los concejales de la Junta de Gobierno Local."
+    },
+    {
+      "id": 655,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 22",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 22 de la Ley Orgánica 1/2004, en los planes anuales de empleo se desarrolla un programa específico para:",
+      "opciones": [
+        "Todo el personal funcionario del Ayuntamiento de Córdoba.",
+        "Únicamente los jóvenes menores de veinticinco años desempleados.",
+        "Las víctimas de violencia de género inscritas como demandantes de empleo.",
+        "Cualquier ciudadano empadronado en el municipio de Córdoba."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 22 de la Ley Orgánica 1/2004, se desarrolla un programa específico para víctimas de violencia de género demandantes de empleo."
+    },
+    {
+      "id": 654,
+      "tema": "Tema13 - Emergencias Ayto Cordoba",
+      "articulo": "Artículo 4",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 4 de Tema13 - Emergencias Ayto Cordoba, señale la afirmación INCORRECTA sobre las actuaciones en caso de emergencia general:",
+      "opciones": [
+        "Una vez fuera, se debe esperar en el Punto de Reunión previsto.",
+        "Se debe desalojar el edificio usando obligatoriamente los ascensores.",
+        "El Jefe de Emergencias activa el sistema de Alarma General.",
+        "No se debe retroceder ni volver bajo ningún concepto al edificio."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 4 de Tema13 - Emergencias Ayto Cordoba, está terminantemente prohibido usar los ascensores durante la evacuación general."
+    },
+    {
+      "id": 653,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 31",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 31 de Tema11 Ley 31 - 1995 de prevención de riesgos laborales, el servicio de prevención tendrá carácter:",
+      "opciones": [
+        "Interdisciplinario, con medios suficientes y adecuados.",
+        "Puramente administrativo sin recursos técnicos propios.",
+        "Ocasional y limitado a las grandes empresas públicas.",
+        "Exclusivamente sanitario y centrado en la medicina."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El servicio de prevención tendrá carácter interdisciplinario con medios suficientes según el Artículo 31 de Tema11 Ley 31 - 1995."
+    },
+    {
+      "id": 652,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 141",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 141 de la Constitución Española, ¿qué órgano debe aprobar mediante ley orgánica cualquier alteración de los límites provinciales?",
+      "opciones": [
+        "Las Cortes Generales",
+        "El Consejo de Ministros",
+        "Las Asambleas Legislativas",
+        "El Gobierno de la Nación"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 141 de la Constitución Española, cualquier alteración de los límites provinciales debe ser aprobada por las Cortes Generales mediante ley orgánica."
+    },
+    {
+      "id": 651,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 18",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 18 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué efecto jurídico tiene la inscripción de los extranjeros en el padrón municipal?",
+      "opciones": [
+        "Les atribuye todos los derechos de los ciudadanos españoles.",
+        "Les otorga automáticamente el derecho de sufragio activo.",
+        "Constituye prueba de su residencia legal en España.",
+        "No constituye prueba de residencia legal ni atribuye derechos adicionales."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 18 de la Ley 7/1985 de Bases del Régimen Local (LBRL) establece expresamente que la inscripción padronal no prueba la residencia legal ni otorga derechos adicionales."
+    },
     {
       "id": 650,
       "tema": "Tema1 - Constitucion",

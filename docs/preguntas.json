@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-16 07:47 UTC",
-  "total_preguntas": 628,
+  "actualizado_utc": "2026-12-16 13:57 UTC",
+  "total_preguntas": 635,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
@@ -10,7 +10,7 @@
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 70
+      "total": 73
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,11 +18,11 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 36
+      "total": 38
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
-      "total": 7
+      "total": 8
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
@@ -54,10 +54,115 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 12
+      "total": 13
     }
   ],
   "preguntas": [
+    {
+      "id": 650,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 152",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 152 de la Constitución Española, ¿quién nombra formalmente al Presidente de una Comunidad Autónoma?",
+      "opciones": [
+        "El Presidente del Gobierno central.",
+        "La Asamblea Legislativa autonómica.",
+        "El Tribunal Superior de Justicia.",
+        "El Rey."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 152 de la Constitución Española, el Presidente de la Comunidad Autónoma es nombrado por el Rey."
+    },
+    {
+      "id": 649,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 42",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 42 de la Constitución Española, ¿a qué materia se dedica este precepto dentro de los principios rectores?",
+      "opciones": [
+        "A la protección de la salud y el deporte.",
+        "A la libertad de enseñanza y creación de centros.",
+        "A la protección de la familia y de los hijos.",
+        "A la seguridad social para todos los ciudadanos."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 42 de la Constitución Española, se establece la protección integral de la familia y de los hijos."
+    },
+    {
+      "id": 648,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 19",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 19 de la Constitución Española, un ciudadano extranjero o español que acude a una oficina municipal se informa sobre: los derechos de elegir libremente su residencia, circular libremente y...",
+      "opciones": [
+        "Residir obligatoriamente donde indique el Estado.",
+        "Salir del país únicamente por motivos políticos.",
+        "Entrar y salir libremente de España según la ley.",
+        "Circular solo con autorización judicial previa."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 19 de la Constitución Española, los españoles tienen derecho a entrar y salir libremente de España en los términos que la ley establezca."
+    },
+    {
+      "id": 647,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 19",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 19 de la Ley 31/1995, señale la afirmación INCORRECTA sobre la formación de los trabajadores en materia preventiva:",
+      "opciones": [
+        "El coste de la formación recaerá siempre sobre el trabajador.",
+        "El empresario debe garantizar una formación teórica y práctica adecuada.",
+        "La formación debe impartirse, siempre que sea posible, dentro de la jornada.",
+        "La formación se repetirá periódicamente si fuera necesario."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Artículo 19 de la Ley 31/1995, el coste de la formación preventiva no recaerá en ningún caso sobre los trabajadores."
+    },
+    {
+      "id": 646,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 2",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 2 de Tema11 Ley 31 - 1995, ¿cuál es el objeto principal de dicha norma de prevención de riesgos?",
+      "opciones": [
+        "Regular exclusivamente las sanciones a empresas infractoras.",
+        "Promover la seguridad y la salud de los trabajadores.",
+        "Fijar las indemnizaciones por accidentes de trabajo.",
+        "Establecer el régimen fiscal de los servicios de prevención."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 2 de Tema11 Ley 31 - 1995, el objeto de la Ley es promover la seguridad y la salud laboral."
+    },
+    {
+      "id": 645,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 54",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 54 de la Ley Orgánica 3/2007 de Igualdad, las Administraciones públicas de Andalucía impulsarán medidas en la negociación colectiva a favor de:",
+      "opciones": [
+        "los jóvenes en situación de desempleo.",
+        "las personas con discapacidad reconocida.",
+        "las mujeres víctimas de violencia de género.",
+        "las familias numerosas de carácter general."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 54 de la Ley Orgánica 3/2007 de Igualdad, se impulsarán medidas para mujeres víctimas de violencia de género."
+    },
+    {
+      "id": 644,
+      "tema": "Tema13 - Emergencias Ayto Cordoba",
+      "articulo": "Artículo 1",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 1 de Tema 13 - Emergencias Ayto Córdoba, ¿cuál es el objeto del manual de emergencias en edificios municipales?",
+      "opciones": [
+        "Establecer las sanciones por incumplir los planes de evacuación.",
+        "Designar al personal responsable de la seguridad privada.",
+        "Regular exclusivamente el horario de apertura de los edificios.",
+        "Definir el marco general de actuación en caso de emergencia."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El Artículo 1 de Tema 13 - Emergencias Ayto Córdoba establece que el manual tiene por objeto definir el marco general de actuación en caso de emergencia en los edificios municipales."
+    },
     {
       "id": 643,
       "tema": "Tema2 - Ley - 7 - 1985",

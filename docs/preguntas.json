@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-17 13:58 UTC",
-  "total_preguntas": 666,
+  "actualizado_utc": "2026-12-17 19:12 UTC",
+  "total_preguntas": 674,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 69
+      "total": 70
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 44
+      "total": 47
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 124
+      "total": 126
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -50,14 +50,134 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 38
+      "total": 39
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 15
+      "total": 16
     }
   ],
   "preguntas": [
+    {
+      "id": 689,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 32",
+      "modalidad": "repaso",
+      "pregunta": "En relación al funcionamiento de las máquinas destructoras de papel en las oficinas, ¿cuál es la velocidad general a la que suelen funcionar?",
+      "opciones": [
+        "Entre 100 y 150 metros por minuto.",
+        "Entre 6 y 15 metros por minuto.",
+        "Entre 20 y 50 metros por minuto.",
+        "Entre 2 y 5 metros por minuto."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el temario sobre uso y manejo de máquinas de oficina, las destructoras funcionan generalmente a velocidades entre 6 y 15 metros por minuto."
+    },
+    {
+      "id": 688,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 63",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 63 de la Ley Orgánica 3/2007 de Igualdad, ¿con qué periodicidad mínima deben los Departamentos Ministeriales remitir información sobre igualdad?",
+      "opciones": [
+        "Al menos semestralmente",
+        "Al menos anualmente",
+        "Cada cuatro años",
+        "Al menos trimestralmente"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 63 de la Ley Orgánica 3/2007 de Igualdad, la información se remitirá al menos anualmente."
+    },
+    {
+      "id": 687,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 39",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 39 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cuál de las siguientes es una competencia del Comité de Seguridad y Salud?",
+      "opciones": [
+        "Participar en la elaboración y evaluación de los planes de prevención.",
+        "Sancionar directamente a los trabajadores por incumplir normas.",
+        "Aprobar unilateralmente los presupuestos del servicio de prevención.",
+        "Modificar las condiciones contractuales del personal de la empresa."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 39 de la Ley 31/1995, el Comité participa en la elaboración y evaluación de los planes de prevención de riesgos."
+    },
+    {
+      "id": 686,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 57",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el artículo 57 de la Ley Orgánica 3/2007 de Igualdad, en las bases de los concursos para la provisión de puestos de trabajo, ¿cómo se valora el tiempo que los candidatos han permanecido en situaciones de conciliación?",
+      "opciones": [
+        "Se computará a efectos de valoración del trabajo desarrollado y méritos.",
+        "No se computa en ningún caso para evitar ventajas en el concurso.",
+        "Solo se computa para el personal funcionario de carrera, no laboral.",
+        "Se valora exclusivamente mediante una prueba práctica adicional."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al art. 57 de la Ley Orgánica 3/2007 de Igualdad, en los concursos se computa el tiempo en situaciones de conciliación como mérito."
+    },
+    {
+      "id": 685,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 25",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 25 de Tema11 Ley 31 - 1995, señale la afirmación INCORRECTA sobre la protección de trabajadores especialmente sensibles:",
+      "opciones": [
+        "El empresario debe tener en cuenta los factores que inciden en la procreación.",
+        "El empresario garantizará una protección específica a los trabajadores sensibles.",
+        "No se les empleará en puestos que puedan poner en peligro su propia seguridad.",
+        "Solo se considerarán las discapacidades físicas, excluyendo las psíquicas."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 25 de Tema11 Ley 31 - 1995 incluye las discapacidades físicas, psíquicas o sensoriales, por lo que excluir las psíquicas es incorrecto."
+    },
+    {
+      "id": 684,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 11",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 11 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué deben velar los entes públicos respecto a los medios audiovisuales en relación con la mujer?",
+      "opciones": [
+        "Que se emitan solo programas de contenido educativo.",
+        "Que se prohíba la publicidad de productos dirigidos a mujeres.",
+        "Que el tratamiento de la mujer sea conforme a los principios y valores constitucionales.",
+        "Que se limite el tiempo de aparición de mujeres en pantalla."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El Artículo 11 de la Ley Orgánica 1/2004 contra la Violencia de Género establece que los entes públicos deben asegurar un tratamiento de la mujer conforme a los principios y valores constitucionales."
+    },
+    {
+      "id": 683,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 7",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 7 de la Ley Orgánica 3/2007 de Igualdad, ¿qué órgano debe desarrollar los instrumentos necesarios para supervisar y evaluar la efectividad de las medidas contra la violencia de género?",
+      "opciones": [
+        "El Ministerio de Igualdad de forma exclusiva.",
+        "La Consejería competente en materia de violencia de género.",
+        "El Pleno del Ayuntamiento de cada municipio.",
+        "La Inspección General de Servicios del Estado."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 7 de la Ley Orgánica 3/2007 de Igualdad establece que la Consejería competente en esta materia es la encargada de desarrollar dichos instrumentos de supervisión y evaluación."
+    },
+    {
+      "id": 682,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 32 bis",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 32 bis de Tema11 Ley 31 - 1995, ¿en qué caso es necesaria la presencia de recursos preventivos en el centro de trabajo?",
+      "opciones": [
+        "Unicamente cuando lo solicite el comité de empresa.",
+        "Siempre que haya más de diez trabajadores en la obra.",
+        "Solo en los centros con actividad comercial al público.",
+        "Cuando lo requiera la Inspección de Trabajo y Seguridad Social."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 32 bis de Tema11 Ley 31 - 1995, la presencia de recursos preventivos es obligatoria cuando lo requiera la Inspección de Trabajo."
+    },
     {
       "id": 681,
       "tema": "Tema1 - Constitucion",

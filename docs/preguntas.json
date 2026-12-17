@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-17 07:48 UTC",
-  "total_preguntas": 654,
+  "actualizado_utc": "2026-12-17 13:58 UTC",
+  "total_preguntas": 666,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 65
+      "total": 69
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 74
+      "total": 75
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,15 +18,15 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 43
+      "total": 44
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
-      "total": 10
+      "total": 11
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 88
+      "total": 89
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 121
+      "total": 124
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -54,10 +54,190 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 14
+      "total": 15
     }
   ],
   "preguntas": [
+    {
+      "id": 681,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 155 de la Constitución Española, ¿qué mayoría del Senado se requiere para aprobar las medidas propuestas por el Gobierno ante el incumplimiento de una Comunidad Autónoma?",
+      "opciones": [
+        "Mayoría absoluta del Senado",
+        "Mayoría simple del Senado",
+        "Mayoría absoluta de ambas Cámaras",
+        "Tres quintos de la Cámara"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 155 de la Constitución Española, se requiere la aprobación por mayoría absoluta del Senado."
+    },
+    {
+      "id": 680,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 21",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 21 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿qué plazo tiene la autoridad laboral para anular o ratificar el acuerdo de paralización de actividad adoptado por los representantes de los trabajadores?",
+      "opciones": [
+        "En un plazo máximo de 24 horas.",
+        "En un plazo máximo de 48 horas.",
+        "En un plazo máximo de 72 horas.",
+        "En un plazo máximo de 12 horas."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 21 de la Ley 31/1995, el acuerdo de paralización de actividad debe comunicarse a la empresa y a la autoridad laboral, que lo anulará o ratificará en 24 horas."
+    },
+    {
+      "id": 679,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 42",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre materiales de oficina y embalaje, ¿cómo está formado estructuralmente el cartón estándar para aportar la resistencia que lo caracteriza?",
+      "opciones": [
+        "Por una única capa gruesa de papel reciclado prensado.",
+        "Por cuatro capas exteriores onduladas y un núcleo plano.",
+        "Por dos capas de papel lisas y una capa interior ondulada.",
+        "Por fibras vegetales muy cortas sin ningún tipo de estucado."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al temario de máquinas y papel (Tema 12), el cartón está formado por tres capas: dos exteriores lisas y una interior ondulada."
+    },
+    {
+      "id": 678,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 36",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre materiales de oficina, ¿cuál es el rango de gramajes más común para el papel repro o de impresión?",
+      "opciones": [
+        "Entre 100 y 120 gramos.",
+        "Entre 70 y 90 gramos.",
+        "Entre 50 y 70 gramos.",
+        "Entre 120 y 150 gramos."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el tema sobre máquinas y papel, los gramajes más comunes para el papel repro o de impresión se encuentran entre los 70 y los 90 gramos."
+    },
+    {
+      "id": 677,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 19",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 19 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben incorporar los proyectos de disposiciones generales del Consejo de Ministros?",
+      "opciones": [
+        "Un informe favorable del Consejo de Estado.",
+        "Un certificado de impacto ambiental obligatorio.",
+        "Una memoria económica de viabilidad presupuestaria.",
+        "Un informe sobre su impacto por razón de género."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 19 de la Ley Orgánica 3/2007 de Igualdad, se debe incorporar un informe de impacto por razón de género."
+    },
+    {
+      "id": 676,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 29",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 29.3 de la Ley 7/1985 (LBRL), ¿a quién corresponden el gobierno y la administración municipales en el régimen de Concejo Abierto?",
+      "opciones": [
+        "A un Alcalde y una asamblea vecinal de electores.",
+        "Exclusivamente al Alcalde del municipio.",
+        "A los concejales elegidos por sufragio universal.",
+        "A un Pleno municipal y a la Junta de Gobierno."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 29.3 de la Ley 7/1985 (LBRL), el gobierno y la administración corresponden a un Alcalde y una asamblea vecinal."
+    },
+    {
+      "id": 675,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 48",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 48 de la Ley Orgánica 3/2007 de Igualdad, ¿quiénes deben ser consideradas colectivo preferente para acceder a las residencias públicas?",
+      "opciones": [
+        "Todas las mujeres víctimas de violencia de género sin excepción de edad.",
+        "Las mujeres con discapacidad intelectual inscritas en el padrón municipal.",
+        "Las mujeres mayores y con discapacidad que sufren violencia de género en precariedad económica.",
+        "Las personas mayores de sesenta y cinco años en situación de dependencia."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 48 de la Ley Orgánica 3/2007 de Igualdad, las mujeres mayores y con discapacidad que sufren violencia de género y precariedad económica son colectivo preferente."
+    },
+    {
+      "id": 674,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 28",
+      "modalidad": "caso_practico",
+      "pregunta": "Según el art. 28.4 de la Ley Orgánica 3/2007 (Igualdad), ¿qué requisito deben cumplir los proyectos de tecnologías financiados con fondos públicos?",
+      "opciones": [
+        "Que sean redactados por personal especializado.",
+        "Que incluyan un apartado sobre igualdad.",
+        "Que sean aprobados por el órgano competente.",
+        "Que su lenguaje y contenidos sean no sexistas."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El art. 28.4 de la Ley Orgánica 3/2007 exige que los proyectos financiados con dinero público tengan un lenguaje y contenidos no sexistas."
+    },
+    {
+      "id": 673,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 58",
+      "modalidad": "negativa",
+      "pregunta": "Según el artículo 58 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA respecto a la licencia por riesgo durante el embarazo:",
+      "opciones": [
+        "Garantiza la plenitud de los derechos económicos de la funcionaria.",
+        "Se concede cuando el puesto influye negativamente en la salud.",
+        "Excluye expresamente de esta medida el período de lactancia natural.",
+        "Se aplica en los mismos términos previstos en la normativa aplicable."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 58 de la Ley Orgánica 3/2007, lo dispuesto también es de aplicación durante el período de lactancia natural, por lo que la afirmación de exclusión es incorrecta."
+    },
+    {
+      "id": 672,
+      "tema": "Tema13 - Emergencias Ayto Cordoba",
+      "articulo": "Artículo 5",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 5 de Tema13 - Emergencias Ayto Cordoba, ¿qué órgano es el encargado de aprobar la composición de los equipos de emergencia en cada edificio o centro de trabajo?",
+      "opciones": [
+        "La Junta de Gobierno Local",
+        "El Comité de Seguridad y Salud Laboral",
+        "El Servicio de Prevención de Riesgos",
+        "El Jefe de Emergencias"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al Artículo 5 de Tema13 - Emergencias Ayto Cordoba, la composición de los equipos de emergencia será aprobada por el Comité de Seguridad y Salud Laboral."
+    },
+    {
+      "id": 671,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 43",
+      "modalidad": "directa",
+      "pregunta": "En relación con los formatos y dimensiones del papel descritos en el temario de máquinas y papel, ¿en qué norma internacional actual se basan dichos tamaños?",
+      "opciones": [
+        "En la norma ISO-216",
+        "En la norma de Guarro Casas",
+        "En la norma DIN 476",
+        "En la norma del Instituto Alemán"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el temario sobre máquinas y papel, los tamaños actuales están basados en el formato de la norma ISO-216."
+    },
+    {
+      "id": 670,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 29",
+      "modalidad": "directa",
+      "pregunta": "Respecto al mantenimiento técnico de las máquinas de fax, según el temario sobre máquinas de oficina, ¿qué productos deben utilizarse para limpiar regularmente los rodillos y los cabezales?",
+      "opciones": [
+        "Agua y jabón neutro.",
+        "Un paño humedecido en alcohol.",
+        "Detergente suave y un paño seco.",
+        "Cualquier producto limpiacristales."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el temario de máquinas de oficina, para el correcto funcionamiento del fax deben limpiarse los rodillos y cabezales con un paño humedecido en alcohol, prohibiéndose el uso de agua o detergente."
+    },
     {
       "id": 669,
       "tema": "Tema11 Ley 31 - 1995",

@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-16 19:12 UTC",
-  "total_preguntas": 641,
+  "actualizado_utc": "2026-12-17 07:48 UTC",
+  "total_preguntas": 654,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 62
+      "total": 65
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -18,11 +18,11 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 39
+      "total": 43
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
-      "total": 9
+      "total": 10
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
@@ -30,11 +30,11 @@
     },
     {
       "nombre": "Tema3 - RD - 2568",
-      "total": 23
+      "total": 24
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 84
+      "total": 85
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 120
+      "total": 121
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -50,14 +50,209 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 37
+      "total": 38
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 13
+      "total": 14
     }
   ],
   "preguntas": [
+    {
+      "id": 669,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 32",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 32 de la Ley 31/1995, ¿cuál de las siguientes prohibiciones afecta a las Mutuas Colaboradoras con la Seguridad Social en materia de prevención?",
+      "opciones": [
+        "Desarrollar funciones de servicios de prevención ajenos.",
+        "Contratar personal administrativo para oficinas centrales.",
+        "Realizar campañas informativas sobre accidentes laborales.",
+        "Elaborar planes de autoprotección para edificios públicos."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 32 de la Ley 31/1995, las Mutuas no pueden desarrollar las funciones de los servicios de prevención ajenos."
+    },
+    {
+      "id": 668,
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 55",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 55 del RD 2568/1986 (ROF), ¿cuál de los siguientes es considerado un órgano necesario de la Diputación Provincial?",
+      "opciones": [
+        "El Consejo Social.",
+        "El Defensor del Pueblo.",
+        "El Presidente.",
+        "La Junta Consultiva."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 55 del RD 2568/1986 (ROF), el Presidente es uno de los órganos necesarios de la Diputación Provincial."
+    },
+    {
+      "id": 667,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 76",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 76 del TREBEP, ¿qué titulación se exige para el acceso a los cuerpos o escalas clasificados en el Subgrupo C2?",
+      "opciones": [
+        "Título universitario de Grado.",
+        "Título de Graduado en Educación Secundaria Obligatoria.",
+        "Título de Bachiller o Técnico.",
+        "Título de Técnico Superior."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 76 del TREBEP, para el Subgrupo C2 se exige estar en posesión del título de Graduado en ESO."
+    },
+    {
+      "id": 666,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 11",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 11 de Tema11 Ley 31 - 1995 de prevención de riesgos laborales, la información obtenida por la Inspección de Trabajo debe ponerse en conocimiento de:",
+      "opciones": [
+        "Exclusivamente al Juzgado de Guardia.",
+        "Únicamente al comité de empresa de cada centro.",
+        "La autoridad sanitaria y la Administración de industria.",
+        "Al alcalde de cada municipio afectado."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el Artículo 11 de Tema11 Ley 31 - 1995, la información de la Inspección se comunica a sanidad e industria."
+    },
+    {
+      "id": 665,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 24",
+      "modalidad": "repaso",
+      "pregunta": "Según la normativa sobre máquinas de oficina y tipos de impresoras, ¿qué características presentan principalmente las impresoras térmicas?",
+      "opciones": [
+        "Utilizan un papel especial que reacciona a través del calor.",
+        "Son muy grandes y emplean tintas de alta densidad.",
+        "Destacan por su excelente manejo de papel para una sola hoja.",
+        "Imprimen mediante una matriz de puntos metálicos móviles."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el temario sobre máquinas y papel, las impresoras térmicas utilizan un papel especial que reacciona a través del calor."
+    },
+    {
+      "id": 664,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 18",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 18 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿a quién debe informar directamente el empresario sobre los riesgos específicos del puesto de trabajo?",
+      "opciones": [
+        "A cada trabajador de forma directa",
+        "Únicamente al comité de seguridad y salud",
+        "A los inspectores de trabajo y seguridad social",
+        "A los representantes de los trabajadores exclusivamente"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 18 de la Ley 31/1995, el empresario debe informar directamente a cada trabajador de los riesgos específicos de su puesto."
+    },
+    {
+      "id": 663,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 37",
+      "modalidad": "repaso",
+      "pregunta": "En relación con las características del papel estucado o couché, ¿cuál es la función principal del agente ligante que se utiliza en su fabricación?",
+      "opciones": [
+        "Aumentar el brillo de la tinta.",
+        "Aumentar la velocidad de impresión.",
+        "Unir la carga a la fibra.",
+        "Reducir el coste de la celulosa."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el texto sobre tipos de papel, el papel estucado utiliza un agente ligante, sintético o natural, cuya función es unir la carga a la fibra."
+    },
+    {
+      "id": 662,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 18",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 18 de la Ley Orgánica 3/2007 de Igualdad, ¿a qué órgano se le da cuenta del informe periódico sobre la efectividad del principio de igualdad?",
+      "opciones": [
+        "A las Cortes Generales.",
+        "Al Consejo de Ministros.",
+        "Al Tribunal Constitucional.",
+        "Al Defensor del Pueblo."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 18 de la Ley Orgánica 3/2007 de Igualdad, el Gobierno elaborará un informe periódico del que se dará cuenta a las Cortes Generales."
+    },
+    {
+      "id": 661,
+      "tema": "Tema13 - Emergencias Ayto Cordoba",
+      "articulo": "Artículo 3",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Artículo 3 de Tema13 - Emergencias Ayto Cordoba, ¿cómo se clasifica una situación de emergencia que puede ser controlada rápidamente con los medios del lugar?",
+      "opciones": [
+        "Emergencia parcial (nivel 2)",
+        "Emergencia general (nivel 3)",
+        "Situación de alerta de incendios",
+        "Conato de emergencia (nivel 1)"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al Artículo 3 de Tema13 - Emergencias Ayto Cordoba, el conato de emergencia es controlado de forma sencilla con los recursos disponibles en el lugar."
+    },
+    {
+      "id": 660,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 20",
+      "modalidad": "negativa",
+      "pregunta": "En relación con los formatos de imagen y documentos escaneados descritos en el temario de porteros y ordenanzas, señale la afirmación INCORRECTA:",
+      "opciones": [
+        "El formato JPG pierde calidad si se modifica.",
+        "El formato PNG se guarda en un tamaño muy pequeño.",
+        "El formato JPG admite hasta 16 millones de colores.",
+        "El formato PNG se usa para documentos escaneados o web."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Temario de Porteros/as del Ayto. de Córdoba, el formato PNG se guarda en un tamaño muy grande, no pequeño."
+    },
+    {
+      "id": 659,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 38",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 38 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe actuar la Administración de la Junta de Andalucía en los procedimientos por violencia de género que causen la muerte?",
+      "opciones": [
+        "Podrá personarse de forma debidamente justificada.",
+        "Se personará únicamente si lo solicita la familia.",
+        "Deberá personarse de acuerdo con la legislación procesal.",
+        "No podrá intervenir en ningún procedimiento penal."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 38 de la Ley Orgánica 3/2007 de Igualdad, la Administración deberá personarse en los casos de muerte."
+    },
+    {
+      "id": 658,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 30",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 30 de Tema11 Ley 31 - 1995 de Prevención de Riesgos Laborales, ¿cuántos trabajadores como máximo puede tener una empresa pequeña para que el empresario asuma personalmente las funciones de prevención si hay un único centro?",
+      "opciones": [
+        "Hasta 100 trabajadores",
+        "Hasta 10 trabajadores",
+        "Hasta 50 trabajadores",
+        "Hasta 25 trabajadores"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 30 de Tema11 Ley 31 - 1995, el empresario puede asumir la prevención si tiene hasta 25 trabajadores con un único centro."
+    },
+    {
+      "id": 657,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 12",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 12 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué asociaciones están legitimadas para ejercitar la acción de cesación de publicidad ilícita?",
+      "opciones": [
+        "Las que tengan como objetivo único la defensa de los intereses de la mujer.",
+        "Las asociaciones de consumidores y usuarios legalmente constituidas.",
+        "Cualquier asociación vecinal inscrita en el registro municipal.",
+        "Únicamente las fundaciones sin ánimo de lucro de carácter social."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 12 de la Ley Orgánica 1/2004, están legitimadas las asociaciones que tengan como objetivo único la defensa de los intereses de la mujer."
+    },
     {
       "id": 656,
       "tema": "Tema2 - Ley - 7 - 1985",

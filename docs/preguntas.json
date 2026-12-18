@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-18 13:58 UTC",
-  "total_preguntas": 694,
+  "actualizado_utc": "2026-12-18 19:12 UTC",
+  "total_preguntas": 701,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
@@ -10,7 +10,7 @@
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 76
+      "total": 77
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 53
+      "total": 55
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 91
+      "total": 93
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -38,7 +38,7 @@
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 39
+      "total": 40
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
@@ -50,7 +50,7 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 40
+      "total": 41
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
@@ -58,6 +58,111 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 716,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 152",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 152 de la Constitución Española, ¿quién elige al Presidente de la Comunidad Autónoma de entre sus miembros?",
+      "opciones": [
+        "El Rey de España.",
+        "El Tribunal Superior de Justicia.",
+        "El Consejo de Gobierno.",
+        "La Asamblea Legislativa."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "De acuerdo con el artículo 152 de la Constitución Española, el Presidente es elegido por la Asamblea de entre sus miembros y nombrado por el Rey."
+    },
+    {
+      "id": 715,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 27",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 27 de la Ley 31/1995 de Prevención de Riesgos Laborales, antes de la incorporación al trabajo de jóvenes menores de 18 años, ¿qué debe efectuar el empresario?",
+      "opciones": [
+        "Una autorización judicial especial.",
+        "Un curso formativo presencial de 40 horas.",
+        "Un examen médico obligatorio cada mes.",
+        "Una evaluación de los puestos de trabajo."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al Artículo 27 de la Ley 31/1995, el empresario debe efectuar una evaluación de los puestos antes de la incorporación de menores de 18 años."
+    },
+    {
+      "id": 714,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 25",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 25 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cómo se consideran las ausencias de una empleada pública por dicha situación?",
+      "opciones": [
+        "Ausencias totalmente injustificadas",
+        "Faltas de asistencia justificadas",
+        "Vacaciones anuales adelantadas",
+        "Permisos no retribuidos obligatorios"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al art. 25 de la Ley Orgánica 1/2004, las ausencias derivadas de violencia de género se consideran justificadas."
+    },
+    {
+      "id": 713,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 4",
+      "modalidad": "negativa",
+      "pregunta": "Según el art. 4 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿qué obligación existe sobre las tablas salariales de cada ejercicio?",
+      "opciones": [
+        "Su publicación en el boletín oficial es de carácter meramente voluntario.",
+        "No es obligatorio darles publicidad oficial una vez que han sido aprobadas.",
+        "La Corporación está obligada a publicarlas en el Boletín Oficial de la Provincia.",
+        "Solo deben ser comunicadas de forma interna a los representantes sindicales."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 4 del Convenio del Ayto. de Córdoba, la Corporación debe publicar obligatoriamente las tablas salariales en el BOP."
+    },
+    {
+      "id": 712,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 33",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 33 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿con quién debe consultar el empresario las decisiones relativas a la seguridad y salud si la empresa cuenta con representantes de los trabajadores?",
+      "opciones": [
+        "Con los representantes de los trabajadores.",
+        "Con la Inspección de Trabajo y Seguridad Social.",
+        "Directamente con todos los trabajadores de la empresa.",
+        "Con el servicio de prevención ajeno exclusivamente."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 33 de la Ley 31/1995, en las empresas que cuenten con representantes de los trabajadores, las consultas se llevarán a cabo con dichos representantes."
+    },
+    {
+      "id": 711,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 45",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 45 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿a quién corresponde la iniciativa para la creación de entidades de ámbito territorial inferior al Municipio?",
+      "opciones": [
+        "Únicamente a los vecinos empadronados en el territorio afectado.",
+        "Exclusivamente a la Comunidad Autónoma donde se ubique el núcleo de población.",
+        "A la población interesada o al Ayuntamiento correspondiente de forma indistinta.",
+        "De forma exclusiva al Pleno del Ayuntamiento correspondiente."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 45 de la Ley 7/1985 (LBRL), la iniciativa corresponde indistintamente a la población interesada o al Ayuntamiento."
+    },
+    {
+      "id": 710,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 28",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 28 de la Ley 7/1985 (LBRL), ¿a qué tipo de municipios se pueden aplicar sistemas de gestión colaborativa para garantizar la prestación de servicios públicos?",
+      "opciones": [
+        "A municipios de más de 50.000 habitantes.",
+        "Solo a las capitales de provincia.",
+        "A todos los municipios sin límite de población.",
+        "A municipios de menos de 20.000 habitantes."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 28 de la Ley 7/1985 (LBRL) establece que los sistemas de gestión colaborativa podrán aplicarse en municipios de menos de 20.000 habitantes."
+    },
     {
       "id": 709,
       "tema": "Tema1 - Constitucion",

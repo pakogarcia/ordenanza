@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-18 07:47 UTC",
-  "total_preguntas": 685,
+  "actualizado_utc": "2026-12-18 13:58 UTC",
+  "total_preguntas": 694,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 70
+      "total": 72
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 75
+      "total": 76
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 52
+      "total": 53
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 90
+      "total": 91
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -34,11 +34,11 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 86
+      "total": 87
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 38
+      "total": 39
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
@@ -54,10 +54,145 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 17
+      "total": 19
     }
   ],
   "preguntas": [
+    {
+      "id": 709,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 16",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 16.2 de la Constitución Española, ¿cuál de las siguientes afirmaciones es correcta respecto a la ideología o religión?",
+      "opciones": [
+        "Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias.",
+        "Solo los funcionarios están obligados a declarar sus creencias religiosas.",
+        "La declaración de creencias es obligatoria para acceder a cualquier empleo público.",
+        "Todo ciudadano debe declarar su religión obligatoriamente al cumplir la mayoría de edad."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 16.2 de la Constitución Española, nadie podrá ser obligado a declarar sobre su ideología, religión o creencias."
+    },
+    {
+      "id": 708,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 5",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 5 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué capacidad jurídica tienen las Entidades locales para sus fines?",
+      "opciones": [
+        "Capacidad restringida a la adquisición de bienes inmuebles.",
+        "Capacidad limitada exclusivamente a la contratación de obras.",
+        "Capacidad delegada por las Comunidades Autónomas.",
+        "Plena capacidad jurídica para bienes, contratos y recursos."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Las Entidades locales tienen plena capacidad jurídica para sus fines según el artículo 5 de la Ley 7/1985 (LBRL)."
+    },
+    {
+      "id": 707,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 47",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 47 de la Ley Orgánica 3/2007 de Igualdad, la violencia de género familiar se incluirá como factor de valoración en:",
+      "opciones": [
+        "Las ayudas para la compra de libros de texto universitarios.",
+        "El acceso a subvenciones para actividades deportivas locales.",
+        "La adjudicación de becas exclusivamente de comedor escolar.",
+        "Las ayudas dirigidas a familias con escasos recursos económicos."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 47 de la Ley Orgánica 3/2007 de Igualdad, se incluye como factor en ayudas a familias con escasos recursos."
+    },
+    {
+      "id": 706,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 4",
+      "modalidad": "repaso",
+      "pregunta": "En materia de funcionamiento de las máquinas copiadoras, según el temario sobre uso de papel y fotocopiadoras, ¿cómo se denominan también las fotocopiadoras que utilizan un tambor giratorio fotosensible?",
+      "opciones": [
+        "Fotocopiadoras analógicas.",
+        "Fotocopiadoras electrostáticas de papel común.",
+        "Fotocopiadoras de alta producción.",
+        "Fotocopiadoras láser en color."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el temario sobre máquinas y papel, las fotocopiadoras que utilizan un tambor giratorio fotosensible también son llamadas analógicas."
+    },
+    {
+      "id": 705,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 89",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 89 del TREBEP, un funcionario de carrera que solicita excedencia por cuidado de hijo, ¿cuánto tiempo tiene derecho a la reserva de su puesto?",
+      "opciones": [
+        "Durante los seis primeros meses como máximo.",
+        "Al menos durante los dos primeros años.",
+        "No tiene derecho a reserva de puesto en ningún caso.",
+        "Durante todo el periodo que dure la excedencia."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al art. 89 del TREBEP, en la excedencia por cuidado de familiares, el puesto se reserva al menos durante dos años."
+    },
+    {
+      "id": 704,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 6",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 6 de Tema11 Ley 31 - 1995, señale la afirmación INCORRECTA sobre las normas reglamentarias en materia de prevención:",
+      "opciones": [
+        "El Gobierno regulará las materias sin necesidad de realizar ninguna consulta previa.",
+        "Se mantendrá la debida coordinación con la normativa sanitaria y de seguridad industrial.",
+        "El Gobierno regulará las materias tras consultar a las organizaciones más representativas.",
+        "Las normas se ajustarán a los principios de política preventiva de la Ley."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 6 de Tema11 Ley 31 - 1995, el Gobierno debe regular las materias previa consulta a las organizaciones sindicales y empresariales más representativas."
+    },
+    {
+      "id": 703,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 41",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre materiales de oficina y papel, ¿por qué propiedades principales se caracteriza fundamentalmente el papel vegetal?",
+      "opciones": [
+        "Por elaborarse exclusivamente con pasta cruda sin blanquear de color marrón.",
+        "Por estar formado obligatoriamente por tres capas de material reciclado.",
+        "Por su capacidad adhesiva para pegar hojas sin dejar ningún tipo de rastro.",
+        "Por su impermeabilidad a los cuerpos grasos y resistencia a la humedad."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el tema de máquinas y papel, el papel vegetal se caracteriza fundamentalmente por su impermeabilidad a grasas y su resistencia a la humedad y calor."
+    },
+    {
+      "id": 702,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 6",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 6 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿qué órgano se crea para el desarrollo de las políticas de discriminación positiva?",
+      "opciones": [
+        "La Junta de Personal Municipal.",
+        "La Mesa General de Negociación.",
+        "La Comisión de Igualdad.",
+        "El Comité de Seguridad y Salud."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el Artículo 6 del Convenio Colectivo del Ayuntamiento de Córdoba, para el desarrollo de las políticas de discriminación positiva se crea la Comisión de Igualdad."
+    },
+    {
+      "id": 701,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 19",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 19 de la Ley Orgánica 3/2007 de Igualdad, los medios de comunicación promoverán la elaboración de mecanismos de autorregulación para garantizar la difusión de informaciones relativas a:",
+      "opciones": [
+        "La transparencia en la contratación administrativa.",
+        "La protección fiscal y tributaria de las familias.",
+        "El acceso al empleo público local y la carrera funcionarial.",
+        "La violencia de género, conforme a la ética periodística."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 19 de la Ley Orgánica 3/2007 de Igualdad, los medios promoverán mecanismos sobre violencia de género."
+    },
     {
       "id": 700,
       "tema": "Tema13 - Emergencias Ayto Cordoba",

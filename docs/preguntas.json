@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-17 19:12 UTC",
-  "total_preguntas": 674,
+  "actualizado_utc": "2026-12-18 07:47 UTC",
+  "total_preguntas": 685,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
@@ -18,15 +18,15 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 47
+      "total": 52
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
-      "total": 11
+      "total": 12
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 89
+      "total": 90
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -34,7 +34,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 85
+      "total": 86
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 126
+      "total": 127
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -50,14 +50,179 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 39
+      "total": 40
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 16
+      "total": 17
     }
   ],
   "preguntas": [
+    {
+      "id": 700,
+      "tema": "Tema13 - Emergencias Ayto Cordoba",
+      "articulo": "Artículo 7",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 7 de Tema 13 sobre Emergencias del Ayuntamiento de Córdoba, ¿cuál es el medio establecido para transmitir información sobre seguridad y emergencias al resto de personas del centro de trabajo?",
+      "opciones": [
+        "A través de reuniones informativas.",
+        "Mediante avisos por megafonía.",
+        "A través de cartelería.",
+        "Mediante correo electrónico interno."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 7 de Tema 13 - Emergencias Ayto Córdoba, la forma de transmitir información al resto de personas del edificio o centro de trabajo es mediante cartelería."
+    },
+    {
+      "id": 699,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 128",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 128 de la Ley 7/1985 (LBRL) sobre los distritos municipales, ¿a quién corresponde en todo caso la presidencia de los mismos?",
+      "opciones": [
+        "A un vecino elegido por sorteo.",
+        "A un concejal.",
+        "Al secretario municipal.",
+        "Al Alcalde de la ciudad."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 128 de la Ley 7/1985 (LBRL), la presidencia del distrito corresponderá en todo caso a un concejal."
+    },
+    {
+      "id": 698,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 40",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 40 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿a quién debe informar la Inspección de Trabajo sobre los resultados de las visitas?",
+      "opciones": [
+        "Al Alcalde del Ayuntamiento.",
+        "A los Delegados de Prevención.",
+        "Exclusivamente al empresario.",
+        "A las organizaciones sindicales."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 40 de la Ley 31/1995, la Inspección informará a los Delegados de Prevención sobre los resultados de sus visitas y medidas adoptadas."
+    },
+    {
+      "id": 697,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 8",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 8 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cuál es la naturaleza del Instituto Nacional de Seguridad e Higiene en el Trabajo?",
+      "opciones": [
+        "Un organismo autónomo dependiente de la Inspección de Trabajo.",
+        "Un órgano de carácter estrictamente consultivo de los sindicatos.",
+        "Un órgano científico técnico especializado de la Administración General del Estado.",
+        "Un servicio médico especializado adscrito a la Seguridad Social."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 8 de la Ley 31/1995, el INSHT es el órgano científico técnico especializado de la Administración General del Estado."
+    },
+    {
+      "id": 696,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 38",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 38 de Tema11 Ley 31 - 1995, ¿con qué periodicidad mínima se reunirá el Comité de Seguridad y Salud?",
+      "opciones": [
+        "Semestralmente.",
+        "Anualmente.",
+        "Trimestralmente.",
+        "Mensualmente."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 38 de Tema11 Ley 31 - 1995, el Comité de Seguridad y Salud se reunirá trimestralmente."
+    },
+    {
+      "id": 695,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 1",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 1 de Tema11 Ley 31 - 1995 de prevención de riesgos laborales, la normativa preventiva está constituida por la propia Ley, sus disposiciones de desarrollo y:",
+      "opciones": [
+        "Los acuerdos firmados por los sindicatos.",
+        "Cualquier norma interna de la empresa.",
+        "Las normas legales o convencionales con medidas preventivas.",
+        "Únicamente los convenios colectivos estatales."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 1 de Tema11 Ley 31 - 1995, la normativa incluye la Ley, su desarrollo y otras normas legales o convencionales con medidas preventivas."
+    },
+    {
+      "id": 694,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 49",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el artículo 49 del TREBEP, ¿cuál es la duración del permiso por nacimiento para la madre biológica en un supuesto general?",
+      "opciones": [
+        "Dieciséis semanas.",
+        "Seis semanas.",
+        "Diecinueve semanas.",
+        "Treinta y dos semanas."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 49 del TREBEP, el permiso por nacimiento para la madre biológica tiene una duración de diecinueve semanas."
+    },
+    {
+      "id": 693,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 9",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 9 de la Ley Orgánica 1/2004 contra la Violencia de Género, señale la afirmación INCORRECTA sobre la actuación de la inspección educativa:",
+      "opciones": [
+        "Ayudarán a fomentar la igualdad real entre mujeres y hombres.",
+        "Su actuación se centra exclusivamente en el ámbito universitario.",
+        "Velarán por el cumplimiento de los principios y valores de igualdad.",
+        "Aplicarán los principios sobre igualdad en el sistema educativo."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 9 de la LO 1/2004, la inspección actúa en el sistema educativo, sin limitarse exclusivamente al ámbito universitario."
+    },
+    {
+      "id": 692,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 4",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 4 de la Ley Orgánica 3/2007 de Igualdad, la actuación de los poderes públicos frente a la violencia de género deberá inspirarse, entre otros, en un enfoque:",
+      "opciones": [
+        "Meramente policial y sancionador.",
+        "Exclusivamente asistencial y básico.",
+        "Centralizado y económico.",
+        "Multidisciplinar y transversal."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El Artículo 4 de la Ley Orgánica 3/2007 de Igualdad establece que las políticas deben tener un enfoque multidisciplinar y transversal."
+    },
+    {
+      "id": 691,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 26",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 26 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿a qué tienen derecho las trabajadoras embarazadas para exámenes prenatales?",
+      "opciones": [
+        "A ausentarse del trabajo con derecho a remuneración.",
+        "A no acudir al trabajo sin necesidad de justificarlo.",
+        "A solicitar la baja médica retribuida de inmediato.",
+        "A reducir su jornada laboral en un cincuenta por ciento."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 26 de la Ley 31/1995, las trabajadoras embarazadas tienen derecho a ausentarse retribuidas para exámenes prenatales."
+    },
+    {
+      "id": 690,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 9",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 9 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se considera el trato adverso a una persona por presentar reclamaciones de igualdad?",
+      "opciones": [
+        "Como discriminación por razón de sexo.",
+        "Como una falta disciplinaria laboral.",
+        "Como un conflicto laboral ordinario.",
+        "Como un acto sin relevancia jurídica."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 9 de la Ley Orgánica 3/2007 de Igualdad, el trato adverso por reclamar igualdad es discriminación por razón de sexo."
+    },
     {
       "id": 689,
       "tema": "Tema - 12 - máquinas - papel",

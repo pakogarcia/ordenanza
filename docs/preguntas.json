@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-19 07:47 UTC",
-  "total_preguntas": 708,
+  "actualizado_utc": "2026-12-19 13:57 UTC",
+  "total_preguntas": 718,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 73
+      "total": 74
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 77
+      "total": 78
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 59
+      "total": 61
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 94
+      "total": 95
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 127
+      "total": 128
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -50,14 +50,164 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 41
+      "total": 44
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 19
+      "total": 20
     }
   ],
   "preguntas": [
+    {
+      "id": 733,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 12",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 12 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿quién está legitimado para ejercitar la acción de cesación de publicidad ilícita?",
+      "opciones": [
+        "Los sindicatos más representativos.",
+        "El Ministerio Fiscal y las asociaciones con objetivo único de defensa de la mujer.",
+        "Únicamente el Ministerio Fiscal.",
+        "Cualquier ciudadano mayor de edad."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 12 de la Ley Orgánica 1/2004, están legitimados el Ministerio Fiscal y las asociaciones con objetivo único de defensa de la mujer, entre otros."
+    },
+    {
+      "id": 732,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 37",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre materiales de oficina y papel, ¿con qué finalidad principal se aplica una capa de estucado sobre la celulosa en el papel couché?",
+      "opciones": [
+        "Lograr mejores resultados de impresión y definición.",
+        "Hacer que la tinta penetre profundamente en el papel.",
+        "Lograr peores resultados de impresión.",
+        "Conseguir una menor definición de las tramas."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el temario de máquinas y papel, el estucado se aplica para generar mejores resultados de impresión y de definición."
+    },
+    {
+      "id": 731,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 30",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 30 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿qué puede hacer el empresario para cumplir con su deber de prevención?",
+      "opciones": [
+        "Delegar exclusivamente todas sus responsabilidades en la autoridad laboral.",
+        "Designar trabajadores, crear un servicio propio o concertarlo con una entidad ajena.",
+        "Contratar únicamente a una empresa de seguridad privada externa.",
+        "Eximir a los trabajadores de cualquier formación en materia de riesgos."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 30 de la Ley 31/1995 establece que el empresario podrá designar trabajadores, constituir un servicio de prevención propio o concertar el servicio con una entidad especializada ajena."
+    },
+    {
+      "id": 730,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 18",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 18 de la Ley Orgánica 3/2007 de Igualdad, ¿a qué órgano se le da cuenta del informe periódico elaborado por el Gobierno sobre la igualdad?",
+      "opciones": [
+        "Al Defensor del Pueblo.",
+        "Al Tribunal Constitucional.",
+        "A las Cortes Generales.",
+        "Al Consejo de Ministros."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 18 de la Ley Orgánica 3/2007 de Igualdad, del informe periódico sobre actuaciones de igualdad se dará cuenta a las Cortes Generales."
+    },
+    {
+      "id": 729,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 38",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 38 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe actuar la Administración de la Junta de Andalucía en los procedimientos por violencia de género en Andalucía que causen la muerte?",
+      "opciones": [
+        "No podrá intervenir en ningún caso en dichos procedimientos.",
+        "Solo intervendrá si se lo solicita expresamente el juez.",
+        "Debe personarse obligatoriamente conforme a la legislación procesal.",
+        "Podrá personarse facultativamente de forma voluntaria."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 38 de la Ley Orgánica 3/2007 de Igualdad, la Administración se personará obligatoriamente."
+    },
+    {
+      "id": 728,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 26",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 26 de la Ley 7/1985 (LBRL), si un ciudadano pregunta en el Ayuntamiento de Córdoba si el parque público es obligatorio en todos los municipios, ¿qué responderías?",
+      "opciones": [
+        "Solo es obligatorio en municipios con más de 50.000 habitantes.",
+        "No es obligatorio en ningún caso para los Ayuntamientos.",
+        "Sí, es un servicio obligatorio para todos los municipios.",
+        "Solo es obligatorio en municipios con más de 5.000 habitantes."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al art. 26.1.b de la Ley 7/1985 (LBRL), el parque público es obligatorio en municipios con población superior a 5.000 habitantes."
+    },
+    {
+      "id": 727,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 30",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 30 de la Ley Orgánica 1/2004 contra la Violencia de Género, señale la afirmación INCORRECTA sobre el Observatorio Estatal de Violencia sobre la Mujer:",
+      "opciones": [
+        "Es un órgano colegiado adscrito al Ministerio de Trabajo y Asuntos Sociales.",
+        "Su composición se fija directamente en la Constitución Española.",
+        "Los datos de sus informes deben estar desagregados por sexo.",
+        "Debe remitir al Gobierno un informe anual sobre la evolución de la violencia."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El Artículo 30 de la Ley Orgánica 1/2004 establece que su composición se determinará reglamentariamente, no en la Constitución Española."
+    },
+    {
+      "id": 726,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 15",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 15 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿dónde promoverán las Administraciones sanitarias actuaciones para la detección precoz?",
+      "opciones": [
+        "En el seno del Consejo Interterritorial del Sistema Nacional de Salud",
+        "En las comisiones informativas de sanidad de los ayuntamientos",
+        "Directamente en los colegios profesionales de médicos y enfermeros",
+        "En exclusiva dentro de los hospitales comarcales y centros de salud locales"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al art. 15 de la Ley Orgánica 1/2004, las Administraciones sanitarias actuarán en el seno del Consejo Interterritorial del Sistema Nacional de Salud."
+    },
+    {
+      "id": 725,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 20",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 20 de la Ley 31/1995 de Prevención de Riesgos Laborales, el empresario deberá analizar las situaciones de emergencia y adoptar medidas en:",
+      "opciones": [
+        "Seguridad informática y protección de datos.",
+        "Atención directa a la ciudadanía y conserjería.",
+        "Primeros auxilios, lucha contra incendios y evacuación.",
+        "Mantenimiento exclusivo de los equipos de oficina."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 20 de la Ley 31/1995, el empresario adoptará medidas en primeros auxilios, lucha contra incendios y evacuación."
+    },
+    {
+      "id": 724,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 6",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 6 de la Constitución Española, ¿cómo deben ser la estructura interna y el funcionamiento de los partidos políticos?",
+      "opciones": [
+        "Democráticos.",
+        "Jerárquicos y cerrados.",
+        "Regulados por el Gobierno.",
+        "Libres y discrecionales."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 6 de la Constitución Española, la estructura interna y el funcionamiento de los partidos políticos deberán ser democráticos."
+    },
     {
       "id": 723,
       "tema": "Tema11 Ley 31 - 1995",

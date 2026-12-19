@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-19 13:57 UTC",
-  "total_preguntas": 718,
+  "actualizado_utc": "2026-12-19 19:12 UTC",
+  "total_preguntas": 726,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 74
+      "total": 77
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 78
+      "total": 79
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -22,7 +22,7 @@
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
-      "total": 12
+      "total": 13
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
@@ -30,7 +30,7 @@
     },
     {
       "nombre": "Tema3 - RD - 2568",
-      "total": 24
+      "total": 25
     },
     {
       "nombre": "Tema4 - TREBEP",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 128
+      "total": 129
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -54,10 +54,130 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 20
+      "total": 21
     }
   ],
   "preguntas": [
+    {
+      "id": 741,
+      "tema": "Tema13 - Emergencias Ayto Cordoba",
+      "articulo": "Artículo 5",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 5 de Tema13 - Emergencias Ayto Cordoba, ¿cuál es el órgano encargado de aprobar la composición de los equipos de emergencia en cada centro de trabajo?",
+      "opciones": [
+        "Los Servicios Públicos de Emergencia.",
+        "El Comité de Seguridad y Salud Laboral.",
+        "El Pleno del Ayuntamiento de Córdoba.",
+        "El Jefe de Emergencias designado."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "La composición de los equipos de emergencia será aprobada por el Comité de Seguridad y Salud Laboral, según el Artículo 5 de Tema13 - Emergencias Ayto Cordoba."
+    },
+    {
+      "id": 740,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 43",
+      "modalidad": "repaso",
+      "pregunta": "Según el texto sobre formatos y dimensiones del papel, ¿qué norma internacional es la que rige actualmente en la actualidad dichos formatos?",
+      "opciones": [
+        "La norma DIN 476 del Instituto Alemán.",
+        "La norma europea EN-500 de calidad.",
+        "La normativa española UNE de papel.",
+        "La norma ISO-216 de la ISO."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el temario sobre formatos y dimensiones del papel, los tamaños actuales están basados en la norma ISO-216 de la ISO."
+    },
+    {
+      "id": 739,
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 55",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 55 de el RD 2568/1986 (ROF), ¿cuál de los siguientes órganos tiene el carácter de necesario en la Diputación provincial?",
+      "opciones": [
+        "El Pleno de la Diputación.",
+        "El Defensor del Pueblo.",
+        "La Junta de Gobierno.",
+        "El Consejo Social provincial."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 55 de el RD 2568/1986 (ROF), el Pleno es uno de los órganos necesarios de la Diputación provincial."
+    },
+    {
+      "id": 738,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 29",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre el funcionamiento de las máquinas de fax, ¿qué producto debe utilizarse para limpiar regularmente los rodillos y cabezales?",
+      "opciones": [
+        "Un paño humedecido en agua y detergente neutro",
+        "Un spray de aire comprimido sin líquidos",
+        "Un paño humedecido exclusivamente en alcohol",
+        "Un paño seco impregnado en líquido desengrasante"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el temario sobre máquinas y papel, los rodillos y cabezales del fax deben limpiarse regularmente con un paño humedecido en alcohol, evitando agua y detergente."
+    },
+    {
+      "id": 737,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 154",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el artículo 154 de la Constitución Española, un ciudadano pregunta en el Ayuntamiento de Córdoba quién dirige la Administración del Estado en la Comunidad Autónoma. El Ordenanza debe responder que la dirige:",
+      "opciones": [
+        "Un Delegado nombrado por el Gobierno de la Nación.",
+        "El Presidente de la Comunidad Autónoma correspondiente.",
+        "Un Consejero designado por la Asamblea regional.",
+        "El Alcalde de la capital de la Comunidad Autónoma."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 154 de la Constitución Española, un Delegado nombrado por el Gobierno dirige la Administración del Estado en la Comunidad Autónoma."
+    },
+    {
+      "id": 736,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 16",
+      "modalidad": "negativa",
+      "pregunta": "En relación con las características técnicas y de funcionamiento de la multicopista descritas en el temario de maquinaria de oficina, señale la afirmación INCORRECTA:",
+      "opciones": [
+        "El recorrido interno del papel es recto y evita los atascos.",
+        "La tinta que emplea es una pasta grasa de secado ultra rápido.",
+        "Puede llegar a imprimir hasta 130 copias por minuto.",
+        "Utiliza tinta en polvo tipo tóner similar a las impresoras láser habituales."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el temario de maquinaria, la multicopista no usa tinta en polvo tipo tóner, sino una pasta grasa de secado ultra rápido."
+    },
+    {
+      "id": 735,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 16",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 16 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben fomentar la Administración de la Junta de Andalucía y las Universidades andaluzas?",
+      "opciones": [
+        "Únicamente cursos de especialización en derecho mercantil",
+        "Estudios y conocimientos transversales orientados a la igualdad",
+        "Programas deportivos y de ocio exclusivamente para alumnos",
+        "Talleres de informática básica y nuevas tecnologías"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 16 de la Ley Orgánica 3/2007, fomentarán estudios y conocimientos transversales hacia la igualdad y la coeducación."
+    },
+    {
+      "id": 734,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 62",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 62 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe ser el tratamiento de las denuncias por acoso sexual o por razón de sexo?",
+      "opciones": [
+        "Dependiente de la decisión del Alcalde.",
+        "Estrictamente confidencial y secreto.",
+        "Reservado, sin perjuicio de la disciplina.",
+        "Público y abierto a cualquier interesado."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 62 de la Ley Orgánica 3/2007 de Igualdad, las denuncias tendrán un tratamiento reservado sin perjuicio de la normativa de régimen disciplinario."
+    },
     {
       "id": 733,
       "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",

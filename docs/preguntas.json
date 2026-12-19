@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-18 19:12 UTC",
-  "total_preguntas": 701,
+  "actualizado_utc": "2026-12-19 07:47 UTC",
+  "total_preguntas": 708,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 72
+      "total": 73
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 55
+      "total": 59
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 93
+      "total": 94
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -34,7 +34,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 87
+      "total": 88
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -58,6 +58,111 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 723,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 19",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 19 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿sobre quién recae el coste económico de la formación preventiva de los trabajadores?",
+      "opciones": [
+        "Sobre los trabajadores en todo caso.",
+        "Únicamente si lo pactan previamente.",
+        "En ningún caso sobre los trabajadores.",
+        "A partes iguales entre empresa y empleado."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 19 de la Ley 31/1995, el coste de la formación preventiva no recaerá en ningún caso sobre los trabajadores."
+    },
+    {
+      "id": 722,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 18",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 18 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cuál de los siguientes es un derecho de los vecinos del municipio?",
+      "opciones": [
+        "Nombrar a los miembros de la Junta de Gobierno.",
+        "Modificar las ordenanzas municipales vigentes.",
+        "Exigir la prestación de servicios públicos obligatorios.",
+        "Votar en las sesiones plenarias del Ayuntamiento."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 18 de la Ley 7/1985 de Bases del Régimen Local (LBRL) establece que los vecinos tienen derecho a exigir la prestación de servicios públicos municipales de carácter obligatorio."
+    },
+    {
+      "id": 721,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 44",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Tema 12 sobre máquinas y papel basado en la norma ISO 216, ¿qué tamaño de papel de la serie A es el utilizado comúnmente para la impresión de documentos habituales de oficina como folios de trabajo?",
+      "opciones": [
+        "A3",
+        "A6",
+        "A4",
+        "A5"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el Tema 12 y la tabla de tamaños de papel de la norma ISO 216, el tamaño A4 (210 x 297 mm) es el formato estándar habitual para documentos de oficina."
+    },
+    {
+      "id": 720,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 14",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 14 de Tema11 Ley 31 - 1995 sobre la protección frente a riesgos laborales, señale la afirmación INCORRECTA:",
+      "opciones": [
+        "Los trabajadores deben sufragar la mitad de las medidas preventivas.",
+        "El coste de las medidas de seguridad no recae sobre los trabajadores.",
+        "Las Administraciones públicas tienen un deber de protección con su personal.",
+        "El empresario debe garantizar la seguridad y salud de los trabajadores."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Artículo 14 de Tema11 Ley 31 - 1995, el coste de las medidas de seguridad y salud no deberá recaer en modo alguno sobre los trabajadores."
+    },
+    {
+      "id": 719,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 22",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 22 de Tema11 Ley 31 - 1995, ¿cómo debe ser la vigilancia periódica de la salud para los trabajadores?",
+      "opciones": [
+        "Opcional solo si lo autoriza el comité de empresa.",
+        "Obligatoria en todos los casos previstos por la empresa.",
+        "Voluntaria para el trabajador, salvo excepciones legales.",
+        "Obligatoria tras cualquier baja médica superior a un mes."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 22 de la Ley 31/1995, la vigilancia de la salud tiene carácter voluntario, salvo excepciones específicas."
+    },
+    {
+      "id": 718,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 27",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 27 del TREBEP, ¿cómo se determinan las retribuciones del personal laboral al servicio de las Administraciones Públicas?",
+      "opciones": [
+        "Por acuerdo directo del Pleno de cada Corporación local.",
+        "Mediante la legislación laboral, convenio colectivo y contrato.",
+        "Exclusivamente por los Presupuestos Generales del Estado.",
+        "Mediante la normativa aplicable a los funcionarios públicos."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 27 del TREBEP, las retribuciones del personal laboral se determinan por la legislación laboral, convenio y contrato."
+    },
+    {
+      "id": 717,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 23",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 23 de la Ley 31/1995, ¿qué debe hacer el empresario con la documentación relativa a la prevención de riesgos laborales cuando cesa su actividad?",
+      "opciones": [
+        "Destruirla inmediatamente.",
+        "Entregarla a los representantes de los trabajadores.",
+        "Archivarla en sus oficinas durante cinco años.",
+        "Remitirla a la autoridad laboral."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 23.2 de la Ley 31/1995, en el momento de cesación de su actividad, las empresas deben remitir a la autoridad laboral la documentación sobre prevención de riesgos laborales."
+    },
     {
       "id": 716,
       "tema": "Tema1 - Constitucion",

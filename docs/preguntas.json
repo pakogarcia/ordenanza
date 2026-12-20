@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-20 13:57 UTC",
-  "total_preguntas": 744,
+  "actualizado_utc": "2026-12-20 19:13 UTC",
+  "total_preguntas": 754,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 80
+      "total": 83
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 66
+      "total": 69
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 97
+      "total": 98
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 130
+      "total": 131
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -50,14 +50,164 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 45
+      "total": 46
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 24
+      "total": 25
     }
   ],
   "preguntas": [
+    {
+      "id": 769,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 28",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 28 de la Ley 7/1985 (LBRL), ¿a partir de qué límite de población en municipios determinados podrán establecerse sistemas de gestión colaborativa?",
+      "opciones": [
+        "Más de 50.000 habitantes.",
+        "Menos de 20.000 habitantes.",
+        "Más de 100.000 habitantes.",
+        "Menos de 5.000 habitantes."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 28 de la Ley 7/1985 (LBRL), se prevé para municipios determinados de menos de 20.000 habitantes."
+    },
+    {
+      "id": 768,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 9",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 9 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se considera el trato adverso a una persona por presentar una reclamación para exigir igualdad?",
+      "opciones": [
+        "Una sanción disciplinaria válida.",
+        "Una falta administrativa leve.",
+        "Un conflicto laboral ordinario.",
+        "Discriminación por razón de sexo."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 9 de la Ley Orgánica 3/2007 de Igualdad considera discriminación por razón de sexo cualquier trato adverso por presentar denuncias para exigir igualdad."
+    },
+    {
+      "id": 767,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 32 bis",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 32 bis de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cuándo es necesaria la presencia de recursos preventivos en el centro de trabajo?",
+      "opciones": [
+        "Solo en obras de construcción de gran envergadura.",
+        "Únicamente cuando lo solicite el propio trabajador.",
+        "Exclusivamente durante la jornada nocturna.",
+        "Para actividades consideradas peligrosas o con riesgos especiales."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 32 bis de la Ley 31/1995, la presencia de recursos preventivos es necesaria en actividades peligrosas o con riesgos especiales."
+    },
+    {
+      "id": 766,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 4",
+      "modalidad": "repaso",
+      "pregunta": "Según la normativa sobre máquinas y material de oficina, ¿cómo se denominan también las fotocopiaras donde un rayo de luz intenso proyecta la imagen sobre un tambor giratorio?",
+      "opciones": [
+        "Fotocopiadoras digitales avanzadas.",
+        "Fotocopiadoras analógicas.",
+        "Fotocopiadoras de alta producción.",
+        "Fotocopiadoras de transferencia simple."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el temario sobre máquinas y papel, las fotocopiadoras que proyectan la imagen sobre un tambor giratorio fotosensible también son llamadas Analógicas."
+    },
+    {
+      "id": 765,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 41",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre materiales de oficina (Tema 12), ¿de cuántas capas está formado habitualmente el cartón?",
+      "opciones": [
+        "De cuatro capas.",
+        "De tres capas.",
+        "De dos capas.",
+        "De una sola capa."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Temario de Porteros/as y Ordenanzas del Ayto. de Córdoba (Tema 12), el cartón está formado por tres capas."
+    },
+    {
+      "id": 764,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 18",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 18 de la Ley Orgánica 3/2007 de Igualdad, ¿qué organismo adoptará medidas para que los medios audiovisuales traten la violencia de género?",
+      "opciones": [
+        "El Consejo Audiovisual de Andalucía.",
+        "La Junta de Andalucía directamente.",
+        "El Ministerio de Igualdad.",
+        "El Defensor del Pueblo Andaluz."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al art. 18 de la Ley Orgánica 3/2007, es el Consejo Audiovisual de Andalucía quien adopta dichas medidas."
+    },
+    {
+      "id": 763,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 3",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 3 de Tema11 Ley 31 - 1995, señale la afirmación INCORRECTA sobre el ámbito de aplicación de la ley:",
+      "opciones": [
+        "Se aplica a las sociedades cooperativas con socios que presten trabajo personal.",
+        "Se aplica totalmente y sin excepciones a las funciones de policía y seguridad.",
+        "Se aplica a las relaciones laborales del Estatuto de los Trabajadores.",
+        "Se aplica a los trabajadores autónomos en cuanto a sus derechos y obligaciones."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 3 de Tema11 Ley 31-1995, la ley no se aplica a las funciones públicas de policía, seguridad y resguardo aduanero."
+    },
+    {
+      "id": 762,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 6",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 6 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué deben velar las Administraciones educativas respecto a los materiales educativos?",
+      "opciones": [
+        "Que se priorice el estudio de materias puramente técnicas.",
+        "Que se incrementen los contenidos de carácter religioso y moral.",
+        "Que se eliminen los estereotipos sexistas o discriminatorios.",
+        "Que se reduzcan las horas lectivas dedicadas a la igualdad."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 6 de la Ley Orgánica 1/2004, las Administraciones educativas velarán por eliminar estereotipos sexistas."
+    },
+    {
+      "id": 761,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 39",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre máquinas y papel, ¿con qué tipo de pasta se fabrica habitualmente el papel prensa para la impresión de periódicos?",
+      "opciones": [
+        "Con fibras sintéticas puras.",
+        "Con pasta mecánica que contiene restos.",
+        "Con celulosa blanca de alta calidad.",
+        "Con pasta química altamente refinada."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el temario sobre máquinas y papel, el papel prensa se fabrica con pasta mecánica, que contiene restos al no ser necesaria la blancura."
+    },
+    {
+      "id": 760,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 24",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 24 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿qué obligación tiene el empresario titular del centro de trabajo respecto a las demás empresas?",
+      "opciones": [
+        "Asumir directamente la dirección técnica de dichas empresas.",
+        "Pagar un suplemento salarial a todos los trabajadores externos.",
+        "Redactar un contrato de arrendamiento de servicios obligatorio.",
+        "Proporcionar información sobre riesgos y medidas de prevención."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Artículo 24 de la Ley 31/1995, el titular debe informar sobre riesgos, medidas de protección y emergencia."
+    },
     {
       "id": 759,
       "tema": "Tema11 Ley 31 - 1995",

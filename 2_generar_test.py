@@ -1556,7 +1556,7 @@ def construir_cabecera_tanda(
     referencias = ", ".join(etiquetas)
     num_repasos = sum(1 for _, es_rep in items_tanda if es_rep)
     nota_repaso = (
-        f"\n🔄 _Incluye {num_repasos} repaso(s) personalizado(s) de artículos que fallaste anteriormente._"
+        f"\n🔄 _Incluye {num_repasos} repaso(s) extra personalizado(s) de artículos que fallaste anteriormente._"
         if num_repasos > 0
         else ""
     )
@@ -1828,7 +1828,7 @@ def main() -> None:
         incrementar_uso_fragmento(frag_id, DB_PATH)
 
     # 2. Enviar a cada suscriptor su batería personalizada:
-    #    hasta 2 repasos de SUS propios fallos (reutilizando banco_preguntas a coste 0) + preguntas comunes nuevas
+    #    las 5 preguntas comunes nuevas + hasta 2 repasos EXTRA de SUS propios fallos (reutilizando banco_preguntas a coste 0)
     omitir_cabecera = os.getenv("OMITIR_CABECERA", "").strip() == "1"
     for dest_id in destinatarios:
         repasos_usuario = obtener_repasos_personales(dest_id, MAX_REPASOS_POR_TANDA, DB_PATH)
@@ -1836,7 +1836,14 @@ def main() -> None:
         tanda_usuario: list[tuple[int, str, bool, int, PreguntaTest]] = []
         ids_en_tanda: set[int] = set()
 
+        for c_frag_id, c_ref, _, _, c_pid, c_test in preguntas_comunes:
+            if c_frag_id not in ids_en_tanda:
+                tanda_usuario.append((c_frag_id, c_ref, False, c_pid, c_test))
+                ids_en_tanda.add(c_frag_id)
+
         for r_frag_id, r_ref, r_cont in repasos_usuario:
+            if r_frag_id in ids_en_tanda:
+                continue
             cacheada = buscar_pregunta_cacheada_no_vista(dest_id, r_frag_id, DB_PATH)
             if cacheada:
                 p_id, p_test = cacheada
@@ -1867,13 +1874,6 @@ def main() -> None:
                     p_test_barajada.pregunta = candidato
             tanda_usuario.append((r_frag_id, r_ref, True, p_id, p_test_barajada))
             ids_en_tanda.add(r_frag_id)
-
-        for c_frag_id, c_ref, _, _, c_pid, c_test in preguntas_comunes:
-            if len(tanda_usuario) >= total:
-                break
-            if c_frag_id not in ids_en_tanda:
-                tanda_usuario.append((c_frag_id, c_ref, False, c_pid, c_test))
-                ids_en_tanda.add(c_frag_id)
 
         cabecera_usuario = construir_cabecera_tanda(
             [(ref, es_rep) for _, ref, es_rep, _, _ in tanda_usuario]

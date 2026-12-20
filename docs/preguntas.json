@@ -1,24 +1,24 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-19 19:12 UTC",
-  "total_preguntas": 726,
+  "actualizado_utc": "2026-12-20 07:47 UTC",
+  "total_preguntas": 735,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 77
-    },
-    {
-      "nombre": "Tema1 - Constitucion",
       "total": 79
     },
     {
+      "nombre": "Tema1 - Constitucion",
+      "total": 81
+    },
+    {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 32
+      "total": 33
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 61
+      "total": 62
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -42,7 +42,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 129
+      "total": 130
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -54,10 +54,145 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 21
+      "total": 23
     }
   ],
   "preguntas": [
+    {
+      "id": 750,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 32",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre manejo de máquinas destructoras de papel en oficinas, ¿cuál es la velocidad de funcionamiento habitual de estas máquinas?",
+      "opciones": [
+        "Entre 6 y 15 metros por minuto",
+        "Entre 40 y 60 metros por minuto",
+        "Entre 1 y 3 metros por minuto",
+        "Entre 20 y 35 metros por minuto"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al temario sobre manejo de máquinas destructoras, estas funcionan habitualmente entre 6 y 15 metros por minuto."
+    },
+    {
+      "id": 749,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 54",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 54 de la Constitución Española, ¿de quién depende y qué carácter tiene el Defensor del Pueblo?",
+      "opciones": [
+        "Es un órgano dependiente del Gobierno central.",
+        "Es un miembro del Tribunal Constitucional.",
+        "Es un alto comisionado de las Cortes Generales.",
+        "Es un cargo directivo del Ministerio del Interior."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 54 de la Constitución Española, el Defensor del Pueblo es un alto comisionado de las Cortes Generales."
+    },
+    {
+      "id": 748,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 63",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 63 de la Ley Orgánica 3/2007 de Igualdad, ¿con qué periodicidad mínima deben los Ministerios remitir información sobre igualdad en el empleo público?",
+      "opciones": [
+        "Cada trimestre",
+        "Al menos mensualmente",
+        "Al menos anualmente",
+        "Cada cuatro años"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 63 de la Ley Orgánica 3/2007 de Igualdad, la remisión de información se realiza al menos anualmente."
+    },
+    {
+      "id": 747,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 48",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 48 de la Ley Orgánica 3/2007 de Igualdad, ¿qué colectivo de mujeres que sufren violencia de género y precariedad económica debe ser considerado preferente para acceder a residencias públicas?",
+      "opciones": [
+        "Las mujeres con hijos menores a su cargo.",
+        "Únicamente las mujeres mayores de sesenta años.",
+        "Las mujeres mayores y las mujeres con discapacidad.",
+        "Las mujeres jóvenes menores de treinta años."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 48 de la Ley Orgánica 3/2007 de Igualdad, las mujeres mayores y con discapacidad son colectivo preferente."
+    },
+    {
+      "id": 746,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 40",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según los criterios de reciclaje y gestión de residuos del Tema 12, ¿a qué contenedores destinados para ello debe depositarse el papel en la recolección?",
+      "opciones": [
+        "A los contenedores de color amarillo.",
+        "A los contenedores de color verde.",
+        "A los contenedores de color azul.",
+        "A los contenedores de color marrón."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el Tema 12 sobre máquinas y papel, la recolección y separación del papel se realiza de los contenedores destinados a ello, los de color azul."
+    },
+    {
+      "id": 745,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 28",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 28 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre la protección de datos de mujeres víctimas de violencia de género:",
+      "opciones": [
+        "Se protegerá también la información referente a sus hijos, hijas y menores.",
+        "Se garantizará la confidencialidad de los datos personales e identificación.",
+        "Se debe proteger la intimidad y privacidad de la información en todo caso.",
+        "La protección de estos datos se limita exclusivamente al ámbito laboral privado."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El Artículo 28 de la Ley Orgánica 3/2007 exige proteger dicha intimidad en todo caso, sin limitar su protección únicamente al ámbito laboral privado."
+    },
+    {
+      "id": 744,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 6",
+      "modalidad": "directa",
+      "pregunta": "Respecto a las modalidades sensoriales de la información en la atención a la ciudadanía, ¿en cuántas de las tres modalidades debe ofrecerse al menos la información relevante?",
+      "opciones": [
+        "Obligatoriamente en las tres modalidades.",
+        "Al menos en dos de las tres modalidades.",
+        "En una de las tres modalidades.",
+        "Únicamente en formato visual."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el temario sobre accesibilidad y relaciones con la Administración, la información relevante debe ofrecerse, al menos, en dos de las tres modalidades."
+    },
+    {
+      "id": 743,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 21",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 21 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿en qué plazo debe la autoridad laboral anular o ratificar la paralización de la actividad acordada por los representantes?",
+      "opciones": [
+        "En el plazo de 72 horas.",
+        "En un plazo máximo de 15 días.",
+        "En el plazo de 24 horas.",
+        "En el plazo improrrogable de 48 horas."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 21 de la Ley 31/1995, la autoridad laboral anulará o ratificará la paralización acordada en el plazo de 24 horas."
+    },
+    {
+      "id": 742,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 45",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 45 de la Constitución Española, ¿qué deber tienen todos los ciudadanos en relación con el medio ambiente?",
+      "opciones": [
+        "Conservarlo.",
+        "Financiar su restauración.",
+        "Gestionar los recursos públicos.",
+        "Explotarlo comercialmente."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El art. 45.1 de la Constitución Española establece que todos tienen el derecho a disfrutar de un medio ambiente adecuado y el deber de conservarlo."
+    },
     {
       "id": 741,
       "tema": "Tema13 - Emergencias Ayto Cordoba",

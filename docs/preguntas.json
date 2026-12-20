@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-20 07:47 UTC",
-  "total_preguntas": 735,
+  "actualizado_utc": "2026-12-20 13:57 UTC",
+  "total_preguntas": 744,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 79
+      "total": 80
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 62
+      "total": 66
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 95
+      "total": 97
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -50,14 +50,149 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 44
+      "total": 45
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 23
+      "total": 24
     }
   ],
   "preguntas": [
+    {
+      "id": 759,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 26",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 26 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿a qué derecho tienen las trabajadoras embarazadas para exámenes prenatales?",
+      "opciones": [
+        "A realizar exclusivamente teletrabajo durante todo el embarazo.",
+        "A ausentarse del trabajo con derecho a remuneración previa justificación.",
+        "A una excedencia voluntaria con reserva de puesto de trabajo fijo.",
+        "A la suspensión inmediata del contrato con el cien por cien del sueldo."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 26 de la Ley 31/1995 reconoce el derecho a ausentarse retribuidas para exámenes prenatales previa justificación y aviso."
+    },
+    {
+      "id": 758,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 4",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 4 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe ser la actuación de los poderes públicos frente a la violencia de género?",
+      "opciones": [
+        "Inspirada en un enfoque multidisciplinar y coordinado.",
+        "Exclusivamente de carácter policial y sancionador.",
+        "Limitada a la atención telefónica de emergencias.",
+        "Restringida a la concesión de ayudas económicas."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 4 de la Ley Orgánica 3/2007 de Igualdad establece que la actuación debe inspirarse en un enfoque multidisciplinar, coordinado y transversal."
+    },
+    {
+      "id": 757,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 38",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 38 de Tema11 Ley 31 - 1995, ¿cuándo debe reunirse ordinariamente el Comité de Seguridad y Salud?",
+      "opciones": [
+        "Semestralmente.",
+        "Mensualmente.",
+        "Anualmente.",
+        "Trimestralmente."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 38 de Tema11 Ley 31 - 1995, el Comité de Seguridad y Salud se reunirá trimestralmente y siempre que lo solicite alguna representación."
+    },
+    {
+      "id": 756,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 8",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 8 de Tema11 Ley 31 - 1995, el Instituto Nacional de Seguridad e Higiene en el Trabajo es:",
+      "opciones": [
+        "Un órgano dependiente de los sindicatos más representativos de ámbito estatal.",
+        "Un órgano científico técnico especializado de la Administración General del Estado.",
+        "Un organismo autónomo encargado exclusivamente de la Inspección de Trabajo.",
+        "Una unidad de carácter privado colaboradora de la Seguridad Social."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 8 de Tema11 Ley 31 - 1995, el INSHT es el órgano científico técnico especializado de la Administración General del Estado."
+    },
+    {
+      "id": 755,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 4",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Artículo 4 de Tema11 Ley 31 - 1995, si un Ordenanza observa en el Ayuntamiento una máquina sin medidas preventivas que origina riesgos, se denomina:",
+      "opciones": [
+        "Proceso o equipo potencialmente peligroso.",
+        "Condición de trabajo ambiental.",
+        "Riesgo laboral grave e inminente.",
+        "Equipo de protección individual."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al Artículo 4 de Tema11 Ley 31 - 1995, son equipos o productos potencialmente peligrosos los que originan riesgos sin medidas preventivas."
+    },
+    {
+      "id": 754,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 123",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 123 de la Ley 7/1985 de Bases del Régimen Local (LBRL), señale la afirmación INCORRECTA sobre las atribuciones del Pleno municipal:",
+      "opciones": [
+        "El Pleno puede aprobar las ordenanzas y reglamentos de naturaleza orgánica.",
+        "Corresponde al Pleno la aprobación de la cuenta general del ejercicio correspondiente.",
+        "Corresponde al Pleno la aprobación de los presupuestos y de la plantilla de personal.",
+        "El Alcalde asume en todo caso el control y fiscalización de los órganos de gobierno."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 123 de la Ley 7/1985 (LBRL), el control y fiscalización de los órganos de gobierno corresponde al Pleno, no al Alcalde."
+    },
+    {
+      "id": 753,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 12",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre manejo de máquinas y papel, cuando se enciende el indicador de reposición de tóner, ¿qué acción inicial debe realizarse con el nuevo cartucho?",
+      "opciones": [
+        "Abrir la cubierta delantera e insertarlo directamente.",
+        "Limpiar los carriles guiadores con un paño seco.",
+        "Agitar el nuevo cartucho de tóner para ablandarlo.",
+        "Pulsar la tecla de copiado continuamente."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el manual del temario de porteros/as del Ayuntamiento de Córdoba, el tóner nuevo debe agitarse para ablandarlo antes de insertarlo."
+    },
+    {
+      "id": 752,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 98",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 98 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿quién realiza la selección, formación y habilitación de los funcionarios del número 3 del artículo 92?",
+      "opciones": [
+        "El Ministerio de Hacienda y Función Pública.",
+        "El Instituto de Estudios de Administración Local.",
+        "Cada Ayuntamiento de forma totalmente autónoma.",
+        "El órgano de gobierno de cada Comunidad Autónoma."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 98 de la Ley 7/1985 (LBRL), estas funciones corresponden al Instituto de Estudios de Administración Local."
+    },
+    {
+      "id": 751,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 16",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 16 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué órgano debe constituirse en el seno del Consejo Interterritorial del Sistema Nacional de Salud?",
+      "opciones": [
+        "Una Comisión contra la Violencia de Género",
+        "Un Observatorio Estatal de la Violencia",
+        "Un Comité Técnico de Asuntos Sociales",
+        "Una Comisión de Coordinación Sanitaria Local"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 16 de la Ley Orgánica 1/2004, se crea una Comisión contra la Violencia de Género en el Consejo Interterritorial."
+    },
     {
       "id": 750,
       "tema": "Tema - 12 - máquinas - papel",

@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-20 19:13 UTC",
-  "total_preguntas": 754,
+  "actualizado_utc": "2026-12-20 21:13 UTC",
+  "total_preguntas": 972,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
@@ -10,7 +10,7 @@
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 81
+      "total": 299
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -58,6 +58,3276 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 987,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 158.2 de la Constitución Española, el Fondo de Compensación se constituirá para corregir desequilibrios económicos interterritoriales y hacer efectivo el principio de solidaridad, con destino a:",
+      "opciones": [
+        "Gastos corrientes, distribuidos por el Gobierno entre las Comunidades Autónomas",
+        "Gastos de inversión, cuyos recursos serán distribuidos por las Cortes Generales entre las Comunidades Autónomas y provincias, en su caso",
+        "Gastos de inversión, distribuidos por el Senado entre las Comunidades Autónomas",
+        "La financiación de las Haciendas locales de las provincias con menor renta"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 158.2 CE: el Fondo de Compensación se destina a gastos de inversión y sus recursos los distribuyen las Cortes Generales entre Comunidades Autónomas y provincias, en su caso."
+    },
+    {
+      "id": 986,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 158.1 de la Constitución Española:",
+      "opciones": [
+        "En los Presupuestos Generales del Estado podrá establecerse una asignación a las Comunidades Autónomas",
+        "La asignación será en función del volumen de los servicios y actividades estatales que hayan asumido",
+        "La asignación será en función únicamente de la población y la extensión territorial",
+        "La asignación atenderá a la garantía de un nivel mínimo en la prestación de los servicios públicos fundamentales en todo el territorio español"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 158.1 CE: la asignación atiende al volumen de servicios asumidos y a garantizar un nivel mínimo de servicios públicos fundamentales."
+    },
+    {
+      "id": 985,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta correcta conforme al artículo 157.2 de la Constitución Española:",
+      "opciones": [
+        "Las Comunidades Autónomas podrán adoptar medidas tributarias sobre bienes situados fuera de su territorio si lo prevé su Estatuto",
+        "Las Comunidades Autónomas no podrán en ningún caso adoptar medidas tributarias sobre bienes situados fuera de su territorio o que supongan obstáculo para la libre circulación de mercancías o servicios",
+        "Las Comunidades Autónomas podrán obstaculizar la libre circulación de mercancías con fines de protección de su economía",
+        "Las Comunidades Autónomas podrán gravar bienes de otras Comunidades con autorización de las Cortes Generales"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 157.2 CE: no podrán adoptar medidas tributarias sobre bienes fuera de su territorio ni que obstaculicen la libre circulación de mercancías o servicios."
+    },
+    {
+      "id": 984,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de los siguientes no figura entre los recursos de las Comunidades Autónomas según el artículo 157.1 de la Constitución Española?",
+      "opciones": [
+        "Impuestos cedidos total o parcialmente por el Estado",
+        "Sus propios impuestos, tasas y contribuciones especiales",
+        "El producto de las operaciones de crédito",
+        "Tributos propios y participación en los de las Corporaciones locales"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 157.1 CE: los recursos son impuestos cedidos, recargos, impuestos propios, transferencias, rendimientos patrimoniales y producto de operaciones de crédito."
+    },
+    {
+      "id": 983,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 156.2 de la Constitución Española, las Comunidades Autónomas podrán actuar como delegados o colaboradores del Estado para:",
+      "opciones": [
+        "La aprobación de los Presupuestos Generales del Estado",
+        "La recaudación, la gestión y la liquidación de los recursos tributarios de aquel",
+        "La fijación de los tipos de los impuestos estatales",
+        "La emisión de Deuda del Estado en su territorio"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 156.2 CE: podrán actuar como delegados o colaboradores del Estado para la recaudación, gestión y liquidación de sus recursos tributarios."
+    },
+    {
+      "id": 982,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 156.1 de la Constitución Española:",
+      "opciones": [
+        "Las Comunidades Autónomas gozarán de autonomía financiera para el desarrollo y ejecución de sus competencias",
+        "La autonomía financiera se ejercerá con arreglo al principio de coordinación con la Hacienda estatal",
+        "La autonomía financiera implica independencia de la Hacienda estatal, sin coordinación alguna",
+        "La autonomía financiera se ejercerá con arreglo al principio de solidaridad entre todos los españoles"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 156.1 CE: la autonomía financiera se ejerce con arreglo a la coordinación con la Hacienda estatal y la solidaridad entre todos los españoles."
+    },
+    {
+      "id": 981,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta correcta conforme al artículo 155.2 de la Constitución Española:",
+      "opciones": [
+        "Para ejecutar las medidas, el Gobierno podrá dar instrucciones a todas las autoridades de las Comunidades Autónomas",
+        "Para ejecutar las medidas, el Senado podrá dar instrucciones a las autoridades autonómicas",
+        "Las medidas solo podrán ejecutarse con autorización del Tribunal Constitucional",
+        "El Gobierno no podrá dar instrucción alguna a las autoridades autonómicas"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 155.2 CE: para la ejecución de las medidas, el Gobierno podrá dar instrucciones a todas las autoridades de las Comunidades Autónomas."
+    },
+    {
+      "id": 980,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 155.1 de la Constitución Española, antes de adoptar las medidas, el Gobierno deberá:",
+      "opciones": [
+        "Requerir previamente al Presidente de la Comunidad Autónoma y, si no es atendido, obtener la aprobación por mayoría absoluta del Congreso",
+        "Requerir previamente al Presidente de la Comunidad Autónoma y, si no es atendido, obtener la aprobación por mayoría absoluta del Senado",
+        "Obtener dictamen previo del Consejo de Estado y aprobación del Tribunal Constitucional",
+        "Obtener la aprobación por mayoría absoluta de cada Cámara, sin requerimiento previo"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 155.1 CE: se exige requerimiento previo al Presidente autonómico y, si no es atendido, aprobación por mayoría absoluta del Senado."
+    },
+    {
+      "id": 979,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 155.1 de la Constitución Española, el Gobierno podrá adoptar las medidas necesarias si una Comunidad Autónoma:",
+      "opciones": [
+        "No cumpliere las obligaciones que la Constitución u otras leyes le impongan, o actuare de forma que atente gravemente al interés general de España",
+        "Discrepa políticamente del Gobierno de la Nación",
+        "No aprueba sus Presupuestos en el plazo previsto en su Estatuto",
+        "Celebra convenios con otra Comunidad Autónoma"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 155.1 CE: procede si la Comunidad no cumple sus obligaciones constitucionales o legales o atenta gravemente al interés general de España."
+    },
+    {
+      "id": 978,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 154",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 154 de la Constitución Española, el Delegado del Gobierno coordinará la Administración del Estado en la Comunidad Autónoma:",
+      "opciones": [
+        "En todo caso, con la administración propia de la Comunidad",
+        "Cuando proceda, con la administración propia de la Comunidad",
+        "Cuando lo autorice el Senado por mayoría absoluta",
+        "Únicamente con las Diputaciones Provinciales del territorio"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 154 CE: el Delegado coordinará la Administración del Estado, cuando proceda, con la administración propia de la Comunidad."
+    },
+    {
+      "id": 977,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 154",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 154 de la Constitución Española:",
+      "opciones": [
+        "Un Delegado nombrado por el Gobierno dirigirá la Administración del Estado en el territorio de la Comunidad Autónoma",
+        "El Delegado coordinará la Administración del Estado, cuando proceda, con la administración propia de la Comunidad",
+        "El Delegado será nombrado por el Rey a propuesta de la Asamblea Legislativa autonómica",
+        "La coordinación del Delegado será con la administración propia de la Comunidad, cuando proceda"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 154 CE: el Delegado es nombrado por el Gobierno."
+    },
+    {
+      "id": 976,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 153",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta sobre el control previsto en el artículo 153 de la Constitución Española:",
+      "opciones": [
+        "La jurisdicción contencioso-administrativa controla la administración autónoma y sus normas reglamentarias",
+        "El Tribunal de Cuentas ejerce el control económico y presupuestario",
+        "El Tribunal Constitucional controla la constitucionalidad de las normas con fuerza de ley",
+        "El Tribunal de Cuentas controla la constitucionalidad de las normas con fuerza de ley"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 153 CE: al Tribunal de Cuentas le corresponde el control económico y presupuestario; el de constitucionalidad, al Tribunal Constitucional."
+    },
+    {
+      "id": 975,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 153",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 153 de la Constitución Española, el control del ejercicio de las funciones delegadas del artículo 150.2 corresponde a:",
+      "opciones": [
+        "El Gobierno, previo dictamen del Consejo de Estado",
+        "El Gobierno, previo dictamen del Tribunal de Cuentas",
+        "Las Cortes Generales, por mayoría absoluta de cada Cámara",
+        "El Delegado del Gobierno en la Comunidad Autónoma"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 153 CE: corresponde al Gobierno, previo dictamen del Consejo de Estado, el control de las funciones delegadas del art. 150.2."
+    },
+    {
+      "id": 974,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 153",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 153 de la Constitución Española, el control de la constitucionalidad de las disposiciones normativas autonómicas con fuerza de ley corresponde a:",
+      "opciones": [
+        "La jurisdicción contencioso-administrativa",
+        "El Tribunal Constitucional",
+        "El Tribunal de Cuentas",
+        "El Gobierno, previo dictamen del Consejo de Estado"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 153 CE: corresponde al Tribunal Constitucional el control de constitucionalidad de las disposiciones normativas con fuerza de ley."
+    },
+    {
+      "id": 973,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 152",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 152 de la Constitución Española:",
+      "opciones": [
+        "El Consejo de Gobierno tendrá funciones ejecutivas y administrativas",
+        "Un Tribunal Superior de Justicia culminará la organización judicial en el ámbito territorial de la Comunidad Autónoma, sin perjuicio de la jurisdicción del Tribunal Supremo",
+        "Los Estatutos podrán establecer circunscripciones territoriales propias, por agrupación de municipios limítrofes, con plena personalidad jurídica",
+        "El Tribunal Superior de Justicia sustituirá al Tribunal Supremo en el ámbito de la Comunidad Autónoma"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 152.1 CE: el Tribunal Superior de Justicia culmina la organización judicial autonómica sin perjuicio de la jurisdicción del Tribunal Supremo."
+    },
+    {
+      "id": 972,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 152",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 152.1 de la Constitución Española, el Presidente de la Comunidad Autónoma será:",
+      "opciones": [
+        "Elegido por el Consejo de Gobierno y nombrado por la Asamblea",
+        "Elegido por la Asamblea, de entre sus miembros, y nombrado por el Rey",
+        "Nombrado por el Gobierno, a propuesta de la Asamblea",
+        "Elegido por sufragio universal directo y nombrado por el Rey"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 152.1 CE: el Presidente es elegido por la Asamblea de entre sus miembros y nombrado por el Rey."
+    },
+    {
+      "id": 971,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 152",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 152.1 de la Constitución Española:",
+      "opciones": [
+        "La organización institucional autonómica se basará en una Asamblea Legislativa",
+        "La Asamblea Legislativa será elegida por sufragio universal, con arreglo a un sistema de representación proporcional",
+        "La Asamblea Legislativa será elegida por sufragio indirecto a través de las Diputaciones Provinciales",
+        "El sistema electoral asegurará la representación de las diversas zonas del territorio"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 152.1 CE: la Asamblea Legislativa se elige por sufragio universal con representación proporcional."
+    },
+    {
+      "id": 970,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 151",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta sobre el procedimiento del artículo 151.2 de la Constitución Española:",
+      "opciones": [
+        "El Gobierno convocará a los Diputados y Senadores elegidos en el ámbito territorial para constituirse en Asamblea y elaborar el proyecto de Estatuto",
+        "La Comisión Constitucional del Congreso examinará el proyecto en el plazo de dos meses con una delegación de la Asamblea proponente",
+        "Si hay acuerdo, el texto se someterá a referéndum del cuerpo electoral de las provincias comprendidas en el ámbito del Estatuto",
+        "El proyecto de Estatuto lo elaborará la asamblea de Diputaciones y Diputados y Senadores prevista en el artículo 146"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 151.2 CE: en la vía especial el proyecto lo elabora la Asamblea de parlamentarios convocada por el Gobierno, no la asamblea del art. 146."
+    },
+    {
+      "id": 969,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 151",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 151.1 de la Constitución Española, la iniciativa por la vía especial deberá ser ratificada mediante referéndum por:",
+      "opciones": [
+        "La mayoría de los votos válidamente emitidos en cada provincia",
+        "La mayoría absoluta de los electores de cada provincia",
+        "La mayoría absoluta de los electores del conjunto del territorio",
+        "Las dos terceras partes de los electores de cada provincia"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 151.1 CE: la iniciativa se ratifica en referéndum por el voto afirmativo de la mayoría absoluta de los electores de cada provincia."
+    },
+    {
+      "id": 968,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 151",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 151.1 de la Constitución Española, por la vía especial no será preciso dejar transcurrir el plazo de cinco años del artículo 148.2 cuando la iniciativa sea acordada, además de por las Diputaciones u órganos interinsulares, por:",
+      "opciones": [
+        "Las dos terceras partes de los municipios de cada provincia afectada",
+        "Las tres cuartas partes de los municipios de cada una de las provincias afectadas que representen, al menos, la mayoría del censo electoral de cada una de ellas",
+        "La mitad de los municipios que representen las tres cuartas partes del censo electoral",
+        "Las tres cuartas partes de los municipios, cualquiera que sea su población"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 151.1 CE: se requieren las tres cuartas partes de los municipios de cada provincia afectada que representen al menos la mayoría del censo electoral."
+    },
+    {
+      "id": 967,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 150",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta correcta sobre las leyes de armonización del artículo 150.3 de la Constitución Española:",
+      "opciones": [
+        "Corresponde a las Cortes Generales, por mayoría absoluta de cada Cámara, apreciar la necesidad de armonizar cuando lo exija el interés general",
+        "Corresponde al Senado, por mayoría absoluta, apreciar la necesidad de armonizar",
+        "Corresponde al Gobierno apreciar la necesidad de armonizar por interés general",
+        "Solo pueden armonizar materias de competencia exclusiva del Estado"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 150.3 CE: la apreciación de la necesidad corresponde a las Cortes Generales por mayoría absoluta de cada Cámara, cuando lo exija el interés general."
+    },
+    {
+      "id": 966,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 150",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 150.2 de la Constitución Española, el Estado podrá transferir o delegar en las Comunidades Autónomas facultades de titularidad estatal susceptibles de transferencia o delegación:",
+      "opciones": [
+        "Mediante ley ordinaria",
+        "Mediante ley orgánica",
+        "Mediante real decreto del Gobierno",
+        "Mediante acuerdo del Senado por mayoría absoluta"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 150.2 CE: la transferencia o delegación de facultades estatales se realiza mediante ley orgánica."
+    },
+    {
+      "id": 965,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 150",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 150.1 de la Constitución Española:",
+      "opciones": [
+        "Las Cortes Generales podrán atribuir a todas o a alguna de las Comunidades Autónomas la facultad de dictar normas legislativas para sí mismas",
+        "Las normas legislativas autonómicas se dictarán en el marco de los principios, bases y directrices fijados por una ley estatal",
+        "La ley marco no fijará principio, base ni directriz alguna a las Comunidades Autónomas",
+        "En cada ley marco se establecerá la modalidad del control de las Cortes Generales, sin perjuicio de la competencia de los Tribunales"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 150.1 CE: las normas autonómicas se dictan en el marco de los principios, bases y directrices fijados por una ley estatal."
+    },
+    {
+      "id": 964,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 149",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 149.3 de la Constitución Española:",
+      "opciones": [
+        "Las materias no atribuidas expresamente al Estado podrán corresponder a las Comunidades Autónomas en virtud de sus Estatutos",
+        "La competencia sobre materias no asumidas por los Estatutos corresponderá al Estado",
+        "Las normas estatales prevalecerán, en caso de conflicto, sobre las autonómicas en todo lo no atribuido a la exclusiva competencia de estas",
+        "El derecho de las Comunidades Autónomas será, en todo caso, supletorio del derecho estatal"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 149.3 CE: el derecho estatal será, en todo caso, supletorio del derecho de las Comunidades Autónomas, y no al revés."
+    },
+    {
+      "id": 963,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 149",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 149.2 de la Constitución Española, sin perjuicio de las competencias autonómicas, el Estado considerará el servicio de la cultura como:",
+      "opciones": [
+        "Deber y atribución esencial, facilitando la comunicación cultural entre Comunidades Autónomas, de acuerdo con ellas",
+        "Competencia exclusiva que impide toda actuación cultural autonómica",
+        "Función delegada en las Comunidades Autónomas en todo caso",
+        "Atribución de las Cortes Generales mediante ley orgánica"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 149.2 CE: el Estado considerará el servicio de la cultura como deber y atribución esencial y facilitará la comunicación cultural entre Comunidades Autónomas."
+    },
+    {
+      "id": 962,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 149",
+      "modalidad": "importada",
+      "pregunta": "Señale la materia que no es competencia exclusiva del Estado conforme al artículo 149.1 de la Constitución Española:",
+      "opciones": [
+        "Las bases del régimen minero y energético",
+        "La legislación básica sobre protección del medio ambiente",
+        "El régimen general de comunicaciones",
+        "La gestión en materia de protección del medio ambiente"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 148.1.9.ª CE: la gestión en materia de protección del medio ambiente pueden asumirla las Comunidades Autónomas; al Estado le corresponde la legislación básica (art. 149.1.23.ª)."
+    },
+    {
+      "id": 961,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 149",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de las siguientes materias es competencia exclusiva del Estado conforme al artículo 149.1 de la Constitución Española?",
+      "opciones": [
+        "La legislación sobre propiedad intelectual e industrial",
+        "La promoción del deporte y la adecuada utilización del ocio",
+        "La asistencia social",
+        "Los museos, bibliotecas y conservatorios de música de interés autonómico"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 149.1.9.ª CE: la legislación sobre propiedad intelectual e industrial es competencia exclusiva del Estado."
+    },
+    {
+      "id": 960,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 148",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 148.2 de la Constitución Española, transcurridos cinco años, las Comunidades Autónomas podrán ampliar sucesivamente sus competencias:",
+      "opciones": [
+        "Mediante ley ordinaria de su Asamblea, dentro del marco del artículo 149",
+        "Mediante la reforma de sus Estatutos, dentro del marco establecido en el artículo 149",
+        "Mediante la reforma de sus Estatutos, sin límite alguno",
+        "Transcurridos seis meses, mediante la reforma de sus Estatutos"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 148.2 CE: transcurridos cinco años y mediante reforma de sus Estatutos, podrán ampliar sus competencias dentro del marco del art. 149."
+    },
+    {
+      "id": 959,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 148",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de las siguientes materias no podrán asumir las Comunidades Autónomas conforme al artículo 148.1 de la Constitución Española?",
+      "opciones": [
+        "La promoción y ordenación del turismo en su ámbito territorial",
+        "La pesca en aguas interiores, el marisqueo y la acuicultura, la caza y la pesca fluvial",
+        "La pesca marítima, sin perjuicio de la ordenación del sector",
+        "La sanidad e higiene"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 149.1.19.ª CE: la pesca marítima es competencia exclusiva del Estado; la de aguas interiores sí está en el art. 148.1.11.ª."
+    },
+    {
+      "id": 958,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 148",
+      "modalidad": "importada",
+      "pregunta": "Señale la materia que no figura entre las que podrán asumir las Comunidades Autónomas según el artículo 148.1 de la Constitución Española:",
+      "opciones": [
+        "La artesanía",
+        "Las ferias interiores",
+        "La asistencia social",
+        "El régimen aduanero y arancelario y el comercio exterior"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 149.1.10.ª CE: el régimen aduanero y arancelario y el comercio exterior son competencia exclusiva del Estado, no del art. 148.1."
+    },
+    {
+      "id": 957,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 148",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de las siguientes materias podrán asumir las Comunidades Autónomas conforme al artículo 148.1 de la Constitución Española?",
+      "opciones": [
+        "La legislación laboral, sin perjuicio de su ejecución por las Comunidades Autónomas",
+        "La ordenación del territorio, urbanismo y vivienda",
+        "La Hacienda general y la Deuda del Estado",
+        "La nacionalidad, inmigración, emigración y extranjería"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 148.1.3.ª CE: las Comunidades Autónomas podrán asumir ordenación del territorio, urbanismo y vivienda; las demás son del art. 149.1."
+    },
+    {
+      "id": 956,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 147",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 147.3 de la Constitución Española, la reforma de los Estatutos requerirá, en todo caso:",
+      "opciones": [
+        "La aprobación por las Cortes Generales, mediante ley orgánica",
+        "La aprobación por las Cortes Generales, mediante ley ordinaria",
+        "La aprobación por el Gobierno, mediante ley orgánica",
+        "La aprobación por el Senado, por mayoría absoluta"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 147.3 CE: la reforma estatutaria requerirá, en todo caso, aprobación por las Cortes Generales mediante ley orgánica."
+    },
+    {
+      "id": 955,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 147",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de los siguientes contenidos no deberán contener los Estatutos de autonomía conforme al artículo 147.2 de la Constitución Española?",
+      "opciones": [
+        "La denominación de la Comunidad que mejor corresponda a su identidad histórica",
+        "La delimitación de su territorio",
+        "La denominación, organización y sede de las instituciones autónomas propias",
+        "La regulación del régimen electoral general del Estado"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 147.2 CE: el contenido exigido es denominación, delimitación territorial, instituciones propias y competencias asumidas con bases del traspaso."
+    },
+    {
+      "id": 954,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 147",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 147.1 de la Constitución Española:",
+      "opciones": [
+        "Los Estatutos serán la norma institucional básica de cada Comunidad Autónoma",
+        "El Estado reconocerá y amparará los Estatutos como parte integrante de su ordenamiento jurídico",
+        "Los Estatutos estarán por encima de la Constitución en su Comunidad Autónoma",
+        "Los Estatutos serán norma institucional básica dentro de los términos de la Constitución"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 147.1 CE: los Estatutos son la norma institucional básica de cada Comunidad Autónoma dentro de los términos de la Constitución."
+    },
+    {
+      "id": 953,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 146",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 146 de la Constitución Española:",
+      "opciones": [
+        "El proyecto de Estatuto será elaborado por una asamblea de miembros de la Diputación u órgano interinsular y Diputados y Senadores elegidos en las provincias afectadas",
+        "El proyecto de Estatuto será elevado a las Cortes Generales para su tramitación como ley",
+        "El proyecto de Estatuto será elevado al Gobierno para su tramitación como ley",
+        "El proyecto de Estatuto se tramitará como ley en las Cortes Generales"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 146 CE: el proyecto de Estatuto será elevado a las Cortes Generales para su tramitación como ley."
+    },
+    {
+      "id": 952,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 146",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 146 de la Constitución Española, el proyecto de Estatuto será elaborado por una asamblea compuesta por:",
+      "opciones": [
+        "Los miembros de la Diputación u órgano interinsular de las provincias afectadas y los Diputados y Senadores elegidos en ellas",
+        "Los Alcaldes y Concejales de los municipios de las provincias afectadas",
+        "Los Diputados y Senadores elegidos en ellas y los miembros del Gobierno",
+        "Los miembros de las Asambleas Legislativas de las provincias afectadas"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 146 CE: la asamblea se compone de miembros de la Diputación u órgano interinsular y de Diputados y Senadores elegidos en las provincias afectadas."
+    },
+    {
+      "id": 951,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 145",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta correcta conforme al artículo 145.2 de la Constitución Española:",
+      "opciones": [
+        "Los demás acuerdos de cooperación entre Comunidades Autónomas necesitarán la autorización de las Cortes Generales",
+        "Los demás acuerdos de cooperación solo necesitarán comunicación a las Cortes Generales",
+        "Los demás acuerdos de cooperación necesitarán autorización del Gobierno",
+        "Los demás acuerdos de cooperación necesitarán autorización del Tribunal Constitucional"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 145.2 CE: en los demás supuestos, los acuerdos de cooperación necesitarán la autorización de las Cortes Generales."
+    },
+    {
+      "id": 950,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 145",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 145.2 de la Constitución Española, los convenios entre Comunidades Autónomas para la gestión y prestación de servicios propios, previstos en los Estatutos, requerirán:",
+      "opciones": [
+        "La autorización previa de las Cortes Generales en todo caso",
+        "La comunicación a las Cortes Generales, en los términos previstos en los Estatutos",
+        "La autorización previa del Gobierno",
+        "La aprobación por mayoría absoluta del Senado"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 145.2 CE: para esos convenios previstos en los Estatutos se regula la correspondiente comunicación a las Cortes Generales."
+    },
+    {
+      "id": 949,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 145",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 145 de la Constitución Española:",
+      "opciones": [
+        "En ningún caso se admitirá la federación de Comunidades Autónomas",
+        "Los Estatutos podrán prever los supuestos en que las Comunidades Autónomas podrán celebrar convenios entre sí para la gestión y prestación de servicios propios",
+        "La federación de Comunidades Autónomas se admitirá con autorización de las Cortes Generales",
+        "Los demás acuerdos de cooperación entre Comunidades Autónomas necesitarán la autorización de las Cortes Generales"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 145.1 CE: en ningún caso se admitirá la federación de Comunidades Autónomas."
+    },
+    {
+      "id": 948,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 144",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de las siguientes facultades no corresponde a las Cortes Generales conforme al artículo 144 de la Constitución Española?",
+      "opciones": [
+        "Autorizar o acordar un Estatuto de autonomía para territorios no integrados en la organización provincial",
+        "Sustituir la iniciativa de las Corporaciones locales del artículo 143.2",
+        "Autorizar la constitución de una Comunidad Autónoma uniprovincial en los supuestos previstos",
+        "Aprobar por ley ordinaria, por interés nacional, la sustitución de la iniciativa local"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 144 CE: estas facultades se ejercen mediante ley orgánica, no mediante ley ordinaria."
+    },
+    {
+      "id": 947,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 144",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 144 de la Constitución Española, las Cortes Generales, mediante ley orgánica y por motivos de interés nacional, podrán:",
+      "opciones": [
+        "Autorizar la constitución de una Comunidad Autónoma cuando su ámbito territorial no supere el de una provincia y no reúna las condiciones del artículo 143.1",
+        "Autorizar la federación de Comunidades Autónomas por motivos de interés nacional",
+        "Suprimir una Comunidad Autónoma ya constituida",
+        "Alterar los límites provinciales sin ley orgánica"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 144 CE: las Cortes, mediante ley orgánica y por interés nacional, pueden autorizar esa constitución uniprovincial sin las condiciones del art. 143.1."
+    },
+    {
+      "id": 946,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 143",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta sobre los plazos del artículo 143 de la Constitución Española:",
+      "opciones": [
+        "Los requisitos de la iniciativa deberán cumplirse en el plazo de seis meses desde el primer acuerdo de alguna Corporación local interesada",
+        "La iniciativa, en caso de no prosperar, solamente podrá reiterarse pasados cinco años",
+        "El plazo de seis meses se cuenta desde el primer acuerdo adoptado por alguna de las Corporaciones locales interesadas",
+        "La iniciativa, en caso de no prosperar, podrá reiterarse pasados seis meses"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 143.3 CE: la iniciativa que no prospere solamente podrá reiterarse pasados cinco años; los seis meses son para cumplir los requisitos."
+    },
+    {
+      "id": 945,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 143",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 143.2 de la Constitución Española, la iniciativa del proceso autonómico por la vía ordinaria requiere, además de las Diputaciones u órgano interinsular, el acuerdo de:",
+      "opciones": [
+        "Las tres cuartas partes de los municipios cuya población represente la mayoría del censo electoral",
+        "Las dos terceras partes de los municipios cuya población represente, al menos, la mayoría del censo electoral de cada provincia o isla",
+        "La mitad de los municipios cuya población represente las dos terceras partes del censo electoral",
+        "Las dos terceras partes de los municipios, cualquiera que sea su población"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 143.2 CE: se requieren las dos terceras partes de los municipios cuya población represente al menos la mayoría del censo electoral de cada provincia o isla."
+    },
+    {
+      "id": 944,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 143",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 143.1 de la Constitución Española:",
+      "opciones": [
+        "Podrán constituirse en Comunidades Autónomas las provincias limítrofes con características históricas, culturales y económicas comunes",
+        "Podrán constituirse en Comunidades Autónomas los territorios insulares",
+        "Podrá constituirse en Comunidad Autónoma cualquier agrupación de municipios limítrofes",
+        "Podrán constituirse en Comunidades Autónomas las provincias con entidad regional histórica"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 143.1 CE: pueden acceder al autogobierno las provincias limítrofes con características comunes, los territorios insulares y las provincias con entidad regional histórica."
+    },
+    {
+      "id": 943,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 142",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de las siguientes afirmaciones no se ajusta al artículo 142 de la Constitución Española?",
+      "opciones": [
+        "Las Haciendas locales deben disponer de medios suficientes",
+        "Las Haciendas locales se nutren fundamentalmente de tributos propios",
+        "Las Haciendas locales participan en tributos de las Comunidades Autónomas",
+        "Las Haciendas locales se nutren fundamentalmente del producto de operaciones de crédito"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 142 CE: la financiación fundamental es por tributos propios y participación en los del Estado y de las Comunidades Autónomas."
+    },
+    {
+      "id": 942,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 142",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 142 de la Constitución Española, las Haciendas locales se nutrirán fundamentalmente de:",
+      "opciones": [
+        "Tributos propios y participación en los del Estado y de las Comunidades Autónomas",
+        "Tributos cedidos y recargos sobre impuestos estatales",
+        "Transferencias del Fondo de Compensación Interterritorial",
+        "Rendimientos de su patrimonio e ingresos de derecho privado"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 142 CE: las Haciendas locales se nutrirán fundamentalmente de tributos propios y de participación en los del Estado y de las Comunidades Autónomas."
+    },
+    {
+      "id": 941,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 142",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 142 de la Constitución Española:",
+      "opciones": [
+        "Las Haciendas locales deberán disponer de medios suficientes",
+        "Los medios serán para el desempeño de las funciones que la ley atribuye a las Corporaciones respectivas",
+        "Los medios suficientes se refieren solo a las funciones delegadas por la Comunidad Autónoma",
+        "Las Haciendas locales se nutrirán fundamentalmente de tributos propios y de participación en los del Estado y de las Comunidades Autónomas"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 142 CE: los medios suficientes son para las funciones que la ley atribuye a las Corporaciones respectivas."
+    },
+    {
+      "id": 940,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 141",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 141.1 de la Constitución Española:",
+      "opciones": [
+        "La provincia es una entidad local con personalidad jurídica propia",
+        "La provincia está determinada por la agrupación de municipios",
+        "La provincia goza de personalidad jurídica plena",
+        "La provincia es división territorial para el cumplimiento de las actividades del Estado"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 141.1 CE: la provincia tiene personalidad jurídica propia; la plena es la de los municipios (art. 140)."
+    },
+    {
+      "id": 939,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 141",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 141 de la Constitución Española:",
+      "opciones": [
+        "El gobierno y la administración autónoma de las provincias estarán encomendados a Diputaciones u otras Corporaciones de carácter representativo",
+        "Se podrán crear agrupaciones de municipios diferentes de la provincia",
+        "En los archipiélagos, las islas tendrán además su administración propia en forma de Cabildos o Consejos",
+        "El gobierno de las provincias estará encomendado en todo caso a los Ayuntamientos de sus capitales"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 141.2 CE: el gobierno y la administración autónoma de las provincias estarán encomendados a Diputaciones u otras Corporaciones representativas."
+    },
+    {
+      "id": 938,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 141",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 141.1 de la Constitución Española, cualquier alteración de los límites provinciales habrá de ser aprobada por:",
+      "opciones": [
+        "Las Cortes Generales, mediante ley orgánica",
+        "Las Cortes Generales, mediante ley ordinaria",
+        "El Gobierno, mediante real decreto",
+        "La Comunidad Autónoma afectada, mediante ley de su Asamblea"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 141.1 CE: cualquier alteración de los límites provinciales habrá de ser aprobada por las Cortes Generales mediante ley orgánica."
+    },
+    {
+      "id": 937,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 141",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 141.1 de la Constitución Española, la provincia es una entidad local con:",
+      "opciones": [
+        "Personalidad jurídica plena, determinada por la agrupación de comarcas",
+        "Personalidad jurídica propia, determinada por la agrupación de municipios",
+        "Personalidad jurídica plena, determinada por la agrupación de municipios",
+        "Personalidad jurídica propia, determinada por la agrupación de Comunidades Autónomas"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 141.1 CE: la provincia es una entidad local con personalidad jurídica propia, determinada por la agrupación de municipios."
+    },
+    {
+      "id": 936,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 140",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 140 de la Constitución Española, ¿qué regulará la ley en relación con el concejo abierto?",
+      "opciones": [
+        "Las condiciones en las que proceda el régimen del concejo abierto",
+        "La obligación de constituir concejo abierto en todos los municipios",
+        "La supresión del régimen del concejo abierto",
+        "La elección de Alcaldes por el concejo abierto en todo caso"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 140 CE: la ley regulará las condiciones en las que proceda el régimen del concejo abierto."
+    },
+    {
+      "id": 935,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 140",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta sobre la elección municipal conforme al artículo 140 de la Constitución Española:",
+      "opciones": [
+        "Los Concejales serán elegidos por los vecinos del municipio",
+        "El sufragio de los Concejales será universal, igual, libre, directo y secreto",
+        "Los Alcaldes serán elegidos por los Concejales o por los vecinos",
+        "Los Alcaldes serán elegidos exclusivamente por los vecinos del municipio"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 140 CE: los Alcaldes serán elegidos por los Concejales o por los vecinos."
+    },
+    {
+      "id": 934,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 140",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 140 de la Constitución Española:",
+      "opciones": [
+        "La Constitución garantiza la autonomía de los municipios",
+        "El gobierno y la administración de los municipios corresponde a sus respectivos Ayuntamientos",
+        "Los Ayuntamientos están integrados por los Alcaldes y los Diputados provinciales",
+        "Los Ayuntamientos están integrados por los Alcaldes y los Concejales"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 140 CE: los Ayuntamientos están integrados por los Alcaldes y los Concejales."
+    },
+    {
+      "id": 933,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 140",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 140 de la Constitución Española, los municipios gozarán de:",
+      "opciones": [
+        "Personalidad jurídica propia",
+        "Personalidad jurídica plena",
+        "Personalidad jurídica limitada",
+        "Personalidad jurídica compartida con la provincia"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 140 CE: la Constitución garantiza la autonomía de los municipios, que gozarán de personalidad jurídica plena."
+    },
+    {
+      "id": 932,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 139",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de las siguientes medidas no podrá adoptar ninguna autoridad conforme al artículo 139.2 de la Constitución Española?",
+      "opciones": [
+        "Medidas que obstaculicen directa o indirectamente la libre circulación de bienes",
+        "Medidas de ordenación del tráfico dentro de un municipio",
+        "Medidas de protección del patrimonio histórico local",
+        "Medidas de fomento del comercio en su territorio"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 139.2 CE: ninguna autoridad podrá obstaculizar la libertad de circulación y establecimiento de las personas ni la libre circulación de bienes."
+    },
+    {
+      "id": 931,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 139",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 139.1 de la Constitución Española, todos los españoles tienen:",
+      "opciones": [
+        "Los mismos derechos, pero distintas obligaciones según su Comunidad Autónoma",
+        "Los mismos derechos solo en su Comunidad Autónoma de residencia",
+        "Derechos y obligaciones según lo dispuesto en cada Estatuto de Autonomía",
+        "Los mismos derechos y obligaciones en cualquier parte del territorio del Estado"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 139.1 CE: todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del territorio del Estado."
+    },
+    {
+      "id": 930,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 138",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta correcta conforme al artículo 138.2 de la Constitución Española:",
+      "opciones": [
+        "Las diferencias entre Estatutos podrán implicar privilegios económicos si así lo prevé una ley orgánica",
+        "Las diferencias entre Estatutos podrán implicar privilegios sociales por motivos de solidaridad",
+        "Las diferencias entre Estatutos no podrán implicar privilegios, salvo los de carácter insular",
+        "Las diferencias entre Estatutos no podrán implicar, en ningún caso, privilegios económicos o sociales"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 138.2 CE: las diferencias entre Estatutos no podrán implicar, en ningún caso, privilegios económicos o sociales."
+    },
+    {
+      "id": 929,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 138",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 138.1 de la Constitución Española, el Estado velará por un equilibrio económico adecuado y justo entre las diversas partes del territorio español, atendiendo en particular a:",
+      "opciones": [
+        "Las circunstancias del hecho insular",
+        "Las circunstancias de las zonas de montaña",
+        "La población de cada Comunidad Autónoma",
+        "La extensión territorial de cada provincia"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 138.1 CE: se atenderá en particular a las circunstancias del hecho insular."
+    },
+    {
+      "id": 928,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 138",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 138.1 de la Constitución Española:",
+      "opciones": [
+        "El Estado garantiza la realización efectiva del principio de solidaridad consagrado en el artículo 2",
+        "El Estado velará por un equilibrio económico adecuado y justo entre las diversas partes del territorio español",
+        "La garantía del principio de solidaridad corresponde exclusivamente a las Comunidades Autónomas",
+        "Se atenderá en particular a las circunstancias del hecho insular"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 138.1 CE: es el Estado quien garantiza la realización efectiva del principio de solidaridad."
+    },
+    {
+      "id": 927,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 137",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de las siguientes afirmaciones no se ajusta al artículo 137 de la Constitución Española?",
+      "opciones": [
+        "La autonomía se reconoce a los municipios",
+        "La autonomía se reconoce a las provincias",
+        "La autonomía se reconoce únicamente a las Comunidades Autónomas",
+        "La autonomía es para la gestión de los respectivos intereses"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 137 CE: la autonomía corresponde a todas las entidades citadas, no solo a las Comunidades Autónomas."
+    },
+    {
+      "id": 926,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 137",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta conforme al artículo 137 de la Constitución Española:",
+      "opciones": [
+        "Las comarcas son una de las entidades en que se organiza territorialmente el Estado",
+        "Los municipios gozan de autonomía para la gestión de sus respectivos intereses",
+        "Las provincias gozan de autonomía para la gestión de sus respectivos intereses",
+        "Las Comunidades Autónomas que se constituyan gozan de autonomía"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 137 CE: las entidades citadas son municipios, provincias y Comunidades Autónomas que se constituyan, no las comarcas."
+    },
+    {
+      "id": 925,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 137",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 137 de la Constitución Española, señale la respuesta incorrecta sobre la autonomía de las entidades territoriales:",
+      "opciones": [
+        "Los municipios gozan de autonomía para la gestión de sus respectivos intereses",
+        "Las provincias gozan de autonomía para la gestión de sus respectivos intereses",
+        "La autonomía reconocida es para la gestión de los intereses generales del Estado",
+        "Las Comunidades Autónomas que se constituyan gozan de autonomía para la gestión de sus respectivos intereses"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 137 CE: la autonomía de municipios, provincias y Comunidades Autónomas es para la gestión de sus respectivos intereses."
+    },
+    {
+      "id": 924,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 137",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 137 de la Constitución Española, el Estado se organiza territorialmente en:",
+      "opciones": [
+        "Municipios, comarcas y provincias",
+        "Municipios, provincias y mancomunidades de municipios",
+        "Provincias, Comunidades Autónomas y territorios insulares",
+        "Municipios, provincias y las Comunidades Autónomas que se constituyan"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 137 CE: el Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan."
+    },
+    {
+      "id": 923,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 55",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 55.2 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "Pueden suspenderse individualmente los derechos de los artículos 17.2, 18.2 y 18.3",
+        "La suspensión individual puede acordarse también para cualquier delito grave",
+        "La suspensión se vincula a investigaciones sobre bandas armadas o elementos terroristas",
+        "La utilización injustificada o abusiva de estas facultades producirá responsabilidad penal"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 55.2 CE limita la suspensión individual a investigaciones sobre actuación de bandas armadas o elementos terroristas."
+    },
+    {
+      "id": 922,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 55",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 55.2 de la Constitución Española, la suspensión individual de derechos para determinadas personas, en relación con investigaciones sobre bandas armadas o elementos terroristas, requiere:",
+      "opciones": [
+        "Ley orgánica, necesaria intervención judicial y adecuado control parlamentario",
+        "Decreto del Gobierno y autorización del Rey",
+        "Ley ordinaria y control del Defensor del Pueblo",
+        "Acuerdo de las Cortes Generales sin intervención judicial"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 55.2 CE: ley orgánica, con necesaria intervención judicial y adecuado control parlamentario."
+    },
+    {
+      "id": 921,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 55",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 55.1 de la Constitución Española, el derecho reconocido en el artículo 17.3 queda exceptuado de la suspensión en el supuesto de declaración del estado de:",
+      "opciones": [
+        "Alarma",
+        "Excepción y sitio",
+        "Excepción",
+        "Sitio"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 55.1 CE exceptúa el art. 17.3 para el estado de excepción, por lo que solo puede suspenderse en estado de sitio."
+    },
+    {
+      "id": 920,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 55",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 55.1 de la Constitución Española, determinados derechos podrán ser suspendidos cuando se acuerde la declaración del estado de:",
+      "opciones": [
+        "Alarma o sitio",
+        "Alarma, excepción o sitio",
+        "Alarma o excepción",
+        "Excepción o sitio"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 55.1 CE: suspensión cuando se acuerde la declaración del estado de excepción o de sitio; la alarma no suspende derechos."
+    },
+    {
+      "id": 919,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 54",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 54 de la Constitución Española, señale la afirmación incorrecta sobre el Defensor del Pueblo:",
+      "opciones": [
+        "Puede supervisar la actividad de la Administración",
+        "Defiende los derechos comprendidos en el Título I",
+        "Rinde cuentas ante el Gobierno",
+        "Es designado por las Cortes Generales"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 54 CE: supervisa la actividad de la Administración, dando cuenta a las Cortes Generales."
+    },
+    {
+      "id": 918,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 54",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 54 de la Constitución Española, la institución del Defensor del Pueblo se regulará mediante:",
+      "opciones": [
+        "Reglamento de las Cortes Generales",
+        "Decreto-ley",
+        "Ley orgánica",
+        "Ley ordinaria"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 54 CE: una ley orgánica regulará la institución del Defensor del Pueblo."
+    },
+    {
+      "id": 917,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 54",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 54 de la Constitución Española, el Defensor del Pueblo es:",
+      "opciones": [
+        "El fiscal general del Estado",
+        "Un magistrado del Tribunal Constitucional",
+        "Un alto comisionado de las Cortes Generales",
+        "Un órgano dependiente del Gobierno"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 54 CE: alto comisionado de las Cortes Generales, designado por estas."
+    },
+    {
+      "id": 916,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 53",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 53 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "Los principios rectores del Capítulo tercero solo pueden alegarse ante la jurisdicción ordinaria de acuerdo con las leyes que los desarrollen",
+        "El recurso de amparo procede para los derechos del artículo 14 y de la Sección primera del Capítulo segundo",
+        "El recurso de amparo es aplicable a la objeción de conciencia del artículo 30",
+        "Los principios rectores del Capítulo tercero son directamente exigibles mediante recurso de amparo"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 53.3 CE: los principios rectores solo podrán alegarse de acuerdo con las leyes que los desarrollen; el amparo del 53.2 no los cubre."
+    },
+    {
+      "id": 915,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 53",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 53.2 de la Constitución Española, cualquier ciudadano podrá recabar la tutela de las libertades y derechos del artículo 14 y de la Sección primera del Capítulo segundo ante los Tribunales ordinarios por un procedimiento basado en los principios de:",
+      "opciones": [
+        "Preferencia y sumariedad",
+        "Gratuidad y celeridad",
+        "Publicidad y oralidad",
+        "Igualdad y contradicción"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 53.2 CE: procedimiento basado en los principios de preferencia y sumariedad y, en su caso, recurso de amparo."
+    },
+    {
+      "id": 914,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 53",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 53.1 de la Constitución Española, el ejercicio de los derechos y libertades del Capítulo segundo del Título I solo podrá regularse por ley respetando en todo caso:",
+      "opciones": [
+        "La reserva de ley orgánica",
+        "Su desarrollo reglamentario previo",
+        "El principio de proporcionalidad",
+        "Su contenido esencial"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 53.1 CE: solo por ley, que en todo caso deberá respetar su contenido esencial."
+    },
+    {
+      "id": 913,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 53",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 53.1 de la Constitución Española, los derechos y libertades reconocidos en el Capítulo segundo del Título I:",
+      "opciones": [
+        "Solo vinculan al poder judicial",
+        "Se alegan según las leyes de desarrollo",
+        "Vinculan a todos los poderes públicos",
+        "Informan la legislación positiva"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 53.1 CE: vinculan a todos los poderes públicos y solo por ley, respetando su contenido esencial, podrá regularse su ejercicio."
+    },
+    {
+      "id": 912,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 52",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 52 de la Constitución Española, la estructura interna y el funcionamiento de las organizaciones profesionales deberán ser:",
+      "opciones": [
+        "Jerárquicos",
+        "Regulados por ley orgánica",
+        "Democráticos",
+        "Aprobados por el Gobierno"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 52 CE: su estructura interna y funcionamiento deberán ser democráticos."
+    },
+    {
+      "id": 911,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 52",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 52 de la Constitución Española, la ley regulará las organizaciones profesionales que contribuyan a la defensa de:",
+      "opciones": [
+        "Los derechos fundamentales de sus miembros",
+        "Los intereses económicos que les sean propios",
+        "La libertad de empresa en su sector",
+        "Las profesiones tituladas y colegiadas"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 52 CE: organizaciones profesionales que contribuyan a la defensa de los intereses económicos que les sean propios."
+    },
+    {
+      "id": 910,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 51",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 51 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "Las organizaciones de consumidores serán oídas en las cuestiones que puedan afectarles",
+        "La ley regulará el comercio exterior y la autorización de productos importados",
+        "Se fomentarán las organizaciones de consumidores y usuarios",
+        "Los poderes públicos promoverán la información y educación de los consumidores y usuarios"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 51.3 CE: la ley regulará el comercio interior y el régimen de autorización de productos comerciales."
+    },
+    {
+      "id": 909,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 51",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 51 de la Constitución Española, los poderes públicos garantizarán la defensa de los consumidores y usuarios, protegiendo mediante procedimientos eficaces:",
+      "opciones": [
+        "Su seguridad, salud y legítimos intereses económicos",
+        "Sus derechos políticos y sociales",
+        "La calidad y el precio de los productos",
+        "Su acceso gratuito a los tribunales"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 51.1 CE: seguridad, salud y legítimos intereses económicos de consumidores y usuarios."
+    },
+    {
+      "id": 908,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 50",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 50 de la Constitución Española, ¿cuál de las siguientes afirmaciones es incorrecta?",
+      "opciones": [
+        "Las pensiones deben ser adecuadas",
+        "Las pensiones deben actualizarse periódicamente",
+        "La suficiencia económica se garantiza durante la tercera edad",
+        "Las pensiones se garantizan solo si no existen obligaciones familiares"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 50 CE: la promoción del bienestar es con independencia de las obligaciones familiares; las pensiones garantizan la suficiencia económica."
+    },
+    {
+      "id": 907,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 50",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 50 de la Constitución Española, el bienestar de los ciudadanos durante la tercera edad se promoverá, con independencia de las obligaciones familiares, mediante un sistema de servicios sociales que atienda sus problemas específicos de:",
+      "opciones": [
+        "Vivienda, empleo y formación",
+        "Salud, vivienda, cultura y ocio",
+        "Cultura, deporte y turismo",
+        "Salud, alimentación y transporte"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 50 CE: problemas específicos de salud, vivienda, cultura y ocio."
+    },
+    {
+      "id": 906,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 50",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 50 de la Constitución Española, los poderes públicos garantizarán la suficiencia económica de los ciudadanos durante la tercera edad mediante pensiones:",
+      "opciones": [
+        "Adecuadas y periódicamente actualizadas",
+        "Suficientes y vitalicias",
+        "Iguales al salario mínimo",
+        "Revalorizadas según el IPC anual"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 50 CE: pensiones adecuadas y periódicamente actualizadas."
+    },
+    {
+      "id": 905,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 49",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 49 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "La Constitución emplea hoy la expresión «disminuidos físicos, sensoriales y psíquicos»",
+        "Se atenderán particularmente las necesidades específicas de las mujeres y menores con discapacidad",
+        "Se fomentará la participación de las organizaciones de personas con discapacidad",
+        "La protección especial necesaria para el ejercicio de sus derechos se regulará por ley"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 49 CE, reformado en 2024, habla de personas con discapacidad y ya no emplea aquella expresión."
+    },
+    {
+      "id": 904,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 49",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 49 de la Constitución Española, los poderes públicos impulsarán políticas que garanticen a las personas con discapacidad:",
+      "opciones": [
+        "Su atención exclusiva en centros especializados",
+        "Prestaciones económicas iguales para todas ellas",
+        "Su plena autonomía personal e inclusión social, en entornos universalmente accesibles",
+        "La reserva de empleo público sin límite de plazas"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 49.2 CE: plena autonomía personal e inclusión social en entornos universalmente accesibles."
+    },
+    {
+      "id": 903,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 49",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 49 de la Constitución Española, tras su reforma de 2024, las personas con discapacidad ejercen los derechos previstos en el Título I en condiciones de:",
+      "opciones": [
+        "Libertad e igualdad reales y efectivas",
+        "Autonomía plena sin apoyos",
+        "Igualdad formal ante la ley",
+        "Protección asistencial permanente"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 49.1 CE: en condiciones de libertad e igualdad reales y efectivas, con protección especial regulada por ley."
+    },
+    {
+      "id": 902,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 48",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 48 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "La participación de la juventud debe ser libre",
+        "La participación de la juventud debe ser eficaz",
+        "La Constitución fija la edad máxima de la juventud a estos efectos",
+        "Corresponde a los poderes públicos promover las condiciones para esa participación"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 48 CE no fija ninguna edad; promueve la participación libre y eficaz de la juventud."
+    },
+    {
+      "id": 901,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 48",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 48 de la Constitución Española, los poderes públicos promoverán las condiciones para la participación libre y eficaz de la juventud en el desarrollo:",
+      "opciones": [
+        "Social y cultural exclusivamente",
+        "Político, social, económico y cultural",
+        "Político y económico únicamente",
+        "Educativo, laboral y deportivo"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 48 CE: desarrollo político, social, económico y cultural."
+    },
+    {
+      "id": 900,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 47",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 47 de la Constitución Española, la comunidad participará en:",
+      "opciones": [
+        "La gestión urbanística municipal",
+        "La propiedad de todas las viviendas protegidas",
+        "Los beneficios de las empresas constructoras",
+        "Las plusvalías que genere la acción urbanística de los entes públicos"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 47 CE: la comunidad participará en las plusvalías que genere la acción urbanística de los entes públicos."
+    },
+    {
+      "id": 899,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 47",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 47 de la Constitución Española, los poderes públicos regularán la utilización del suelo de acuerdo con el interés general para:",
+      "opciones": [
+        "Abaratar el precio de la vivienda",
+        "Reservar el suelo al Estado",
+        "Fomentar la construcción privada",
+        "Impedir la especulación"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 47 CE: regulando la utilización del suelo de acuerdo con el interés general para impedir la especulación."
+    },
+    {
+      "id": 898,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 47",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 47 de la Constitución Española, todos los españoles tienen derecho a disfrutar de una vivienda:",
+      "opciones": [
+        "Propia y gratuita",
+        "En propiedad o en alquiler social",
+        "Digna y adecuada",
+        "Adecuada a su capacidad económica"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 47 CE: derecho a disfrutar de una vivienda digna y adecuada."
+    },
+    {
+      "id": 897,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 46",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 46 de la Constitución Española, los atentados contra el patrimonio histórico, cultural y artístico serán sancionados por:",
+      "opciones": [
+        "La ley orgánica del Defensor del Pueblo",
+        "La jurisdicción civil únicamente",
+        "Reglamento administrativo",
+        "La ley penal"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 46 CE: la ley penal sancionará los atentados contra este patrimonio."
+    },
+    {
+      "id": 896,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 46",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 46 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "La garantía se limita a los bienes de titularidad pública",
+        "Los poderes públicos promoverán el enriquecimiento de ese patrimonio",
+        "La garantía alcanza a los bienes cualquiera que sea su titularidad",
+        "Los poderes públicos garantizarán la conservación del patrimonio histórico, cultural y artístico"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 46 CE protege el patrimonio cualquiera que sea su régimen jurídico y su titularidad."
+    },
+    {
+      "id": 895,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 45",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 45 de la Constitución Española, para quienes violen lo dispuesto en dicho artículo se establecerán:",
+      "opciones": [
+        "Solo sanciones administrativas",
+        "Sanciones penales o, en su caso, administrativas, y la obligación de reparar el daño causado",
+        "Únicamente la obligación de reparar el daño causado",
+        "Sanciones penales y pérdida de la propiedad afectada"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 45.3 CE: sanciones penales o administrativas y obligación de reparar el daño causado."
+    },
+    {
+      "id": 894,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 45",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 45 de la Constitución Española, los poderes públicos velarán por la utilización racional de todos los recursos naturales con el fin de:",
+      "opciones": [
+        "Garantizar el abastecimiento energético",
+        "Aumentar la producción industrial",
+        "Proteger y mejorar la calidad de la vida y defender y restaurar el medio ambiente",
+        "Reservar los recursos al sector público"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 45.2 CE: proteger y mejorar la calidad de la vida y defender y restaurar el medio ambiente, con solidaridad colectiva."
+    },
+    {
+      "id": 893,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 45",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 45 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "Todos tienen el deber de conservar el medio ambiente",
+        "Todos tienen derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona",
+        "Los poderes públicos velarán por la utilización racional de los recursos naturales",
+        "El medio ambiente es solo un derecho, sin ningún deber correlativo"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 45.1 CE reconoce el derecho a disfrutar de un medio ambiente adecuado y el deber de conservarlo."
+    },
+    {
+      "id": 892,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 44",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 44 de la Constitución Española, los poderes públicos promoverán la ciencia y la investigación científica y técnica en beneficio de:",
+      "opciones": [
+        "Las universidades públicas",
+        "La industria nacional",
+        "El interés general",
+        "Las Comunidades Autónomas"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 44.2 CE: en beneficio del interés general."
+    },
+    {
+      "id": 891,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 44",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 44 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "El acceso a la cultura se reconoce solo a los españoles",
+        "Los poderes públicos promoverán la ciencia y la investigación en beneficio del interés general",
+        "Todos tienen derecho al acceso a la cultura",
+        "Los poderes públicos promoverán y tutelarán el acceso a la cultura"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 44.1 CE: acceso a la cultura, a la que todos tienen derecho."
+    },
+    {
+      "id": 890,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 43",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 43 de la Constitución Española, compete a los poderes públicos organizar y tutelar la salud pública a través de:",
+      "opciones": [
+        "Medidas preventivas y de las prestaciones y servicios necesarios",
+        "La gestión directa de todos los centros sanitarios",
+        "La gratuidad de todos los medicamentos",
+        "La prohibición de la sanidad privada"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 43.2 CE: medidas preventivas y prestaciones y servicios necesarios; la ley establecerá derechos y deberes."
+    },
+    {
+      "id": 889,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 43",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 43 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "La Constitución no menciona el fomento del deporte",
+        "La ley establecerá los derechos y deberes de todos al respecto",
+        "Se reconoce el derecho a la protección de la salud",
+        "Compete a los poderes públicos organizar y tutelar la salud pública"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 43.3 CE: los poderes públicos fomentarán la educación física y el deporte."
+    },
+    {
+      "id": 888,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 42",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 42 de la Constitución Española, la política del Estado respecto de los trabajadores españoles en el extranjero se orientará hacia:",
+      "opciones": [
+        "La doble nacionalidad automática",
+        "Su retorno",
+        "La exención de impuestos en España",
+        "Su permanencia definitiva fuera de España"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 42 CE: orientará su política hacia el retorno de los trabajadores españoles en el extranjero."
+    },
+    {
+      "id": 887,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 42",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 42 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "El Estado velará especialmente por los derechos económicos y sociales de los trabajadores españoles en el extranjero",
+        "La política estatal se orientará hacia el retorno de esos trabajadores",
+        "La Constitución atribuye esta función exclusivamente a las Comunidades Autónomas",
+        "La protección se refiere a los trabajadores españoles en el extranjero"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 42 CE atribuye la función al Estado, no exclusivamente a las Comunidades Autónomas."
+    },
+    {
+      "id": 886,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 41",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 41 de la Constitución Española, la asistencia y prestaciones complementarias serán:",
+      "opciones": [
+        "Gratuitas",
+        "Libres",
+        "Obligatorias",
+        "Prestadas solo por el Estado"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 41 CE: la asistencia y prestaciones complementarias serán libres."
+    },
+    {
+      "id": 885,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 41",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 41 de la Constitución Española, el régimen público de Seguridad Social garantizará asistencia y prestaciones sociales suficientes ante situaciones de necesidad, especialmente en caso de:",
+      "opciones": [
+        "Invalidez",
+        "Enfermedad",
+        "Desempleo",
+        "Jubilación"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 41 CE: especialmente en caso de desempleo."
+    },
+    {
+      "id": 884,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 41",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 41 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "Se garantizarán asistencia y prestaciones sociales suficientes ante situaciones de necesidad",
+        "La garantía se refiere especialmente al caso de desempleo",
+        "Los poderes públicos mantendrán un régimen público de Seguridad Social para todos los ciudadanos",
+        "La asistencia y prestaciones complementarias solo pueden ser públicas"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 41 CE: la asistencia y prestaciones complementarias serán libres."
+    },
+    {
+      "id": 883,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 40",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 40 de la Constitución Española, ¿cuál de las siguientes actuaciones NO se menciona expresamente?",
+      "opciones": [
+        "Fomentar una política de formación y readaptación profesionales",
+        "Garantizar vacaciones periódicas retribuidas",
+        "Velar por la seguridad e higiene en el trabajo",
+        "Fijar por ley el salario mínimo interprofesional"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 40.2 CE menciona formación, seguridad e higiene, descanso, jornada, vacaciones retribuidas y centros adecuados, no el salario mínimo."
+    },
+    {
+      "id": 882,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 40",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 40 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "Se promoverá una distribución de la renta más equitativa",
+        "Los poderes públicos promoverán condiciones favorables para el progreso social y económico",
+        "La Constitución garantiza un puesto de trabajo a cada ciudadano",
+        "De manera especial se realizará una política orientada al pleno empleo"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 40.1 CE orienta la política al pleno empleo, sin garantizar un puesto concreto a cada ciudadano."
+    },
+    {
+      "id": 881,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 39",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 39 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "La ley posibilitará la investigación de la paternidad",
+        "Las madres reciben protección integral cualquiera que sea su estado civil",
+        "Los padres solo deben asistir a los hijos habidos dentro del matrimonio",
+        "Los hijos son iguales ante la ley con independencia de su filiación"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 39.3 CE: los padres deben prestar asistencia a los hijos habidos dentro o fuera del matrimonio."
+    },
+    {
+      "id": 880,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 39",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 39 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "Las madres solo reciben protección integral si están casadas",
+        "Los poderes públicos aseguran la protección social, económica y jurídica de la familia",
+        "Los hijos son iguales ante la ley con independencia de su filiación",
+        "La ley posibilitará la investigación de la paternidad"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 39.2 CE: protección integral de las madres, cualquiera que sea su estado civil."
+    },
+    {
+      "id": 879,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 38",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 38 de la Constitución Española, los poderes públicos garantizan y protegen el ejercicio de la libertad de empresa y la defensa de la productividad, de acuerdo con:",
+      "opciones": [
+        "El interés exclusivo de cada sector productivo",
+        "La autorización previa de las Cortes Generales",
+        "Las exigencias de la economía general y, en su caso, de la planificación",
+        "Las directrices del Gobierno en cada legislatura"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 38 CE: de acuerdo con las exigencias de la economía general y, en su caso, de la planificación."
+    },
+    {
+      "id": 878,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 38",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 38 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "Los poderes públicos garantizan y protegen su ejercicio",
+        "Se reconoce la libertad de empresa en el marco de la economía de mercado",
+        "Los poderes públicos protegen la defensa de la productividad",
+        "La planificación obligatoria sustituye a la economía de mercado"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 38 CE reconoce la libertad de empresa en la economía de mercado, de acuerdo con la economía general y, en su caso, la planificación."
+    },
+    {
+      "id": 877,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 37",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 37 de la Constitución Española, señale la afirmación incorrecta sobre las medidas de conflicto colectivo:",
+      "opciones": [
+        "La ley que regule su ejercicio incluirá garantías para los servicios esenciales de la comunidad",
+        "El derecho se reconoce únicamente a los trabajadores",
+        "Su ejercicio puede limitarse por la ley que lo regule",
+        "Se reconoce el derecho de trabajadores y empresarios a adoptarlas"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 37.2 CE reconoce el derecho a trabajadores y empresarios, con garantías para los servicios esenciales."
+    },
+    {
+      "id": 876,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 37",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 37 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "Se reconoce el derecho de trabajadores y empresarios a adoptar medidas de conflicto colectivo",
+        "Los convenios colectivos carecen de fuerza vinculante",
+        "La ley garantizará el derecho a la negociación colectiva laboral",
+        "Se garantiza la fuerza vinculante de los convenios colectivos"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 37.1 CE garantiza la negociación colectiva y la fuerza vinculante de los convenios."
+    },
+    {
+      "id": 875,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 36",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 36 de la Constitución Española, la estructura interna y el funcionamiento de los Colegios Profesionales deberán ser:",
+      "opciones": [
+        "Jerárquicos",
+        "Designados por la Administración",
+        "Democráticos",
+        "Regulados por ley orgánica"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 36 CE: su estructura interna y funcionamiento deberán ser democráticos."
+    },
+    {
+      "id": 874,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 36",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 36 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "El funcionamiento de los Colegios Profesionales deberá ser jerárquico",
+        "La estructura interna de los Colegios Profesionales deberá ser democrática",
+        "La ley regulará el ejercicio de las profesiones tituladas",
+        "La ley regulará las peculiaridades del régimen jurídico de los Colegios Profesionales"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 36 CE: la estructura interna y el funcionamiento de los Colegios Profesionales deberán ser democráticos."
+    },
+    {
+      "id": 873,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 35",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 35 de la Constitución Española, ¿qué regulará la ley en materia laboral?",
+      "opciones": [
+        "Los convenios colectivos sectoriales",
+        "El estatuto de los trabajadores",
+        "El salario mínimo interprofesional",
+        "La jornada máxima anual"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 35.2 CE: la ley regulará un estatuto de los trabajadores."
+    },
+    {
+      "id": 872,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 35",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 35 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "La remuneración suficiente se garantiza solo para los trabajadores con familia",
+        "En ningún caso puede hacerse discriminación por razón de sexo en materia laboral",
+        "Se reconoce la libre elección de profesión u oficio",
+        "La remuneración debe ser suficiente para satisfacer las necesidades del trabajador y de su familia"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 35.1 CE: remuneración suficiente para satisfacer sus necesidades y las de su familia, sin discriminación por razón de sexo."
+    },
+    {
+      "id": 871,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 35",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 35 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "Se reconoce el derecho a la promoción a través del trabajo",
+        "La Constitución permite discriminar por razón de sexo en la remuneración",
+        "Se reconoce la libre elección de profesión u oficio",
+        "Todos los españoles tienen el deber de trabajar y el derecho al trabajo"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 35.1 CE: remuneración suficiente, sin que en ningún caso pueda hacerse discriminación por razón de sexo."
+    },
+    {
+      "id": 870,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 34",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 34 de la Constitución Española, a las fundaciones les es aplicable lo establecido en los apartados 2 y 4 del artículo 22, por lo que están prohibidas las que:",
+      "opciones": [
+        "Sean constituidas por personas físicas",
+        "Reciban financiación pública",
+        "Persigan fines de interés general",
+        "Tengan carácter secreto o paramilitar"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 34.2 CE remite al art. 22.2 y 4: son ilegales las de fines o medios delictivos y están prohibidas las secretas y paramilitares."
+    },
+    {
+      "id": 869,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 34",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 34 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "El derecho de fundación se ejercerá con arreglo a la ley",
+        "Están prohibidas las fundaciones secretas y las de carácter paramilitar",
+        "Se reconoce el derecho de fundación para fines de interés general",
+        "Se reconoce el derecho de fundación incluso para fines delictivos"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 34 CE reconoce la fundación para fines de interés general y remite al art. 22.2 y 4, que declara ilegales las de fines o medios delictivos."
+    },
+    {
+      "id": 868,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 33",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 33 de la Constitución Española, ¿cuál de las siguientes afirmaciones es incorrecta?",
+      "opciones": [
+        "Se reconoce el derecho a la herencia",
+        "La expropiación puede hacerse sin indemnización si hay interés social",
+        "Se reconoce el derecho a la propiedad privada",
+        "La función social delimita el contenido de ambos derechos"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 33.3 CE: la privación exige la correspondiente indemnización."
+    },
+    {
+      "id": 867,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 33",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 33 de la Constitución Española, nadie podrá ser privado de sus bienes y derechos sino:",
+      "opciones": [
+        "Por causa de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con las leyes",
+        "Por ley orgánica y con autorización previa de las Cortes Generales",
+        "Por decisión administrativa motivada y sin necesidad de indemnización previa",
+        "Cuando lo exija el interés general, aunque no exista causa justificada"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 33.3 CE exige causa justificada de utilidad pública o interés social, indemnización y conformidad con las leyes."
+    },
+    {
+      "id": 866,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 33",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 33 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "La función social delimitará el contenido de ambos derechos de acuerdo con las leyes",
+        "La función social suprime el contenido de la propiedad privada",
+        "Se reconoce el derecho a la herencia",
+        "Se reconoce el derecho a la propiedad privada"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 33.2 CE: la función social delimitará su contenido, de acuerdo con las leyes."
+    },
+    {
+      "id": 865,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 32",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 32 de la Constitución Española, señale qué materia NO se atribuye expresamente a la ley:",
+      "opciones": [
+        "El régimen económico de la familia",
+        "Las causas de separación y disolución",
+        "La edad y capacidad para contraerlo",
+        "Las formas del matrimonio"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 32.2 CE enumera formas, edad y capacidad, derechos y deberes de los cónyuges y causas de separación y disolución y sus efectos."
+    },
+    {
+      "id": 864,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 32",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 32 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "El hombre y la mujer tienen derecho a contraer matrimonio con plena igualdad jurídica",
+        "La Constitución impone el matrimonio exclusivamente en forma civil",
+        "La ley regulará la edad y capacidad para contraer matrimonio",
+        "La ley regulará las formas del matrimonio"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 32 CE reconoce el derecho con plena igualdad jurídica y remite las formas del matrimonio a la ley, sin imponer solo la forma civil."
+    },
+    {
+      "id": 863,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 31",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 31 de la Constitución Española, solo podrán establecerse prestaciones personales o patrimoniales de carácter público:",
+      "opciones": [
+        "Mediante orden ministerial",
+        "Con arreglo a la ley",
+        "Por acuerdo del Gobierno",
+        "Por decisión de cada Administración"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 31.3 CE: solo podrán establecerse con arreglo a la ley."
+    },
+    {
+      "id": 862,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 31",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 31 de la Constitución Española, ¿cuál de las siguientes afirmaciones es incorrecta?",
+      "opciones": [
+        "El gasto público se asignará según criterios de rentabilidad",
+        "La contribución se hará de acuerdo con la capacidad económica",
+        "El sistema tributario no tendrá alcance confiscatorio",
+        "Todos contribuirán al sostenimiento de los gastos públicos"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 31.2 CE: la asignación del gasto público será equitativa y responderá a eficiencia y economía, no a rentabilidad."
+    },
+    {
+      "id": 861,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 31",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 31 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "Las prestaciones patrimoniales públicas pueden establecerse por reglamento",
+        "En ningún caso el sistema tributario tendrá alcance confiscatorio",
+        "El sistema tributario se inspira en los principios de igualdad y progresividad",
+        "Todos contribuirán al sostenimiento de los gastos públicos de acuerdo con su capacidad económica"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 31.3 CE: solo podrán establecerse prestaciones personales o patrimoniales públicas con arreglo a la ley."
+    },
+    {
+      "id": 860,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 30",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 30 de la Constitución Española, ¿qué puede establecerse mediante ley para el cumplimiento de fines de interés general?",
+      "opciones": [
+        "Una prestación patrimonial pública",
+        "Un servicio militar voluntario",
+        "Un cuerpo de voluntarios armados",
+        "Un servicio civil"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 30.3 CE: podrá establecerse un servicio civil para el cumplimiento de fines de interés general."
+    },
+    {
+      "id": 859,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 30",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 30 de la Constitución Española, señale la afirmación incorrecta sobre la objeción de conciencia:",
+      "opciones": [
+        "Puede dar lugar a una prestación social sustitutoria",
+        "Su tutela no puede recabarse mediante recurso de amparo",
+        "La ley la regulará con las debidas garantías",
+        "Está reconocida en el artículo 30.2 de la Constitución"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 53.2 CE: el recurso de amparo es aplicable a la objeción de conciencia reconocida en el art. 30."
+    },
+    {
+      "id": 858,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 30",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 30 de la Constitución Española, señale la afirmación incorrecta:",
+      "opciones": [
+        "Los españoles tienen el derecho y el deber de defender a España",
+        "Podrá establecerse un servicio civil para fines de interés general",
+        "La ley fijará las obligaciones militares de los españoles",
+        "La objeción de conciencia nunca puede dar lugar a una prestación social sustitutoria"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 30.2 CE: la ley regulará la objeción de conciencia y podrá imponer una prestación social sustitutoria."
+    },
+    {
+      "id": 857,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 29",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 29 de la Constitución.",
+      "opciones": [
+        "El derecho de petición puede ejercerse de forma individual y colectiva",
+        "Los miembros de las Fuerzas Armadas podrán ejercer el derecho de petición colectiva sin limitación alguna",
+        "Los cuerpos sometidos a disciplina militar ejercerán la petición con arreglo a su legislación específica",
+        "Los miembros de las Fuerzas o Institutos armados podrán ejercer este derecho solo individualmente"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 29.2 CE limita a los militares al ejercicio individual y conforme a su legislación específica."
+    },
+    {
+      "id": 856,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 29",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 29 de la Constitución Española, todos los españoles tendrán el derecho de petición individual y colectiva, que se ejercerá:",
+      "opciones": [
+        "Por escrito, únicamente de forma individual",
+        "Verbalmente, en la forma que determine la ley",
+        "Por escrito, solo ante las Cortes Generales",
+        "Por escrito, en la forma y con los efectos que determine la ley"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 29.1 CE prevé el ejercicio por escrito, en la forma y con los efectos que determine la ley."
+    },
+    {
+      "id": 855,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 28",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 28 de la Constitución.",
+      "opciones": [
+        "Se reconoce el derecho a la huelga de los trabajadores para la defensa de sus intereses",
+        "La ley que regule el ejercicio del derecho de huelga establecerá las garantías precisas para asegurar el mantenimiento de los servicios esenciales de la comunidad",
+        "El derecho de huelga se reconoce a los trabajadores y a los empresarios para la defensa de sus intereses",
+        "La ley podrá limitar o exceptuar el ejercicio del derecho de sindicación a las Fuerzas o Institutos armados"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 28.2 CE reconoce el derecho de huelga a los trabajadores, no a los empresarios."
+    },
+    {
+      "id": 854,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 28",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 28 de la Constitución, la libertad sindical comprende el derecho a fundar sindicatos y a afiliarse al de su elección, así como el derecho de los sindicatos a:",
+      "opciones": [
+        "Negociar convenios colectivos con eficacia general automática",
+        "Convocar elecciones sindicales en las Administraciones públicas",
+        "Participar en el Gobierno de la empresa",
+        "Formar confederaciones y fundar organizaciones sindicales internacionales o afiliarse a las mismas"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 28.1 CE incluye formar confederaciones y organizaciones sindicales internacionales."
+    },
+    {
+      "id": 853,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 28",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 28 de la Constitución Española, todos tienen derecho a sindicarse libremente, y nadie podrá ser obligado:",
+      "opciones": [
+        "A afiliarse a una asociación empresarial",
+        "A participar en una huelga",
+        "A afiliarse a un sindicato",
+        "A fundar un sindicato"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 28.1 CE dispone que nadie podrá ser obligado a afiliarse a un sindicato."
+    },
+    {
+      "id": 852,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 27",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 27 de la Constitución, la enseñanza básica es:",
+      "opciones": [
+        "Obligatoria y gratuita",
+        "Obligatoria y de pago reducido",
+        "Voluntaria y gratuita",
+        "Obligatoria solo en centros públicos"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 27.4 CE establece que la enseñanza básica es obligatoria y gratuita."
+    },
+    {
+      "id": 851,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 27",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 27 de la Constitución.",
+      "opciones": [
+        "Toda la enseñanza, en todos sus niveles, es obligatoria y gratuita",
+        "Se reconoce la libertad de enseñanza",
+        "La enseñanza básica es obligatoria y gratuita",
+        "Todos tienen derecho a la educación"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 27.4 CE solo declara obligatoria y gratuita la enseñanza básica."
+    },
+    {
+      "id": 850,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 26",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 26 de la Constitución.",
+      "opciones": [
+        "Se prohíben los Tribunales de Honor en el ámbito de la Administración civil",
+        "Se prohíben los Tribunales de Honor en el ámbito de las organizaciones profesionales",
+        "Se permiten los Tribunales de Honor en la Administración civil si los regula una ley",
+        "El artículo 26 se encuentra en la Sección 1ª del Capítulo II del Título I"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 26 CE prohíbe los Tribunales de Honor en la Administración civil y organizaciones profesionales."
+    },
+    {
+      "id": 849,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 26",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 26 de la Constitución Española, se prohíben los Tribunales de Honor:",
+      "opciones": [
+        "En el ámbito de las organizaciones profesionales únicamente",
+        "En el ámbito de la Administración militar únicamente",
+        "En el ámbito de la Administración civil y de las organizaciones profesionales",
+        "En todo ámbito, incluido el judicial"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 26 CE prohíbe los Tribunales de Honor en la Administración civil y organizaciones profesionales."
+    },
+    {
+      "id": 848,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 25",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 25 de la Constitución.",
+      "opciones": [
+        "El condenado a pena de prisión gozará de los derechos fundamentales del Capítulo II, salvo los expresamente limitados",
+        "Las penas privativas de libertad no podrán consistir en trabajos forzados",
+        "Las penas privativas de libertad estarán orientadas hacia la reeducación y reinserción social",
+        "La Administración civil podrá imponer sanciones que impliquen privación de libertad"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 25.3 CE prohíbe a la Administración civil imponer sanciones con privación de libertad."
+    },
+    {
+      "id": 847,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 25",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 25 de la Constitución Española, nadie puede ser condenado o sancionado por acciones u omisiones que en el momento de producirse:",
+      "opciones": [
+        "No constituían delito, falta o infracción administrativa según la legislación vigente en aquel momento",
+        "No constituían delito según la legislación vigente en el momento del juicio",
+        "Constituían solo infracción administrativa leve",
+        "No estaban previstas en una ley orgánica"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 25.1 CE consagra así el principio de legalidad penal y sancionadora."
+    },
+    {
+      "id": 846,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 24",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de los siguientes derechos NO reconoce expresamente el artículo 24 de la Constitución?",
+      "opciones": [
+        "A ser informado de la acusación formulada",
+        "A utilizar los medios de prueba pertinentes para la defensa",
+        "A la presunción de inocencia",
+        "A ser juzgado por un jurado en todos los procesos penales"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 24.2 CE enumera esos derechos, pero no un jurado en todos los procesos penales."
+    },
+    {
+      "id": 845,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 24",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 24 de la Constitución.",
+      "opciones": [
+        "Todos tienen derecho a declarar contra sí mismos si así lo exige la acusación",
+        "Todos tienen derecho a la defensa y a la asistencia de letrado",
+        "Todos tienen derecho al juez ordinario predeterminado por la ley",
+        "Todos tienen derecho a un proceso público sin dilaciones indebidas y con todas las garantías"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 24.2 CE reconoce el derecho a no declarar contra sí mismo y a no confesarse culpable."
+    },
+    {
+      "id": 844,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 24",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 24 de la Constitución, en ningún caso puede producirse:",
+      "opciones": [
+        "Asistencia letrada de oficio",
+        "Dilación indebida",
+        "Presunción de inocencia",
+        "Indefensión"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 24.1 CE dispone que en ningún caso puede producirse indefensión."
+    },
+    {
+      "id": 843,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 24",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 24 de la Constitución Española, todas las personas tienen derecho:",
+      "opciones": [
+        "A recurrir cualquier resolución administrativa ante el Tribunal Constitucional",
+        "A obtener la tutela efectiva de la Administración en el ejercicio de sus derechos",
+        "A la tutela judicial solo si son ciudadanos españoles",
+        "A obtener la tutela efectiva de los jueces y tribunales en el ejercicio de sus derechos e intereses legítimos"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 24.1 CE reconoce la tutela efectiva de jueces y tribunales a todas las personas."
+    },
+    {
+      "id": 842,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 23",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 23 de la Constitución.",
+      "opciones": [
+        "Los representantes serán libremente elegidos en elecciones periódicas",
+        "El derecho a participar en los asuntos públicos se reconoce a todas las personas, sin distinción de nacionalidad",
+        "El acceso a cargos públicos se hará en condiciones de igualdad",
+        "El sufragio previsto para elegir representantes es el universal"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 23 CE reconoce ese derecho a los ciudadanos; el artículo 13.2 lo reserva en principio a los españoles."
+    },
+    {
+      "id": 841,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 23",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 23 de la Constitución, los ciudadanos tienen derecho a acceder a las funciones y cargos públicos:",
+      "opciones": [
+        "En condiciones de igualdad, con los requisitos que señalen las leyes",
+        "En condiciones de igualdad, sin requisito legal alguno",
+        "Solo si acreditan una titulación universitaria",
+        "En los términos que establezca el Gobierno por reglamento"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 23.2 CE reconoce el acceso en condiciones de igualdad con los requisitos que señalen las leyes."
+    },
+    {
+      "id": 840,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 23",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 23 de la Constitución Española, los ciudadanos tienen el derecho a participar en los asuntos públicos:",
+      "opciones": [
+        "Directamente, mediante referéndum convocado por el Gobierno",
+        "Solo por medio de representantes elegidos por sufragio censitario",
+        "Directamente o por medio de representantes libremente elegidos en elecciones periódicas por sufragio universal",
+        "Solo a través de los partidos políticos con representación parlamentaria"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 23.1 CE reconoce la participación directa o por representantes elegidos por sufragio universal."
+    },
+    {
+      "id": 839,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 22",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 22 de la Constitución, las asociaciones constituidas deberán inscribirse en un registro:",
+      "opciones": [
+        "Para obtener autorización administrativa",
+        "Para adquirir personalidad jurídica",
+        "A los solos efectos de publicidad",
+        "Para poder ejercer cualquier actividad"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 22.3 CE prevé la inscripción a los solos efectos de publicidad."
+    },
+    {
+      "id": 838,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 22",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 22 de la Constitución.",
+      "opciones": [
+        "Se reconoce el derecho de asociación",
+        "Son ilegales las asociaciones que utilicen medios tipificados como delito",
+        "Las asociaciones secretas están permitidas si se inscriben en el registro",
+        "Las asociaciones deberán inscribirse en un registro a los solos efectos de publicidad"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 22.5 CE prohíbe las asociaciones secretas y las de carácter paramilitar."
+    },
+    {
+      "id": 837,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 21",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 21 de la Constitución.",
+      "opciones": [
+        "La autoridad solo podrá prohibir reuniones en lugares de tránsito público cuando existan razones fundadas de alteración del orden público",
+        "La prohibición exige peligro para personas o bienes",
+        "La autoridad podrá prohibir cualquier manifestación que critique al Gobierno",
+        "El derecho reconocido es el de reunión pacífica y sin armas"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 21.2 CE solo permite prohibir por razones fundadas de alteración del orden público con peligro para personas o bienes."
+    },
+    {
+      "id": 836,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 21",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 21 de la Constitución, en los casos de reuniones en lugares de tránsito público y manifestaciones:",
+      "opciones": [
+        "Se solicitará autorización previa a la autoridad",
+        "Se solicitará autorización previa al juez",
+        "Se dará comunicación posterior a la autoridad",
+        "Se dará comunicación previa a la autoridad"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 21.2 CE exige comunicación previa a la autoridad, no autorización."
+    },
+    {
+      "id": 835,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 21",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 21 de la Constitución Española, se reconoce el derecho de reunión pacífica y sin armas, cuyo ejercicio:",
+      "opciones": [
+        "No necesitará autorización previa",
+        "Necesitará autorización previa",
+        "Necesitará comunicación previa en todo caso",
+        "Necesitará autorización judicial previa"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 21.1 CE dispone que su ejercicio no necesitará autorización previa."
+    },
+    {
+      "id": 834,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 20",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 20 de la Constitución, el ejercicio de las libertades de expresión e información:",
+      "opciones": [
+        "Podrá restringirse mediante censura previa en estados de excepción",
+        "Podrá restringirse mediante censura previa judicial",
+        "No puede restringirse mediante ningún tipo de censura previa",
+        "Solo puede restringirse por orden gubernativa motivada"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 20.2 CE prohíbe restringirlas mediante ningún tipo de censura previa."
+    },
+    {
+      "id": 833,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 20",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 20 de la Constitución.",
+      "opciones": [
+        "Se reconoce el derecho a difundir información sin límite alguno, ni siquiera el honor ajeno",
+        "Se reconoce el derecho a la producción y creación literaria, artística, científica y técnica",
+        "Se reconoce el derecho a la libertad de cátedra",
+        "Se reconoce el derecho a expresar y difundir libremente pensamientos, ideas y opiniones"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 20.4 CE limita estas libertades por el respeto al honor, la intimidad y la propia imagen."
+    },
+    {
+      "id": 832,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 19",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 19 de la Constitución.",
+      "opciones": [
+        "Los españoles tienen derecho a entrar y salir libremente de España en los términos que la ley establezca",
+        "El derecho a entrar y salir de España no podrá ser limitado por motivos políticos o ideológicos",
+        "El derecho a entrar y salir de España podrá limitarse por motivos políticos si lo autoriza una ley orgánica",
+        "Los españoles tienen derecho a circular por el territorio nacional"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 19 CE prohíbe limitar ese derecho por motivos políticos o ideológicos."
+    },
+    {
+      "id": 831,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 19",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 19 de la Constitución Española, los españoles tienen derecho:",
+      "opciones": [
+        "A elegir libremente su residencia solo dentro de su Comunidad Autónoma",
+        "A elegir libremente su residencia y a circular por el territorio nacional",
+        "A circular por el territorio nacional previa comunicación a la autoridad",
+        "A fijar su residencia en cualquier Estado de la Unión Europea"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 19 CE reconoce el derecho a elegir residencia y circular por el territorio nacional."
+    },
+    {
+      "id": 830,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 18",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de las siguientes afirmaciones es correcta según el artículo 18 de la Constitución?",
+      "opciones": [
+        "El uso de la informática no puede ser limitado por ley por afectar a la libertad de expresión",
+        "La ley limitará el uso de la informática para garantizar la seguridad del Estado",
+        "Solo una ley orgánica podrá regular cualquier uso de la informática",
+        "La ley limitará el uso de la informática para garantizar el honor y la intimidad personal y familiar de los ciudadanos"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 18.4 CE prevé que la ley limitará el uso de la informática con esa finalidad."
+    },
+    {
+      "id": 829,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 18",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 18 de la Constitución, ninguna entrada o registro en el domicilio podrá hacerse sin consentimiento del titular o resolución judicial, salvo en caso de:",
+      "opciones": [
+        "Sospecha fundada de delito grave",
+        "Autorización del Ministerio Fiscal",
+        "Orden escrita de la autoridad gubernativa",
+        "Flagrante delito"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 18.2 CE solo exceptúa el flagrante delito."
+    },
+    {
+      "id": 828,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 18",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 18 de la Constitución.",
+      "opciones": [
+        "Se garantiza el derecho al honor",
+        "Se garantiza el derecho a la intimidad personal y familiar",
+        "Se garantiza el derecho a la reputación profesional",
+        "Se garantiza el derecho a la propia imagen"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 18.1 CE garantiza honor, intimidad personal y familiar y propia imagen."
+    },
+    {
+      "id": 827,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 17",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de las siguientes afirmaciones es correcta según el artículo 17 de la Constitución?",
+      "opciones": [
+        "La persona detenida solo debe ser informada de sus derechos si lo solicita",
+        "La asistencia de abogado al detenido solo se garantiza en las diligencias judiciales, no en las policiales",
+        "Toda persona detenida debe ser informada de forma inmediata, y de modo que le sea comprensible, de sus derechos y de las razones de su detención",
+        "La detención preventiva puede prolongarse hasta agotar la investigación policial"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 17.3 CE garantiza esa información inmediata y comprensible y la asistencia de abogado."
+    },
+    {
+      "id": 826,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 17",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 17 de la Constitución.",
+      "opciones": [
+        "Nadie puede ser privado de su libertad sino en los casos y en la forma previstos en la ley",
+        "La ley regulará un procedimiento de habeas corpus para la inmediata puesta a disposición judicial de toda persona detenida ilegalmente",
+        "La ley determinará el plazo máximo de duración de la prisión provisional",
+        "La Constitución fija directamente en dos años el plazo máximo de la prisión provisional"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 17.4 CE remite a la ley la determinación del plazo máximo de prisión provisional."
+    },
+    {
+      "id": 825,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 17",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 17 de la Constitución, la detención preventiva no podrá durar más del tiempo estrictamente necesario y, en todo caso, en el plazo máximo de:",
+      "opciones": [
+        "Veinticuatro horas, el detenido deberá ser puesto en libertad o a disposición judicial",
+        "Cuarenta y ocho horas, el detenido deberá ser puesto en libertad o a disposición judicial",
+        "Setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición judicial",
+        "Noventa y seis horas, el detenido deberá ser puesto en libertad o a disposición judicial"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 17.2 CE fija el plazo máximo de setenta y dos horas."
+    },
+    {
+      "id": 824,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 17",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 17 de la Constitución Española, toda persona tiene derecho:",
+      "opciones": [
+        "A la seguridad y a la inviolabilidad del domicilio",
+        "A la libertad y a la propiedad",
+        "A la libertad de residencia y circulación",
+        "A la libertad y a la seguridad"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 17.1 CE reconoce el derecho a la libertad y a la seguridad."
+    },
+    {
+      "id": 823,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 16",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 16 de la Constitución.",
+      "opciones": [
+        "La Iglesia católica tendrá carácter estatal por su arraigo histórico",
+        "Ninguna confesión tendrá carácter estatal",
+        "Los poderes públicos mantendrán relaciones de cooperación con la Iglesia católica y las demás confesiones",
+        "Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 16.3 CE dispone que ninguna confesión tendrá carácter estatal."
+    },
+    {
+      "id": 822,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 16",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 16 de la Constitución, la manifestación de la libertad ideológica, religiosa y de culto no tendrá más limitación que la necesaria para el mantenimiento:",
+      "opciones": [
+        "De la seguridad nacional declarada por el Gobierno",
+        "De la moral pública definida por la Administración",
+        "Del respeto a la confesión mayoritaria",
+        "Del orden público protegido por la ley"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 16.1 CE fija ese único límite: el orden público protegido por la ley."
+    },
+    {
+      "id": 821,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 16",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 16 de la Constitución Española, se garantiza la libertad ideológica, religiosa y de culto:",
+      "opciones": [
+        "De los ciudadanos españoles únicamente",
+        "Solo de los individuos",
+        "De los individuos y las comunidades",
+        "Solo de las comunidades religiosas inscritas"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 16.1 CE garantiza esa libertad a individuos y comunidades."
+    },
+    {
+      "id": 820,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 15",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 15 de la Constitución.",
+      "opciones": [
+        "Queda abolida la pena de muerte",
+        "Nadie puede ser sometido a tratos inhumanos o degradantes",
+        "La abolición de la pena de muerte admite lo que puedan disponer las leyes penales militares para tiempos de guerra",
+        "La pena de muerte puede restablecerse por ley orgánica para delitos de terrorismo"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 15 CE solo exceptúa lo que dispongan las leyes penales militares para tiempos de guerra."
+    },
+    {
+      "id": 819,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 15",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 15 de la Constitución, en ningún caso pueden ser sometidos a tortura ni a penas o tratos inhumanos o degradantes:",
+      "opciones": [
+        "Solo los españoles",
+        "Todas las personas, pues el derecho se reconoce a todos",
+        "Solo las personas detenidas",
+        "Solo las personas condenadas por sentencia firme"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 15 CE reconoce el derecho a todos, sin distinción."
+    },
+    {
+      "id": 818,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 15",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 15 de la Constitución Española, todos tienen derecho:",
+      "opciones": [
+        "A la vida y a la salud pública gratuita",
+        "A la vida y a la integridad física y moral",
+        "A la vida y a la integridad física, pero no moral",
+        "A la integridad física y a la libertad personal"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 15 CE reconoce el derecho a la vida y a la integridad física y moral."
+    },
+    {
+      "id": 817,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 14",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de las siguientes afirmaciones es correcta sobre el artículo 14 de la Constitución?",
+      "opciones": [
+        "Está integrado en la Sección 1ª del Capítulo II del Título I",
+        "Está en el Capítulo II del Título I, antes de su Sección 1ª",
+        "Está en el Título preliminar de la Constitución",
+        "Está en la Sección 2ª del Capítulo II del Título I"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 14 CE precede a la Sección 1ª (arts. 15 a 29) dentro del Capítulo II del Título I."
+    },
+    {
+      "id": 816,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 14",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 14 de la Constitución.",
+      "opciones": [
+        "Los españoles son iguales ante la ley",
+        "Los españoles son iguales ante la ley, salvo las diferencias que establezca una ley orgánica",
+        "No podrá prevalecer discriminación por cualquier otra circunstancia personal o social",
+        "No podrá prevalecer discriminación por razón de sexo"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 14 CE no prevé esa salvedad general a la igualdad ante la ley."
+    },
+    {
+      "id": 815,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 14",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 14 de la Constitución, no podrá prevalecer discriminación alguna por razón de:",
+      "opciones": [
+        "Nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social",
+        "Nacimiento, raza, sexo, religión o ideología únicamente",
+        "Nacimiento, sexo, religión, opinión o nacionalidad únicamente",
+        "Raza, sexo, religión, opinión o estado civil únicamente"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 14 CE enumera esas causas y añade cualquier otra condición o circunstancia personal o social."
+    },
+    {
+      "id": 814,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 14",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 14 de la Constitución Española, los españoles son iguales:",
+      "opciones": [
+        "Ante la Administración",
+        "Ante la ley",
+        "Ante los poderes públicos",
+        "Ante los tribunales"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 14 CE proclama la igualdad de los españoles ante la ley."
+    },
+    {
+      "id": 813,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 13",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 13 de la Constitución.",
+      "opciones": [
+        "La extradición solo se concederá en cumplimiento de un tratado o de la ley, atendiendo al principio de reciprocidad",
+        "Quedan excluidos de la extradición los delitos políticos",
+        "No se consideran delitos políticos los actos de terrorismo",
+        "La ley establecerá los términos del derecho de asilo solo de los ciudadanos de la Unión Europea"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 13.4 CE remite a la ley el asilo de ciudadanos de otros países y apátridas, no solo de la UE."
+    },
+    {
+      "id": 812,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 13",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 13 de la Constitución, el derecho de sufragio de los extranjeros en elecciones municipales:",
+      "opciones": [
+        "Podrá establecerse también para las elecciones generales por ley ordinaria",
+        "Podrá establecerse por tratado o ley, atendiendo a criterios de reciprocidad, para el sufragio activo y pasivo",
+        "Está reconocido directamente por la Constitución sin necesidad de tratado o ley",
+        "Podrá establecerse solo para el sufragio activo, nunca para el pasivo"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 13.2 CE permite el sufragio activo y pasivo municipal por tratado o ley con reciprocidad."
+    },
+    {
+      "id": 811,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 13",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 13 de la Constitución Española, los extranjeros gozarán en España de las libertades públicas del Título I:",
+      "opciones": [
+        "En los términos que establezcan los tratados y la ley",
+        "En idénticos términos que los españoles, sin excepción",
+        "Solo si residen legalmente durante cinco años",
+        "En los términos que establezca el Gobierno por decreto"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 13.1 CE remite a los tratados y a la ley."
+    },
+    {
+      "id": 810,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 12",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 12 de la Constitución.",
+      "opciones": [
+        "Los españoles son mayores de edad a los dieciocho años",
+        "La mayoría de edad está fijada directamente en la Constitución",
+        "El artículo 12 se encuentra en el Capítulo primero del Título I",
+        "Los españoles son mayores de edad a los dieciséis años"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 12 CE fija la mayoría de edad en dieciocho años."
+    },
+    {
+      "id": 809,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 12",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 12 de la Constitución Española, los españoles son mayores de edad:",
+      "opciones": [
+        "A los dieciséis años",
+        "A la edad que fije la ley ordinaria",
+        "A los veintiún años",
+        "A los dieciocho años"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 12 CE fija la mayoría de edad de los españoles en dieciocho años."
+    },
+    {
+      "id": 808,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 11",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 11 de la Constitución.",
+      "opciones": [
+        "Ningún español de origen podrá ser privado de su nacionalidad",
+        "El Estado podrá concertar tratados de doble nacionalidad con países iberoamericanos",
+        "En los países con tratado, los españoles podrán naturalizarse sin perder su nacionalidad de origen aunque no exista reciprocidad",
+        "Cualquier español, de origen o naturalizado, podrá ser privado de su nacionalidad por ley"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 11.2 CE prohíbe privar de la nacionalidad a los españoles de origen."
+    },
+    {
+      "id": 807,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 11",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 11 de la Constitución Española, la nacionalidad española se adquiere, se conserva y se pierde:",
+      "opciones": [
+        "De acuerdo con lo establecido por ley orgánica",
+        "De acuerdo con lo establecido por la ley",
+        "Por decisión del Gobierno en cada caso",
+        "Únicamente por nacimiento en territorio español"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 11.1 CE remite a la ley la adquisición, conservación y pérdida de la nacionalidad."
+    },
+    {
+      "id": 806,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 10",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 10 de la Constitución.",
+      "opciones": [
+        "La libertad de empresa es fundamento del orden político y de la paz social",
+        "Los derechos inviolables inherentes a la persona son fundamento del orden político y de la paz social",
+        "El libre desarrollo de la personalidad es fundamento del orden político y de la paz social",
+        "La dignidad de la persona es fundamento del orden político y de la paz social"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 10.1 CE no incluye la libertad de empresa entre esos fundamentos."
+    },
+    {
+      "id": 805,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 9",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de los siguientes principios NO garantiza expresamente el artículo 9 de la Constitución?",
+      "opciones": [
+        "La separación de poderes",
+        "La jerarquía normativa",
+        "La publicidad de las normas",
+        "El principio de legalidad"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 9.3 CE enumera legalidad, jerarquía, publicidad, irretroactividad, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad."
+    },
+    {
+      "id": 804,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 9",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 9 de la Constitución.",
+      "opciones": [
+        "La Constitución garantiza la retroactividad de las disposiciones sancionadoras no favorables",
+        "Los poderes públicos facilitarán la participación de todos los ciudadanos en la vida política, económica, cultural y social",
+        "La Constitución garantiza la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales",
+        "Los poderes públicos removerán los obstáculos que impidan o dificulten la plenitud de la libertad y la igualdad"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 9.3 CE garantiza la irretroactividad, no la retroactividad, de esas disposiciones."
+    },
+    {
+      "id": 803,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 9",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 9 de la Constitución, corresponde a los poderes públicos promover que la libertad y la igualdad sean:",
+      "opciones": [
+        "Formales y efectivas",
+        "Reales y efectivas",
+        "Plenas y absolutas",
+        "Reales y formales"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 9.2 CE habla de libertad e igualdad reales y efectivas."
+    },
+    {
+      "id": 802,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 9",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 9 de la Constitución Española, están sujetos a la Constitución y al resto del ordenamiento jurídico:",
+      "opciones": [
+        "Solo los poderes públicos",
+        "Los ciudadanos y los poderes públicos",
+        "Solo los ciudadanos españoles",
+        "Solo los órganos constitucionales"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 9.1 CE somete a ciudadanos y poderes públicos a la Constitución y al ordenamiento."
+    },
+    {
+      "id": 801,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 8",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 8 de la Constitución.",
+      "opciones": [
+        "Una ley ordinaria regulará las bases de la organización militar",
+        "Su misión es garantizar la soberanía e independencia de España",
+        "Su misión es defender el ordenamiento constitucional",
+        "Su misión es defender la integridad territorial de España"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 8.2 CE reserva a una ley orgánica las bases de la organización militar."
+    },
+    {
+      "id": 800,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 8",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 8 de la Constitución sobre las Fuerzas Armadas.",
+      "opciones": [
+        "Están constituidas por el Ejército de Tierra, la Armada y el Ejército del Aire",
+        "Están constituidas también por la Guardia Civil y la Policía Nacional",
+        "Tienen como misión defender la integridad territorial y el ordenamiento constitucional",
+        "Tienen como misión garantizar la soberanía e independencia de España"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 8.1 CE solo enumera Ejército de Tierra, Armada y Ejército del Aire."
+    },
+    {
+      "id": 799,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 7",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 7 de la Constitución.",
+      "opciones": [
+        "Su creación es libre dentro del respeto a la Constitución y a la ley",
+        "Deberán inscribirse en un registro para obtener personalidad jurídica",
+        "Su estructura interna y funcionamiento deberán ser democráticos",
+        "El ejercicio de su actividad es libre dentro del respeto a la Constitución y a la ley"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 7 CE no exige esa inscripción; sí libertad de creación y democracia interna."
+    },
+    {
+      "id": 798,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 7",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 7 de la Constitución Española, los sindicatos de trabajadores y las asociaciones empresariales contribuyen a:",
+      "opciones": [
+        "La formación de la voluntad popular en las elecciones generales",
+        "La defensa y promoción de los intereses económicos y sociales que les son propios",
+        "La defensa y promoción de los intereses políticos que les son propios",
+        "La defensa de la integridad territorial y el ordenamiento constitucional"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 7 CE les atribuye la defensa y promoción de sus intereses económicos y sociales."
+    },
+    {
+      "id": 797,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 6",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 6 de la Constitución.",
+      "opciones": [
+        "La creación de partidos políticos es libre dentro del respeto a la Constitución y a la ley",
+        "El ejercicio de su actividad es libre dentro del respeto a la Constitución y a la ley",
+        "Su estructura interna y funcionamiento deberán ser democráticos",
+        "Su estructura interna podrá ser jerárquica si así lo aprueban sus afiliados"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 6 CE exige estructura interna y funcionamiento democráticos."
+    },
+    {
+      "id": 796,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 6",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 6 de la Constitución sobre los partidos políticos.",
+      "opciones": [
+        "Expresan el pluralismo político",
+        "Concurren a la formación y manifestación de la voluntad popular",
+        "Ejercen directamente la soberanía nacional en nombre del pueblo",
+        "Son instrumento fundamental para la participación política"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 6 CE no les atribuye el ejercicio de la soberanía, que reside en el pueblo (art. 1.2)."
+    },
+    {
+      "id": 795,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 5",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 5 de la Constitución.",
+      "opciones": [
+        "La capital del Estado es la ciudad de Madrid",
+        "El artículo 5 se encuentra en el Título preliminar",
+        "La capital del Estado es la villa de Madrid",
+        "La capitalidad está fijada directamente en la Constitución"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 5 CE dice «villa de Madrid», no «ciudad de Madrid»."
+    },
+    {
+      "id": 794,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 5",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 5 de la Constitución Española, la capital del Estado es:",
+      "opciones": [
+        "La villa de Madrid",
+        "El municipio de Madrid",
+        "La Comunidad de Madrid",
+        "La ciudad de Madrid"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 5 CE establece que la capital del Estado es la villa de Madrid."
+    },
+    {
+      "id": 793,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 4",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 4 de la Constitución.",
+      "opciones": [
+        "Los Estatutos podrán reconocer banderas y enseñas propias de las Comunidades Autónomas",
+        "Las banderas autonómicas se utilizarán junto a la bandera de España en actos oficiales",
+        "Las banderas autonómicas sustituirán a la de España en los edificios públicos autonómicos",
+        "Las banderas autonómicas se utilizarán junto a la bandera de España en edificios públicos"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 4.2 CE exige usarlas junto a la bandera de España, no en su sustitución."
+    },
+    {
+      "id": 792,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 4",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 4 de la Constitución sobre la bandera de España.",
+      "opciones": [
+        "Está formada por tres franjas horizontales, roja, amarilla y roja",
+        "La franja amarilla es de doble anchura que cada una de las rojas",
+        "Las franjas rojas tienen igual anchura entre sí",
+        "Las tres franjas tienen la misma anchura"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 4.1 CE establece que la franja amarilla es de doble anchura que cada roja."
+    },
+    {
+      "id": 791,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 3",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 3 de la Constitución.",
+      "opciones": [
+        "El castellano es la lengua española oficial del Estado",
+        "El castellano es la única lengua que puede ser oficial en España",
+        "Las modalidades lingüísticas serán objeto de especial respeto y protección",
+        "La riqueza de las modalidades lingüísticas es un patrimonio cultural"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 3.2 CE permite la oficialidad de otras lenguas en sus Comunidades Autónomas."
+    },
+    {
+      "id": 790,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 3",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 3 de la Constitución, las demás lenguas españolas serán oficiales:",
+      "opciones": [
+        "En las respectivas Comunidades Autónomas, de acuerdo con sus Estatutos",
+        "En todo el territorio nacional, junto al castellano",
+        "Solo en los municipios donde sean mayoritarias",
+        "En las respectivas provincias, de acuerdo con la ley ordinaria"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 3.2 CE prevé su oficialidad en las respectivas Comunidades Autónomas según sus Estatutos."
+    },
+    {
+      "id": 789,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 3",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 3 de la Constitución Española, respecto del castellano:",
+      "opciones": [
+        "Todos los españoles tienen el derecho a conocerlo y el deber de usarlo",
+        "Todos los españoles tienen el deber de conocerlo y el derecho a usarlo",
+        "Solo los ciudadanos tienen el deber de conocerlo y usarlo",
+        "Todos los españoles tienen el deber de conocerlo y de usarlo"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 3.1 CE establece el deber de conocer el castellano y el derecho a usarlo."
+    },
+    {
+      "id": 788,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 2",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 2 de la Constitución.",
+      "opciones": [
+        "La Nación española es patria común e indivisible de todos los españoles",
+        "Se reconoce la autonomía de las nacionalidades y regiones",
+        "Se reconoce la soberanía originaria de cada nacionalidad",
+        "Se garantiza la solidaridad entre las nacionalidades y regiones"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 2 CE no reconoce soberanía originaria a las nacionalidades; garantiza su autonomía y la solidaridad."
+    },
+    {
+      "id": 787,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 2",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 2 de la Constitución, ¿qué reconoce y garantiza respecto de las nacionalidades y regiones?",
+      "opciones": [
+        "Su derecho a la autodeterminación",
+        "Su derecho a la independencia",
+        "Su derecho a la autonomía",
+        "Su derecho a la secesión pactada"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 2 CE reconoce y garantiza el derecho a la autonomía de nacionalidades y regiones."
+    },
+    {
+      "id": 786,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 2",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 2 de la Constitución Española, la Constitución se fundamenta en:",
+      "opciones": [
+        "La unidad divisible de la Nación española",
+        "La indisoluble unidad de la Nación española",
+        "La federación de las nacionalidades y regiones",
+        "La soberanía de las nacionalidades y regiones"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 2 CE se fundamenta en la indisoluble unidad de la Nación española."
+    },
+    {
+      "id": 785,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta según el artículo 1 de la Constitución.",
+      "opciones": [
+        "La forma política del Estado español es la República parlamentaria",
+        "Los poderes del Estado emanan del pueblo español",
+        "La forma política del Estado español es la Monarquía parlamentaria",
+        "El pluralismo político es un valor superior del ordenamiento"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 1.3 CE establece la Monarquía parlamentaria como forma política."
+    },
+    {
+      "id": 784,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 1 de la Constitución Española, la soberanía nacional reside en:",
+      "opciones": [
+        "Las Cortes Generales",
+        "El pueblo español",
+        "El Rey",
+        "El Gobierno"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 1.2 CE atribuye la soberanía nacional al pueblo español."
+    },
+    {
+      "id": 783,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con el artículo 1 de la Constitución, ¿cuál de los siguientes NO es un valor superior del ordenamiento jurídico?",
+      "opciones": [
+        "La solidaridad",
+        "La justicia",
+        "La igualdad",
+        "La libertad"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 1.1 CE enumera libertad, justicia, igualdad y pluralismo político."
+    },
+    {
+      "id": 782,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "Según el artículo 1 de la Constitución Española, España se constituye en un Estado:",
+      "opciones": [
+        "Democrático y confesional de Derecho",
+        "Federal y democrático de Derecho",
+        "Social y monárquico de Derecho",
+        "Social y democrático de Derecho"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 1.1 CE define España como Estado social y democrático de Derecho."
+    },
+    {
+      "id": 781,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta sobre la ubicación de los derechos en el Título I de la Constitución.",
+      "opciones": [
+        "El artículo 14 forma parte de la Sección 1ª del Capítulo II",
+        "El Título I comprende los artículos 10 a 55",
+        "El artículo 14 está en el Capítulo II, antes de su Sección 1ª",
+        "La Sección 1ª del Capítulo II comprende los artículos 15 a 29"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El art. 14 está fuera de sección; la Sección 1ª del Capítulo II va del art. 15 al 29."
+    },
+    {
+      "id": 780,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con la reforma constitucional de 2026 del artículo 69.3, en la elección de senadores:",
+      "opciones": [
+        "Formentera elige tres senadores e Ibiza uno",
+        "Ibiza y Formentera siguen eligiendo un senador conjunto",
+        "Ibiza y Formentera eligen un senador cada una",
+        "Ibiza elige tres senadores y Formentera uno"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Tras la reforma de 2026 del art. 69.3, Ibiza y Formentera eligen un senador cada una."
+    },
+    {
+      "id": 779,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de las siguientes afirmaciones sobre las reformas constitucionales es incorrecta?",
+      "opciones": [
+        "La reforma de 2011 afectó al artículo 135",
+        "La reforma de 2024 afectó al artículo 49",
+        "La reforma de 2011 afectó al artículo 49",
+        "La reforma de 2026 afectó al artículo 69.3"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "La reforma de 2011 fue del artículo 135; la del artículo 49 fue en 2024."
+    },
+    {
+      "id": 778,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta correcta sobre la primera reforma de la Constitución.",
+      "opciones": [
+        "En 1992 se añadió «y activo» al artículo 13.2",
+        "En 1992 se añadió «y pasivo» al artículo 13.2",
+        "En 1992 se reformó el artículo 135",
+        "En 1992 se reformó el artículo 49"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "La reforma de 1992 añadió «y pasivo» al sufragio del artículo 13.2 CE."
+    },
+    {
+      "id": 777,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "¿Cuántas reformas ha tenido la Constitución Española de 1978 hasta la actualidad?",
+      "opciones": [
+        "Dos reformas",
+        "Cuatro reformas",
+        "Tres reformas",
+        "Cinco reformas"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Ha tenido cuatro reformas: 1992, 2011, 2024 y 2026."
+    },
+    {
+      "id": 776,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de las siguientes afirmaciones es incorrecta sobre la sanción, publicación y entrada en vigor de la Constitución?",
+      "opciones": [
+        "Entró en vigor el 27 de diciembre de 1978, al ser sancionada",
+        "Se publicó en el Boletín Oficial del Estado el 29 de diciembre de 1978",
+        "Entró en vigor el mismo día de su publicación en el BOE",
+        "Fue sancionada y promulgada por el Rey el 27 de diciembre de 1978"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "La disposición final establece la entrada en vigor el día de su publicación en el BOE, el 29/12/1978."
+    },
+    {
+      "id": 775,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta correcta sobre el referéndum de ratificación de la Constitución.",
+      "opciones": [
+        "Se celebró el 31 de octubre de 1978",
+        "Se celebró el 29 de diciembre de 1978",
+        "Se celebró el 6 de diciembre de 1978",
+        "Se celebró el 27 de diciembre de 1978"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El pueblo español ratificó la Constitución en referéndum el 6 de diciembre de 1978."
+    },
+    {
+      "id": 774,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "¿En qué fecha aprobaron las Cortes Generales el texto de la Constitución Española?",
+      "opciones": [
+        "El 6 de diciembre de 1978",
+        "El 27 de diciembre de 1978",
+        "El 31 de octubre de 1978",
+        "El 29 de diciembre de 1978"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Las Cortes Generales aprobaron la Constitución el 31 de octubre de 1978."
+    },
+    {
+      "id": 773,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "De acuerdo con la estructura de la Constitución, sus disposiciones adicionales, transitorias, derogatoria y final son, respectivamente:",
+      "opciones": [
+        "Cuatro, nueve, una y una",
+        "Nueve, cuatro, una y una",
+        "Cuatro, ocho, una y una",
+        "Cuatro, nueve, dos y una"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Hay 4 disposiciones adicionales, 9 transitorias, 1 derogatoria y 1 final."
+    },
+    {
+      "id": 772,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta sobre la estructura de la Constitución Española.",
+      "opciones": [
+        "Consta de un título preliminar y diez títulos numerados",
+        "Consta de un título preliminar y once títulos numerados",
+        "El Título VIII comprende los artículos 137 a 158",
+        "El Título I comprende los artículos 10 a 55"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "La Constitución tiene título preliminar y diez títulos numerados, no once."
+    },
+    {
+      "id": 771,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "Señale la respuesta incorrecta sobre el número de artículos de la Constitución Española.",
+      "opciones": [
+        "La Constitución consta de 169 artículos",
+        "El último artículo de la Constitución es el 169",
+        "El Título X regula la reforma constitucional",
+        "La Constitución consta de 168 artículos"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "La Constitución consta de 169 artículos, no de 168."
+    },
+    {
+      "id": 770,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 1",
+      "modalidad": "importada",
+      "pregunta": "¿Cuál de las siguientes afirmaciones sobre el preámbulo de la Constitución Española es correcta?",
+      "opciones": [
+        "Tiene valor interpretativo, pero no carácter normativo vinculante",
+        "Forma parte del articulado y es directamente vinculante",
+        "Fue incorporado por la reforma constitucional de 1992",
+        "Solo puede invocarse ante el Tribunal Constitucional"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El preámbulo no tiene carácter normativo vinculante; sirve como criterio interpretativo."
+    },
     {
       "id": 769,
       "tema": "Tema2 - Ley - 7 - 1985",

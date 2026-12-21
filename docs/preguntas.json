@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-20 21:13 UTC",
-  "total_preguntas": 972,
+  "actualizado_utc": "2026-12-21 07:48 UTC",
+  "total_preguntas": 984,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 83
+      "total": 84
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 299
+      "total": 300
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 69
+      "total": 72
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -26,7 +26,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 98
+      "total": 100
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -34,7 +34,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 88
+      "total": 89
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -46,18 +46,198 @@
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "total": 22
+      "total": 23
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 46
+      "total": 47
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 25
+      "total": 27
     }
   ],
   "preguntas": [
+    {
+      "id": 999,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 155 de la Constitución Española, ¿qué órgano del Estado debe aprobar por mayoría absoluta las medidas necesarias para obligar a una Comunidad Autónoma al cumplimiento forzoso?",
+      "opciones": [
+        "El Tribunal Constitucional",
+        "El Senado",
+        "El Congreso de los Diputados",
+        "El Consejo de Estado"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 155 de la Constitución Española, se requiere la aprobación por mayoría absoluta del Senado."
+    },
+    {
+      "id": 998,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 22",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 22 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cómo es por regla general la vigilancia del estado de salud de los trabajadores?",
+      "opciones": [
+        "Opcional solo para el personal con discapacidad",
+        "Obligatoria y automática para todos los puestos",
+        "Voluntaria, salvo excepciones legales específicas",
+        "Estrictamente obligatoria para los nuevos contratos"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 22 de la Ley 31/1995, la vigilancia de la salud es de carácter voluntario, salvo en determinados supuestos previstos por ley."
+    },
+    {
+      "id": 997,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 36",
+      "modalidad": "repaso",
+      "pregunta": "Según las características técnicas del papel en los trabajos de oficina, ¿cuál es el gramaje más común para el papel repro o de impresión?",
+      "opciones": [
+        "Entre 20 y 40 gramos.",
+        "Entre 70 y 90 gramos.",
+        "Entre 120 y 150 gramos.",
+        "Entre 50 y 60 gramos."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según los apuntes sobre máquinas y papel, los gramajes más comunes para el papel repro se encuentran entre 70 y 90 gramos."
+    },
+    {
+      "id": 996,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 23",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 23 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cuándo debe la empresa remitir la documentación preventiva a la autoridad laboral?",
+      "opciones": [
+        "Únicamente cuando la autoridad laboral lo solicite",
+        "Al finalizar cada ejercicio fiscal de la empresa",
+        "Cada cinco años de forma obligatoria",
+        "En el momento de cesación de su actividad"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 23 de Tema11 Ley 31 - 1995, en el momento de cesación de su actividad las empresas deben remitir dicha documentación."
+    },
+    {
+      "id": 995,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 76",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 76 del TREBEP, ¿qué titulación se exige para el acceso a los cuerpos o escalas del Grupo B de funcionarios de carrera?",
+      "opciones": [
+        "Título de Bachiller o Técnico.",
+        "Título de Técnico Superior.",
+        "Título universitario de Grado.",
+        "Título de Graduado en ESO."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 76 del TREBEP, para el acceso al Grupo B se exige estar en posesión del título de Técnico Superior."
+    },
+    {
+      "id": 994,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 33",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 33 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿con quién debe llevar a cabo el empresario las consultas en las empresas que cuenten con dichos representantes?",
+      "opciones": [
+        "Con los representantes de los trabajadores.",
+        "Con el servicio de prevención ajeno.",
+        "Con la Inspección de Trabajo.",
+        "Directamente con toda la plantilla."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 33 de la Ley 31/1995 establece que en las empresas con representantes de los trabajadores, las consultas se llevarán a cabo con ellos."
+    },
+    {
+      "id": 993,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 45",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 45 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿a quién corresponde inicialmente la iniciativa para crear entidades locales menores?",
+      "opciones": [
+        "Solo a los vecinos empadronados en el núcleo de población.",
+        "Exclusivamente a la Diputación Provincial correspondiente.",
+        "Únicamente a la Comunidad Autónoma respectiva.",
+        "A la población interesada o al Ayuntamiento correspondiente."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 45 de la Ley 7/1985 (LBRL), la iniciativa corresponde indistintamente a la población o al Ayuntamiento."
+    },
+    {
+      "id": 992,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 135",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el artículo 135 de la Ley 7/1985 (LBRL), ¿qué órgano de los municipios de gran población está habilitado para crear un órgano de gestión tributaria?",
+      "opciones": [
+        "La Intervención General.",
+        "El Alcalde del municipio.",
+        "La Junta de Gobierno Local.",
+        "El Pleno del ayuntamiento."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 135 de la Ley 7/1985 (LBRL), el Pleno de los ayuntamientos de municipios de gran población puede crear este órgano."
+    },
+    {
+      "id": 991,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 43",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 43 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre las características de la atención integral y multidisciplinar a las víctimas de violencia de género:",
+      "opciones": [
+        "La atención debe incluir apoyo a la inserción laboral.",
+        "La atención debe incluir obligatoriamente formación académica.",
+        "Los medios de apoyo deben ser especializados y accesibles.",
+        "La atención debe incluir apoyo a hijas e hijos menores."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El Artículo 43 de la Ley Orgánica 3/2007 de Igualdad no menciona la formación académica como parte de la atención multidisciplinar, sino la información, atención social, psicológica y laboral."
+    },
+    {
+      "id": 990,
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 11 bis",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 11 bis de la Ley 12/2007 de Igualdad de Andalucía, ¿cómo deben adaptar su denominación las entidades a las que se refiere este artículo?",
+      "opciones": [
+        "A un uso comercial y abreviado.",
+        "A los criterios del Defensor del Pueblo.",
+        "A la normativa europea de igualdad.",
+        "A un uso no sexista del lenguaje."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 11 bis.4 de la Ley 12/2007 de Igualdad de Andalucía, dichas entidades deben adaptar su denominación a un uso no sexista del lenguaje."
+    },
+    {
+      "id": 989,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 46",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 46 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo garantizará la Administración de la Junta de Andalucía el acceso a las ayudas a mujeres víctimas de violencia de género?",
+      "opciones": [
+        "Previéndolas presupuestariamente para mujeres sin recursos",
+        "A través de subvenciones que gestionan las empresas privadas",
+        "Exclusivamente mediante donaciones de carácter benéfico",
+        "Mediante ayudas discrecionales que concede el Pleno"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al art. 46 de la Ley Orgánica 3/2007 de Igualdad, las ayudas se preverán presupuestariamente para mujeres sin recursos."
+    },
+    {
+      "id": 988,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 28 ter",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 28 ter de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cómo será satisfecha la indemnización correspondiente a las víctimas?",
+      "opciones": [
+        "Exclusivamente por las Administraciones públicas.",
+        "A cargo del seguro obligatorio de la víctima.",
+        "Por la o las personas civil o penalmente responsables.",
+        "Mediante un fondo especial del Estado directamente."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 28 ter de la Ley Orgánica 1/2004, la indemnización será satisfecha por la o las personas civil o penalmente responsables."
+    },
     {
       "id": 987,
       "tema": "Tema1 - Constitucion",

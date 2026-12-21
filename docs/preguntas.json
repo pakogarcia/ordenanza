@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-21 13:58 UTC",
-  "total_preguntas": 993,
+  "actualizado_utc": "2026-12-21 19:14 UTC",
+  "total_preguntas": 1003,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 84
+      "total": 86
     },
     {
       "nombre": "Tema 14 Cargas",
-      "total": 2
+      "total": 5
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -22,7 +22,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 72
+      "total": 73
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -30,7 +30,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 101
+      "total": 102
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -46,7 +46,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 131
+      "total": 133
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -54,7 +54,7 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 48
+      "total": 49
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
@@ -62,6 +62,156 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1018,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 30",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 30 de la Ley Orgánica 1/2004 contra la Violencia de Género, el Observatorio Estatal de Violencia sobre la Mujer se adscribe a:",
+      "opciones": [
+        "El Ministerio del Interior.",
+        "El Ministerio de Trabajo y Asuntos Sociales.",
+        "El Ministerio de Igualdad exclusivamente.",
+        "La Presidencia del Gobierno."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 30 de la Ley Orgánica 1/2004, el Observatorio Estatal de Violencia sobre la Mujer es un órgano colegiado adscrito al Ministerio de Trabajo y Asuntos Sociales."
+    },
+    {
+      "id": 1017,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 16",
+      "modalidad": "repaso",
+      "pregunta": "Respecto a las características técnicas de la multicopista descritas en el temario, ¿qué tipo de tinta utiliza este equipo para realizar las impresiones?",
+      "opciones": [
+        "Tinta de base acuosa de secado lento.",
+        "Tinta líquida similar a las impresoras de inyección.",
+        "Una pasta grasa de secado ultra rápido.",
+        "Tinta en polvo tipo tóner de alta densidad."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el temario sobre máquinas de oficina, la multicopista utiliza una pasta grasa de secado ultra rápido, similar a las tintas de impresión en offset."
+    },
+    {
+      "id": 1016,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 6",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 6 de Tema11 Ley 31 - 1995, ¿qué órgano regula las normas reglamentarias de seguridad y salud en el trabajo mediante consulta sindical?",
+      "opciones": [
+        "La Inspección de Trabajo.",
+        "El Gobierno.",
+        "Los Servicios de Prevención.",
+        "El Congreso de los Diputados."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 6 de Tema11 Ley 31 - 1995, es el Gobierno quien regula estas materias a través de normas reglamentarias."
+    },
+    {
+      "id": 1015,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 62",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 62 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben negociar las Administraciones públicas con la representación legal de los trabajadores para prevenir el acoso sexual y por razón de sexo?",
+      "opciones": [
+        "Un plan de formación obligatoria",
+        "Un protocolo de actuación",
+        "Un reglamento sancionador de faltas graves",
+        "Un registro de denuncias públicas"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 62 de la Ley Orgánica 3/2007 de Igualdad establece que las Administraciones públicas negociarán un protocolo de actuación para la prevención del acoso sexual y por razón de sexo."
+    },
+    {
+      "id": 1014,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 37",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre características del papel, ¿cómo se denomina aquel que se fabrica con más fibra corta que larga y recibe una capa de recubrimiento para mejorar la impresión?",
+      "opciones": [
+        "Papel continuo",
+        "Papel couché o estucado",
+        "Papel de celulosa pura",
+        "Papel reciclado mate"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al temario de máquinas y papel, el papel estucado o couché se fabrica con más fibra corta y una capa de recubrimiento para mejorar la impresión."
+    },
+    {
+      "id": 1013,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 11",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Un ciudadano acude a la oficina de atención al público preguntando qué es legalmente el Ayuntamiento de Córdoba. Según el artículo 11 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cómo debe responderle el Ordenanza?",
+      "opciones": [
+        "Es un órgano administrativo dependiente de la Diputación Provincial.",
+        "Es la entidad local básica de la organización territorial del Estado.",
+        "Es una empresa pública dedicada a la gestión de servicios básicos.",
+        "Es una asociación privada formada por los vecinos del municipio."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 11 de la Ley 7/1985 de Bases del Régimen Local (LBRL), el Municipio es la entidad local básica de la organización territorial del Estado."
+    },
+    {
+      "id": 1012,
+      "tema": "Tema 14 Cargas",
+      "articulo": "Artículo 2",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 2 de Tema 14 Cargas, señale la afirmación INCORRECTA sobre los umbrales de peso en la manipulación manual:",
+      "opciones": [
+        "Cargas menores de 3 kg quedan totalmente exentas de cualquier riesgo laboral.",
+        "Cargas superiores a 25 kg muy probablemente constituyen riesgo en sí mismas.",
+        "Cargas menores de 3 kg pueden generar trastornos en miembros superiores.",
+        "Cargas superiores a 3 kg pueden entrañar riesgo dorsolumbar si son desfavorables."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Artículo 2 de Tema 14 Cargas, las cargas menores de 3 kg sí pueden generar trastornos musculoesqueléticos por movimientos repetitivos."
+    },
+    {
+      "id": 1011,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 20",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 20 de la Ley Orgánica 3/2007 de Igualdad, ¿qué obligación general tienen los poderes públicos al elaborar estadísticas?",
+      "opciones": [
+        "Eliminar la variable de sexo para garantizar la neutralidad total.",
+        "Realizar estudios estadísticos solo cuando lo solicite el Gobierno.",
+        "Publicar obligatoriamente todas las estadísticas de forma semanal.",
+        "Incluir sistemáticamente la variable de sexo en estudios y datos."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 20 de la Ley Orgánica 3/2007 de Igualdad, los poderes públicos deben incluir sistemáticamente la variable de sexo."
+    },
+    {
+      "id": 1010,
+      "tema": "Tema 14 Cargas",
+      "articulo": "Artículo 3",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 3 de Tema 14 Cargas, ¿cuál es la medida prioritaria que debe adoptar el empresario para prevenir riesgos derivados de la manipulación manual de cargas?",
+      "opciones": [
+        "Evaluar los riesgos de forma inmediata.",
+        "Reducir el peso de las cargas manualmente.",
+        "Evitar la manipulación manual de cargas.",
+        "Formar a los trabajadores en levantamiento."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el Artículo 3 de Tema 14 Cargas, la prioridad es evitar la manipulación manual mediante medidas técnicas u organizativas, como el uso de equipos mecánicos automáticos."
+    },
+    {
+      "id": 1009,
+      "tema": "Tema 14 Cargas",
+      "articulo": "Artículo 4",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 4 de Tema 14 Cargas, ¿qué debe garantizar el empresario a los trabajadores en materia de manipulación manual de cargas?",
+      "opciones": [
+        "Un curso obligatorio de formación superior universitaria.",
+        "Formación e información adecuadas sobre riesgos y medidas.",
+        "Exclusivamente un manual escrito sin demostración práctica.",
+        "Ninguna obligación específica en esta materia."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al Artículo 4 de Tema 14 Cargas, el empresario garantiza formación e información adecuadas sobre riesgos y medidas."
+    },
     {
       "id": 1008,
       "tema": "Tema2 - Ley - 7 - 1985",

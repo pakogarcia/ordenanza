@@ -1,16 +1,20 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-21 07:48 UTC",
-  "total_preguntas": 984,
+  "actualizado_utc": "2026-12-21 13:58 UTC",
+  "total_preguntas": 993,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
       "total": 84
     },
     {
+      "nombre": "Tema 14 Cargas",
+      "total": 2
+    },
+    {
       "nombre": "Tema1 - Constitucion",
-      "total": 300
+      "total": 301
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -26,7 +30,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 100
+      "total": 101
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -38,7 +42,7 @@
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 40
+      "total": 41
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
@@ -50,14 +54,149 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 47
+      "total": 48
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 27
+      "total": 30
     }
   ],
   "preguntas": [
+    {
+      "id": 1008,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 125",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 125 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿quién es el encargado de nombrar a los Tenientes de Alcalde?",
+      "opciones": [
+        "El Alcalde",
+        "Los propios concejales por votación",
+        "El Pleno del Ayuntamiento",
+        "La Junta de Gobierno Local"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 125 de la Ley 7/1985 (LBRL), el Alcalde podrá nombrar a los Tenientes de Alcalde entre los concejales de la Junta de Gobierno."
+    },
+    {
+      "id": 1007,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 152",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 152 de la Constitución Española, ¿por quién es elegido el Presidente de una Comunidad Autónoma?",
+      "opciones": [
+        "Por el Gobierno central a propuesta de las Cortes.",
+        "Por el Tribunal Superior de Justicia autonómico.",
+        "Por la Asamblea de entre sus miembros.",
+        "Por los ciudadanos mediante sufragio universal directo."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 152 de la Constitución Española, el Presidente es elegido por la Asamblea de entre sus miembros."
+    },
+    {
+      "id": 1006,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 7",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 7 de la Ley Orgánica 3/2007 de Igualdad, ¿qué debe desarrollar la Consejería competente en materia de violencia de género?",
+      "opciones": [
+        "Tribunales especiales y específicos dedicados a enjuiciar exclusivamente estos delitos.",
+        "Instrumentos específicos para supervisar, observar y evaluar la efectividad de las medidas.",
+        "Planes económicos anuales obligatorios para todas las empresas de carácter privado.",
+        "Un registro público general con todas las denuncias presentadas en la comunidad autónoma."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 7 de la Ley Orgánica 3/2007 de Igualdad, la Consejería competente desarrollará instrumentos para supervisar, observar y evaluar las medidas contra la violencia de género."
+    },
+    {
+      "id": 1005,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 15",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 15 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué ámbito promoverá actuaciones para la detección precoz de esta violencia?",
+      "opciones": [
+        "Las Administraciones de seguridad.",
+        "Las Administraciones sanitarias.",
+        "Los servicios sociales comunitarios.",
+        "Las corporaciones locales municipales."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 15 de la Ley Orgánica 1/2004, las Administraciones sanitarias promoverán actuaciones para la detección precoz de la violencia de género."
+    },
+    {
+      "id": 1004,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 2",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 2 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿a qué personal se le aplica dicho convenio si prestan servicios en centros o unidades dependientes del Ayuntamiento?",
+      "opciones": [
+        "Al personal laboral fijo, indefinido no fijo y temporal.",
+        "Exclusivamente al personal funcionario de carrera.",
+        "Solo al personal que presta servicios en la Casa Consistorial.",
+        "Solo al personal laboral fijo de la plantilla municipal."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 2 del Convenio Colectivo del Ayuntamiento de Córdoba establece que el convenio se aplica al personal laboral fijo, indefinido no fijo y temporal del Ayuntamiento."
+    },
+    {
+      "id": 1003,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 58",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 58 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre la comisión institucional contra la violencia de género:",
+      "opciones": [
+        "Tiene el objeto de coordinar, impulsar y evaluar acciones contra la violencia de género.",
+        "Estará compuesta únicamente por miembros de las asociaciones de mujeres de Andalucía.",
+        "Estará coordinada por la Consejería competente en materia de violencia de género.",
+        "Su funcionamiento se desarrollará reglamentariamente."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 58 de la Ley Orgánica 3/2007 de Igualdad, la comisión incluye a consejerías, entidades locales y asociaciones de mujeres, no solo a estas últimas."
+    },
+    {
+      "id": 1002,
+      "tema": "Tema 14 Cargas",
+      "articulo": "Artículo 6",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 6 de Tema 14 Cargas, ¿cuál es el peso máximo recomendado en condiciones ideales para la población general al manipular una carga?",
+      "opciones": [
+        "40 kg",
+        "15 kg",
+        "25 kg",
+        "50 kg"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al Artículo 6 de Tema 14 Cargas, el peso máximo recomendado en condiciones ideales para la población general es de 25 kg."
+    },
+    {
+      "id": 1001,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 40",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 40 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe velar la Administración ante el personal que atiende a víctimas de violencia de género?",
+      "opciones": [
+        "Que tengan titulación universitaria específica en psicología clínica.",
+        "Que no estén condenados ni incursos en causas de violencia de género.",
+        "Que pertenezcan exclusivamente al cuerpo de la policía autonómica.",
+        "Que cuenten con una antigüedad mínima de cinco años en el cargo."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al art. 40 de la Ley Orgánica 3/2007, el personal de asistencia no debe estar condenado ni incurso en causas relativas a violencia de género."
+    },
+    {
+      "id": 1000,
+      "tema": "Tema 14 Cargas",
+      "articulo": "Artículo 1",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 1 de Tema 14 Cargas, ¿cuál es el objeto principal de las disposiciones mínimas de seguridad relativas a la manipulación manual?",
+      "opciones": [
+        "Regular el descanso obligatorio de los conductores.",
+        "Determinar el peso máximo de los vehículos pesados.",
+        "Establecer tarifas por el transporte de mercancías.",
+        "Prevenir los riesgos, en particular los dorsolumbares."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El Artículo 1 de Tema 14 Cargas establece las disposiciones mínimas de seguridad y salud ante riesgos dorsolumbares."
+    },
     {
       "id": 999,
       "tema": "Tema1 - Constitucion",

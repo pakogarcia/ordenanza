@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-22 13:58 UTC",
-  "total_preguntas": 1019,
+  "actualizado_utc": "2026-12-22 19:13 UTC",
+  "total_preguntas": 1026,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 90
+      "total": 92
     },
     {
       "nombre": "Tema 14 Cargas",
@@ -18,11 +18,11 @@
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 34
+      "total": 35
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 74
+      "total": 75
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -46,11 +46,11 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 134
+      "total": 136
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "total": 23
+      "total": 24
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
@@ -62,6 +62,111 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1041,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 18",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 18 de la Ley Orgánica 3/2007 de Igualdad, ¿a qué órgano se le da cuenta del informe periódico sobre actuaciones de igualdad?",
+      "opciones": [
+        "Al Consejo de Ministros.",
+        "Al Tribunal Constitucional.",
+        "Al Defensor del Pueblo.",
+        "A las Cortes Generales."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 18 de la Ley Orgánica 3/2007 de Igualdad, del informe periódico se dará cuenta a las Cortes Generales."
+    },
+    {
+      "id": 1040,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 32",
+      "modalidad": "repaso",
+      "pregunta": "En relación con el uso de las máquinas destructoras de papel en las oficinas municipales, ¿cuál es el rango general de velocidad de funcionamiento de estos equipos según el manual de uso?",
+      "opciones": [
+        "Entre 1 y 5 metros por minuto.",
+        "Entre 30 y 60 metros por minuto.",
+        "Entre 15 y 30 metros por minuto.",
+        "Entre 6 y 15 metros por minuto."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el texto sobre el manejo de máquinas destructoras de papel, el funcionamiento de estas máquinas oscila, generalmente, entre los 6 y 15 metros por minuto."
+    },
+    {
+      "id": 1039,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 63",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 63 de la Ley Orgánica 3/2007 de Igualdad, ¿con qué periodicidad deben los Departamentos Ministeriales y Organismos Públicos remitir información sobre la aplicación del principio de igualdad?",
+      "opciones": [
+        "Al menos anualmente.",
+        "Al menos trimestralmente.",
+        "Al menos cada dos años.",
+        "Al menos semestralmente."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 63 de la Ley Orgánica 3/2007 de Igualdad establece que la remisión de información sobre la aplicación del principio de igualdad debe realizarse, al menos, anualmente."
+    },
+    {
+      "id": 1038,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 3",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Tema 10 sobre relaciones con la Administración, si un ciudadano acude a la recepción de un edificio municipal y pregunta: «¿Puede ayudarme a rellenar este impreso?», ¿qué función está realizando el Ordenanza?",
+      "opciones": [
+        "Recepción y acogida",
+        "Orientación e información",
+        "Gestión administrativa",
+        "Asistencia en el derecho de petición"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Tema 10, ayudar a cumplimentar impresos se clasifica dentro de la función de orientación e información al ciudadano."
+    },
+    {
+      "id": 1037,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 5",
+      "modalidad": "negativa",
+      "pregunta": "Según el temario sobre máquinas de oficina y fotocopiadoras, respecto a las fotocopiadoras portátiles o personales, señale la afirmación INCORRECTA:",
+      "opciones": [
+        "Tienen las mismas funciones avanzadas que una fotocopiadora profesional.",
+        "No pueden ampliar ni reducir la imagen de los documentos.",
+        "Son máquinas más pequeñas y fáciles de transportar.",
+        "Solamente realizan copias simples a partir de un original."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el temario de porteros/as del Ayto. de Córdoba, las fotocopiadoras portátiles no tienen tantas funciones como las profesionales y no amplían ni reducen."
+    },
+    {
+      "id": 1036,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 32",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 32 de la Ley 31/1995, ¿qué tienen prohibido hacer las Mutuas Colaboradoras con la Seguridad Social respecto a las actividades mercantiles de prevención?",
+      "opciones": [
+        "Desarrollar funciones de servicios de prevención ajenos.",
+        "Prestar servicios de prevención propios para sus empleados.",
+        "Invertir en empresas cuya actividad no sea la prevención.",
+        "Colaborar con la Seguridad Social en la gestión de bajas."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 32 de la Ley 31/1995 establece expresamente que las Mutuas no pueden desarrollar las funciones de los servicios de prevención ajenos ni participar en el capital de dichas sociedades."
+    },
+    {
+      "id": 1035,
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 6",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 6 de la Ley 12/2007 de Igualdad de Andalucía, ¿qué documento debe integrar el informe de evaluación del impacto de género en los proyectos normativos?",
+      "opciones": [
+        "En el plan general de urbanismo municipal.",
+        "En los presupuestos anuales de la comunidad.",
+        "En la Memoria de Análisis de Impacto Normativo.",
+        "En un registro público independiente."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El art. 6 de la Ley 12/2007 de Igualdad de Andalucía establece que el informe de evaluación de impacto de género se integra en la citada Memoria (MAIN)."
+    },
     {
       "id": 1034,
       "tema": "Tema2 - Ley - 7 - 1985",

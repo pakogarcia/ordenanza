@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-21 19:14 UTC",
-  "total_preguntas": 1003,
+  "actualizado_utc": "2026-12-22 07:49 UTC",
+  "total_preguntas": 1009,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 86
+      "total": 87
     },
     {
       "nombre": "Tema 14 Cargas",
@@ -14,7 +14,7 @@
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 301
+      "total": 302
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -38,7 +38,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 89
+      "total": 92
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -46,7 +46,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 133
+      "total": 134
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -62,6 +62,96 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1024,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 154",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 154 de la Constitución Española, ¿quién nombra al Delegado del Gobierno en una Comunidad Autónoma?",
+      "opciones": [
+        "El Rey a propuesta del Parlamento.",
+        "Las Cortes Generales.",
+        "El Presidente de la Comunidad Autónoma.",
+        "El Gobierno."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 154 de la Constitución Española establece que un Delegado nombrado por el Gobierno dirigirá la Administración del Estado en el territorio de la Comunidad Autónoma."
+    },
+    {
+      "id": 1023,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 13",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el manual de mantenimiento de fotocopiadoras, si al intentar realizar una copia el indicador de la máquina muestra el mensaje de \"atasco de papel\", ¿qué debe hacer el Ordenanza encargado del equipo?",
+      "opciones": [
+        "Proceder a revisar si existe alguna obstrucción de papel.",
+        "Avisar inmediatamente al servicio técnico oficial.",
+        "Apagar la máquina y esperar a que se enfríe.",
+        "Cambiar el cartucho de tóner por uno nuevo."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el tema de máquinas y papel, ante el indicador de atasco de papel, es necesario proceder a revisar si hay alguna obstrucción de papel en la máquina."
+    },
+    {
+      "id": 1022,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 26",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 26 del TREBEP, señale la afirmación INCORRECTA sobre las retribuciones de los funcionarios en prácticas:",
+      "opciones": [
+        "Las Administraciones Públicas determinarán dichas retribuciones.",
+        "Corresponderán como máximo al sueldo del Subgrupo en que aspiren a ingresar.",
+        "Se aplican cuando no tengan subgrupo al sueldo del Grupo en que aspiren a ingresar.",
+        "Corresponderán como mínimo al sueldo del Subgrupo en que aspiren a ingresar."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 26 del TREBEP, las retribuciones son como mínimo las del sueldo del Subgrupo o Grupo, nunca como máximo."
+    },
+    {
+      "id": 1021,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 28",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 28 de el TREBEP (Estatuto Básico del Empleado Público), ¿qué percibirán los funcionarios en relación con sus desplazamientos y cometidos?",
+      "opciones": [
+        "Un suplemento salarial fijo mensual por movilidad.",
+        "Las indemnizaciones correspondientes por razón del servicio.",
+        "Una gratificación extraordinaria por cada viaje realizado.",
+        "La devolución íntegra de todos sus gastos personales."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 28 de el TREBEP (Estatuto Básico del Empleado Público), los funcionarios percibirán las indemnizaciones correspondientes por razón del servicio."
+    },
+    {
+      "id": 1020,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 14",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 14 de la Ley Orgánica 3/2007 de Igualdad, ¿cuál de los siguientes es un criterio general de actuación de los Poderes Públicos?",
+      "opciones": [
+        "La supresión total de las medidas de acción positiva para colectivos.",
+        "La eliminación de cualquier tipo de permiso de paternidad o lactancia.",
+        "La prohibición absoluta de contratar a mujeres en el sector público.",
+        "La protección de la maternidad y la asunción de los efectos del embarazo."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 14.7 de la Ley Orgánica 3/2007 de Igualdad, la protección de la maternidad es un criterio general de actuación de los Poderes Públicos."
+    },
+    {
+      "id": 1019,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 70",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 70 del TREBEP (Estatuto Básico del Empleado Público), ¿cuál es el plazo improrrogable para desarrollar la ejecución de la Oferta de empleo público?",
+      "opciones": [
+        "Un año",
+        "Cuatro años",
+        "Tres años",
+        "Dos años"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 70 del TREBEP (Estatuto Básico del Empleado Público) establece que la ejecución de la oferta de empleo público debe desarrollarse en el plazo improrrogable de tres años."
+    },
     {
       "id": 1018,
       "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",

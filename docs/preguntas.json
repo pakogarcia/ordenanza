@@ -1,28 +1,28 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-22 07:49 UTC",
-  "total_preguntas": 1009,
+  "actualizado_utc": "2026-12-22 13:58 UTC",
+  "total_preguntas": 1019,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 87
+      "total": 90
     },
     {
       "nombre": "Tema 14 Cargas",
-      "total": 5
+      "total": 6
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 302
+      "total": 303
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 33
+      "total": 34
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 73
+      "total": 74
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -30,7 +30,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 102
+      "total": 104
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -54,7 +54,7 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 49
+      "total": 50
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
@@ -62,6 +62,156 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1034,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 123",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 123 de la Ley 7/1985 (LBRL), ¿cuál de las siguientes atribuciones corresponde específicamente al Pleno del Ayuntamiento?",
+      "opciones": [
+        "El nombramiento libre de los Tenientes de Alcalde.",
+        "La aprobación inicial del planeamiento general urbanístico.",
+        "La dirección de la administración ejecutiva municipal.",
+        "La jefatura superior de todo el personal del Ayuntamiento."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 123.1.i de la Ley 7/1985 (LBRL), la aprobación inicial del planeamiento general corresponde al Pleno."
+    },
+    {
+      "id": 1033,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 12",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre manejo de máquinas de oficina, ¿qué precaución especial debe adoptarse al retirar el papel atascado?",
+      "opciones": [
+        "Debe dejarse enfriar la máquina durante al menos dos horas antes de tocarla.",
+        "Se debe retirar siempre con herramientas metálicas para no quemarse las manos.",
+        "Hay que tener precaución con el fusor debido a la alta temperatura que adquiere.",
+        "Debe desconectarse totalmente la máquina de la red eléctrica antes de abrirla."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el manual de máquinas de oficina, debe extremarse la precaución con el fusor por la alta temperatura que adquiere durante el funcionamiento."
+    },
+    {
+      "id": 1032,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 6",
+      "modalidad": "repaso",
+      "pregunta": "Según la normativa sobre accesibilidad y relación con la Administración, ¿en cuántas modalidades sensoriales debe ofrecerse al menos la información relevante?",
+      "opciones": [
+        "Obligatoriamente en las tres modalidades.",
+        "Exclusivamente en formato acústico y visual.",
+        "Al menos en dos de las tres modalidades.",
+        "En una única modalidad elegida libremente."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el temario sobre accesibilidad y atención ciudadana, la información relevante debe ofrecerse, al menos, en dos de las tres modalidades sensoriales (visual, acústica o táctil)."
+    },
+    {
+      "id": 1031,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 11",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 11 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿a qué organismos debe trasladar la Inspección de Trabajo la información obtenida sobre riesgos laborales?",
+      "opciones": [
+        "Al Ministerio de Hacienda y a la Seguridad Social.",
+        "A la autoridad sanitaria y a la Administración de industria.",
+        "A los sindicatos y a las asociaciones empresariales.",
+        "A la policía local y a los servicios de emergencia."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 11 de la Ley 31/1995, la información de la Inspección de Trabajo se pone en conocimiento de la autoridad sanitaria y de la Administración competente en materia de industria."
+    },
+    {
+      "id": 1030,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 16",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 16 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué órgano emite un informe anual que es remitido al Observatorio Estatal?",
+      "opciones": [
+        "El Consejo de Ministros.",
+        "La Comisión contra la Violencia de Género del Consejo Interterritorial.",
+        "El Defensor del Pueblo.",
+        "El Observatorio Estatal de la Violencia sobre la Mujer."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 16 de la Ley Orgánica 1/2004, la Comisión emite un informe anual remitido al Observatorio Estatal y al Pleno del Consejo."
+    },
+    {
+      "id": 1029,
+      "tema": "Tema 14 Cargas",
+      "articulo": "Artículo 5",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Artículo 5 de Tema 14 Cargas, cuando un trabajador de servicios auxiliares efectúa propuestas para mejorar su seguridad y salud, ¿en qué se basa este derecho?",
+      "opciones": [
+        "En la ordenanza general de la policía local.",
+        "En el artículo 18.2 de la LPRL.",
+        "En un acuerdo interno de la junta de personal.",
+        "En las normas de régimen interior del ayuntamiento."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El Artículo 5 de Tema 14 Cargas establece que la consulta y participación se realiza conforme al art. 18.2 LPRL sobre propuestas de mejora."
+    },
+    {
+      "id": 1028,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 130",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 130 de la Ley 7/1985 de Bases del Régimen Local (LBRL), señale la afirmación INCORRECTA sobre los órganos superiores y directivos municipales:",
+      "opciones": [
+        "El Alcalde tiene la consideración de órgano superior municipal.",
+        "Los miembros de la Junta de Gobierno Local son órganos superiores.",
+        "El interventor general municipal es un órgano superior.",
+        "El Secretario general del Pleno es un órgano directivo."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El interventor general municipal está clasificado como órgano directivo, no como órgano superior, según el Artículo 130 de la Ley 7/1985 de Bases del Régimen Local (LBRL)."
+    },
+    {
+      "id": 1027,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 15",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre máquinas reproductoras y papel para multicopistas, ¿cuál de los siguientes NO es un elemento básico de una multicopista?",
+      "opciones": [
+        "Un sistema porta clichés",
+        "Un sistema de cilindros necesarios",
+        "Un sistema de admisión de papel",
+        "Un sistema de escaneo automático de documentos"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Temario de Porteros/as del Ayto. de Córdoba, los elementos básicos son admisión de papel, porta clichés, entintado y cilindros."
+    },
+    {
+      "id": 1026,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 27",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 27 de la Constitución Española, ¿qué características definen a la enseñanza básica?",
+      "opciones": [
+        "Es gratuita pero no obligatoria.",
+        "Es obligatoria y de pago.",
+        "Es obligatoria y gratuita.",
+        "Es voluntaria y gratuita."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 27 de la Constitución Española establece en su apartado 4 que la enseñanza básica es obligatoria y gratuita."
+    },
+    {
+      "id": 1025,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 38",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre tipos de papel, ¿cuál es la velocidad máxima de producción que puede alcanzar la máquina en el caso del papel tissue?",
+      "opciones": [
+        "Hasta 2.000 metros por minuto.",
+        "Hasta 1.000 metros por minuto.",
+        "Hasta 500 metros por minuto.",
+        "Hasta 3.000 metros por minuto."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al temario de Porteros/as del Ayuntamiento de Córdoba, el papel tissue se produce a una velocidad máxima de 2.000 metros por minuto."
+    },
     {
       "id": 1024,
       "tema": "Tema1 - Constitucion",

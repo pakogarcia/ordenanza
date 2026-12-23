@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-23 13:58 UTC",
-  "total_preguntas": 1041,
+  "actualizado_utc": "2026-12-23 19:15 UTC",
+  "total_preguntas": 1049,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 93
+      "total": 95
     },
     {
       "nombre": "Tema 14 Cargas",
-      "total": 7
+      "total": 8
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -30,7 +30,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 104
+      "total": 105
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -38,7 +38,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 94
+      "total": 95
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -50,7 +50,7 @@
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "total": 25
+      "total": 26
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
@@ -58,10 +58,130 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 31
+      "total": 33
     }
   ],
   "preguntas": [
+    {
+      "id": 1064,
+      "tema": "Tema 14 Cargas",
+      "articulo": "Artículo 3",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 3 de Tema 14 Cargas sobre obligaciones del empresario, ¿qué medida debe adoptar el empresario en primer lugar para evitar riesgos?",
+      "opciones": [
+        "Evaluar los riesgos exclusivamente",
+        "Formar obligatoriamente a los trabajadores",
+        "Reducir la carga de trabajo",
+        "Evitar la manipulación manual con equipos mecánicos"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Artículo 3 de Tema 14 Cargas, el empresario debe adoptar medidas para evitar la manipulación manual."
+    },
+    {
+      "id": 1063,
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 11 bis",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 11 bis de la Ley 12/2007 de Igualdad de Andalucía, las federaciones deportivas, colegios profesionales y corporaciones de derecho público deben adaptar su denominación a:",
+      "opciones": [
+        "El catálogo autonómico de profesiones y deportes.",
+        "La denominación oficial aprobada por el Consejo de Gobierno.",
+        "Un uso no sexista del lenguaje.",
+        "Los criterios exclusivos que fije cada entidad privada."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 11 bis de la Ley 12/2007 de Igualdad de Andalucía, las entidades reguladas en dicho artículo deberán adaptar su denominación a un uso no sexista del lenguaje."
+    },
+    {
+      "id": 1062,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 28",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 28 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿en qué municipios podrán establecerse sistemas de gestión colaborativa?",
+      "opciones": [
+        "En municipios determinados de menos de 20.000 habitantes.",
+        "En municipios de más de 50.000 habitantes.",
+        "En cualquier municipio sin límite de población.",
+        "En todas las capitales de provincia españolas."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 28 de la Ley 7/1985 (LBRL), se prevé en municipios determinados de menos de 20.000 habitantes."
+    },
+    {
+      "id": 1061,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 53",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el artículo 53 de la Ley Orgánica 3/2007 de Igualdad, si una trabajadora municipal víctima de violencia de género llega tarde al puesto, sus faltas se consideran:",
+      "opciones": [
+        "Injustificadas si no aporta parte médico.",
+        "Justificadas, comunicándolo a la mayor brevedad.",
+        "Faltas disciplinarias leves.",
+        "Permisos retribuidos de carácter especial."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 53 de la Ley Orgánica 3/2007 de Igualdad, las ausencias o faltas de puntualidad se consideran justificadas."
+    },
+    {
+      "id": 1060,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 55",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 55 del TREBEP (Estatuto Básico del Empleado Público), señale la afirmación INCORRECTA sobre los principios rectores para el acceso al empleo público:",
+      "opciones": [
+        "Se debe garantizar la adecuación entre el proceso y las tareas a desarrollar.",
+        "La discrecionalidad técnica de los órganos de selección no es necesaria.",
+        "El acceso debe basarse en los principios de igualdad, mérito y capacidad.",
+        "Los procesos selectivos deben garantizar la publicidad de las convocatorias."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 55 del TREBEP establece expresamente que la independencia y discrecionalidad técnica de los órganos de selección es uno de los principios rectores obligatorios."
+    },
+    {
+      "id": 1059,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 45",
+      "modalidad": "directa",
+      "pregunta": "Según la norma ISO 216 sobre tamaños de papel de la serie A, ¿cuál es la superficie exacta que corresponde al tamaño A0?",
+      "opciones": [
+        "Un metro y medio cuadrado.",
+        "Dos metros cuadrados.",
+        "Medio metro cuadrado.",
+        "Un metro cuadrado."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según la norma ISO 216 sobre los tamaños de la serie A de papel, el tamaño A0 tiene una superficie exacta de 1 metro cuadrado."
+    },
+    {
+      "id": 1058,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 29 bis",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 29 bis de la Ley Orgánica 3/2007 de Igualdad, ¿qué Administración garantizará la protección social ante la violencia de género en la infancia?",
+      "opciones": [
+        "La Administración General del Estado",
+        "El Ayuntamiento del municipio de residencia",
+        "La Administración de la Junta de Andalucía",
+        "La Diputación Provincial correspondiente"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 29 bis de la Ley Orgánica 3/2007, la Administración de la Junta de Andalucía garantiza dicha protección social."
+    },
+    {
+      "id": 1057,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 42",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre materiales de papel y cartón, ¿qué elemento es el que aporta la resistencia característica al cartón formado por tres capas?",
+      "opciones": [
+        "La capa interior ondulada.",
+        "Las dos capas exteriores lisas.",
+        "El estucado de la cara externa.",
+        "La fibra virgen de su composición."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el temario de materiales, el cartón consta de dos capas exteriores lisas y una interior ondulada, siendo esta última la que aporta la resistencia que lo caracteriza."
+    },
     {
       "id": 1056,
       "tema": "Tema11 Ley 31 - 1995",

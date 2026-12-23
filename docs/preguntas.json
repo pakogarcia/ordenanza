@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-22 19:13 UTC",
-  "total_preguntas": 1026,
+  "actualizado_utc": "2026-12-23 07:48 UTC",
+  "total_preguntas": 1034,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 92
+      "total": 93
     },
     {
       "nombre": "Tema 14 Cargas",
@@ -14,7 +14,7 @@
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 303
+      "total": 304
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -22,7 +22,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 75
+      "total": 76
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -38,7 +38,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 92
+      "total": 93
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -46,22 +46,142 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 136
+      "total": 137
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "total": 24
+      "total": 25
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 50
+      "total": 51
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 30
+      "total": 31
     }
   ],
   "preguntas": [
+    {
+      "id": 1049,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 46",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 46 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se garantiza el acceso a las ayudas económicas para las mujeres víctimas de violencia de género?",
+      "opciones": [
+        "Mediante aportaciones voluntarias de entidades privadas colaboradoras.",
+        "Mediante subvenciones discrecionales a juicio de cada administración.",
+        "A través de dotaciones presupuestarias que garanticen el acceso a mujeres sin recursos.",
+        "A través de un fondo especial sufragado exclusivamente por donaciones."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 46 de la Ley Orgánica 3/2007 de Igualdad, las dotaciones presupuestarias deben recoger previsiones suficientes para mujeres sin recursos."
+    },
+    {
+      "id": 1048,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 28 ter",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 28 ter de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿cómo se garantiza el derecho a la reparación de las víctimas?",
+      "opciones": [
+        "Exclusivamente mediante acciones de reparación simbólica en los medios públicos.",
+        "A través de indemnización, recuperación integral, reparación simbólica y no repetición.",
+        "Incluyendo únicamente la indemnización económica por los daños materiales.",
+        "Mediante ayudas económicas directas gestionadas por el Ministerio del Interior."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 28 ter de la Ley Orgánica 1/2004 establece que la reparación comprende indemnización, recuperación, reparación simbólica y garantías de no repetición."
+    },
+    {
+      "id": 1047,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 9",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 9 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se considera el trato adverso o efecto negativo sufrido por presentar una denuncia para impedir la discriminación?",
+      "opciones": [
+        "Un supuesto de discriminación por razón de sexo.",
+        "Una medida sancionadora justificada de la empresa.",
+        "Una simple discrepancia laboral sin relevancia jurídica.",
+        "Un conflicto administrativo de carácter menor."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 9 de la Ley Orgánica 3/2007 de Igualdad, se considera discriminación por razón de sexo cualquier trato adverso por presentar denuncias para exigir igualdad."
+    },
+    {
+      "id": 1046,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 30",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 30 de la Constitución Española, si un ciudadano pregunta en conserjería sobre quién regula las obligaciones militares y la posible prestación social sustitutoria, ¿qué debe responder el ordenanza?",
+      "opciones": [
+        "El Gobierno de la Nación.",
+        "El Ministerio de Defensa.",
+        "La ley.",
+        "El Alcalde del Ayuntamiento."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 30 de la Constitución Española establece expresamente que la ley es la encargada de fijar las obligaciones militares y regular la prestación social sustitutoria."
+    },
+    {
+      "id": 1045,
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 33",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 33 de la Ley 12/2007 de Igualdad de Andalucía, señale la afirmación INCORRECTA sobre la protección frente al acoso:",
+      "opciones": [
+        "Incluye la protección frente al acoso sexual.",
+        "La Junta adoptará medidas de protección eficaz.",
+        "Incluye la protección frente al acoso por razón de sexo.",
+        "Solo se aplica en el ámbito de las empresas privadas."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Artículo 33 de la Ley 12/2007, la protección se aplica tanto en la Administración Pública como en empresas privadas."
+    },
+    {
+      "id": 1044,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 19",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 19 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿sobre quién recae en ningún caso el coste de la formación preventiva de los trabajadores?",
+      "opciones": [
+        "Sobre el órgano de representación sindical.",
+        "Sobre los trabajadores en ningún caso.",
+        "Sobre los servicios de prevención ajenos.",
+        "Sobre la empresa organizadora."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 19 de la Ley 31/1995, la formación preventiva se imparte dentro de la jornada y su coste no recaerá en ningún caso sobre los trabajadores."
+    },
+    {
+      "id": 1043,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 8",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 8 del TREBEP (Estatuto Básico del Empleado Público), ¿cuál de los siguientes grupos NO se incluye en la clasificación de los empleados públicos?",
+      "opciones": [
+        "Funcionarios de carrera",
+        "Personal eventual",
+        "Personal de confianza externa",
+        "Funcionarios interinos"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 8 del TREBEP (Estatuto Básico del Empleado Público) clasifica a los empleados públicos en funcionarios de carrera, interinos, personal laboral y personal eventual."
+    },
+    {
+      "id": 1042,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 28",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre máquinas y manejo de fax en el Ayuntamiento de Córdoba, ¿qué tipo de papel utilizaban los faxes más antiguos?",
+      "opciones": [
+        "Papel térmico, en rollos de diversos tamaños.",
+        "Papel vegetal especial para la transmisión de planos.",
+        "Papel continuo troquelado para impresoras matriciales.",
+        "Papel satinado de alto gramaje para fotocopiadoras."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al temario de máquinas de oficina (Ayuntamiento de Córdoba), los faxes más antiguos utilizaban papel térmico en rollos."
+    },
     {
       "id": 1041,
       "tema": "Tema6 - Igualdad - 3 - 2007",

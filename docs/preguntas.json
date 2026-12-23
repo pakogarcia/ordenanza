@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-23 07:48 UTC",
-  "total_preguntas": 1034,
+  "actualizado_utc": "2026-12-23 13:58 UTC",
+  "total_preguntas": 1041,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
@@ -10,7 +10,7 @@
     },
     {
       "nombre": "Tema 14 Cargas",
-      "total": 6
+      "total": 7
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -22,7 +22,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 76
+      "total": 78
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -38,7 +38,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 93
+      "total": 94
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -46,7 +46,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 137
+      "total": 140
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -62,6 +62,111 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1056,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 33",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 33 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿con quién debe llevar a cabo el empresario las consultas en aquellas empresas que cuenten con representantes de los trabajadores?",
+      "opciones": [
+        "Con el servicio de prevención ajeno contratado.",
+        "Con los representantes de los trabajadores.",
+        "Con la Inspección de Trabajo y Seguridad Social.",
+        "Directamente con todos los trabajadores de la empresa."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 33 de la Ley 31/1995, en las empresas que cuenten con representantes de los trabajadores, las consultas se llevarán a cabo con dichos representantes."
+    },
+    {
+      "id": 1055,
+      "tema": "Tema 14 Cargas",
+      "articulo": "Artículo 6",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 6 de Tema 14 Cargas, ¿cuál es el peso máximo recomendado en condiciones ideales para la población general en tareas de levantamiento?",
+      "opciones": [
+        "40 kg",
+        "50 kg",
+        "25 kg",
+        "15 kg"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al Artículo 6 de Tema 14 Cargas, el peso máximo recomendado en condiciones ideales para la población en general es de 25 kg."
+    },
+    {
+      "id": 1054,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 23",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 23 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cuándo debe la empresa remitir a la autoridad laboral la documentación preventiva?",
+      "opciones": [
+        "Cada cinco años obligatoriamente.",
+        "En el momento de cesación de su actividad.",
+        "Al finalizar cada ejercicio fiscal.",
+        "Solo tras una inspección de trabajo."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 23 de la Ley 31/1995, en el momento de cesación de su actividad las empresas deben remitir la documentación a la autoridad laboral."
+    },
+    {
+      "id": 1053,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 25",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 25 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben fomentar las Administraciones públicas en la educación superior respecto a la igualdad?",
+      "opciones": [
+        "La enseñanza y la investigación sobre el significado y alcance de la igualdad.",
+        "Unicamente la enseñanza media obligatoria.",
+        "Unicamente charlas informativas breves para el personal.",
+        "Exclusivamente cursos de postgrado para altos cargos."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al art. 25 de la Ley Orgánica 3/2007 de Igualdad, las Administraciones fomentarán la enseñanza y la investigación sobre la igualdad."
+    },
+    {
+      "id": 1052,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 57",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 57 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre la conciliación y provisión de puestos de trabajo:",
+      "opciones": [
+        "Se valorará el trabajo desarrollado por el candidato.",
+        "Se computará el tiempo en situaciones de conciliación.",
+        "Se valorarán los méritos del tiempo en dichas situaciones.",
+        "Se excluirá el tiempo de conciliación de la valoración."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El Artículo 57 de la Ley Orgánica 3/2007 de Igualdad establece que sí se debe computar el tiempo de conciliación para la valoración de méritos y trabajo desarrollado, no excluirlo."
+    },
+    {
+      "id": 1051,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 12",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 12 de el TREBEP (Estatuto Básico del Empleado Público), el personal eventual realiza funciones expresamente calificadas de:",
+      "opciones": [
+        "Carrera administrativa ordinaria y permanente.",
+        "Inspección de servicios municipales.",
+        "Confianza o asesoramiento especial.",
+        "Secretaría de órganos de gobierno."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 12 de el TREBEP (Estatuto Básico del Empleado Público), el personal eventual realiza funciones de confianza o asesoramiento especial."
+    },
+    {
+      "id": 1050,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 12",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 12 de la Ley Orgánica 3/2007 de Igualdad, ¿quién está legitimado en los litigios sobre acoso sexual y por razón de sexo?",
+      "opciones": [
+        "Cualquier ciudadano con interés legítimo en la defensa de la igualdad.",
+        "La persona acosada será la única legitimada en dichos litigios.",
+        "El Ministerio Fiscal actuando de oficio en todos los supuestos.",
+        "Las asociaciones de mujeres legalmente constituidas exclusivamente."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 12.3 de la Ley Orgánica 3/2007 de Igualdad, la persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso por razón de sexo."
+    },
     {
       "id": 1049,
       "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",

@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-23 19:15 UTC",
-  "total_preguntas": 1049,
+  "actualizado_utc": "2026-12-24 07:47 UTC",
+  "total_preguntas": 1057,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 95
+      "total": 97
     },
     {
       "nombre": "Tema 14 Cargas",
-      "total": 8
+      "total": 9
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -34,15 +34,15 @@
     },
     {
       "nombre": "Tema3 - RD - 2568",
-      "total": 25
+      "total": 26
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 95
+      "total": 96
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 41
+      "total": 42
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
@@ -54,7 +54,7 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 51
+      "total": 53
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
@@ -62,6 +62,126 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1072,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 15",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 15 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿dónde promoverán las Administraciones sanitarias actuaciones para la detección precoz?",
+      "opciones": [
+        "Exclusivamente en los centros de atención primaria locales.",
+        "En los colegios oficiales de médicos y enfermeros provinciales.",
+        "En las comisiones informativas de los ayuntamientos de la zona.",
+        "En el Consejo Interterritorial del Sistema Nacional de Salud."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El art. 15 de la LO 1/2004 establece que las Administraciones sanitarias actuarán en el seno del Consejo Interterritorial del Sistema Nacional de Salud."
+    },
+    {
+      "id": 1071,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 2",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 2 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿a qué personal laboral se aplica dicho convenio?",
+      "opciones": [
+        "A todo el personal funcionario y laboral del Ayuntamiento de Córdoba.",
+        "Únicamente al personal laboral fijo de la plantilla municipal.",
+        "Exclusivamente al personal laboral temporal con contrato superior a un año.",
+        "Al personal laboral fijo, indefinido no fijo y temporal del Ayuntamiento."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 2 del Convenio Colectivo del Ayuntamiento de Córdoba regula su ámbito personal incluyendo al personal laboral fijo, indefinido no fijo y temporal."
+    },
+    {
+      "id": 1070,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 41",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre reprografía y tipos de papel, ¿qué característica principal define al papel vegetal o sulfurizado?",
+      "opciones": [
+        "Llevar incorporada una cinta de pegamento que no deja rastros.",
+        "Su impermeabilidad a los cuerpos grasos y resistencia a la humedad.",
+        "Estar formado siempre por tres capas de material reciclado.",
+        "Su fabricación exclusivamente con pasta cruda sin blanquear."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el temario de ordenanza sobre tipos de papel, el papel vegetal se caracteriza por su impermeabilidad a los cuerpos grasos."
+    },
+    {
+      "id": 1069,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 22",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Una ciudadana víctima de violencia de género acude a la oficina de atención al ciudadano preguntando por ayudas para emprender. Según el art. 22 de la Ley Orgánica 1/2004, ¿qué debe incluir el programa de acción específico para ella?",
+      "opciones": [
+        "Una ayuda económica mensual fija sin necesidad de estar inscrita como demandante.",
+        "La adjudicación directa de un puesto de trabajo en el Ayuntamiento.",
+        "La concesión automática de una vivienda protegida en el municipio.",
+        "Medidas para favorecer el inicio de una nueva actividad por cuenta propia."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 22 de la Ley Orgánica 1/2004, el programa de acción específico para víctimas de violencia de género incluye medidas para favorecer el inicio de una actividad por cuenta propia."
+    },
+    {
+      "id": 1068,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 11",
+      "modalidad": "negativa",
+      "pregunta": "Sobre el mantenimiento y limpieza de las fotocopiadoras en el ámbito municipal, señale la afirmación INCORRECTA:",
+      "opciones": [
+        "El personal ordenanza debe limpiar el interior de la máquina semanalmente.",
+        "Para limpiar el exterior, debemos apagarla y desconectarla de la luz.",
+        "La limpieza interior de la máquina siempre la realizará un técnico.",
+        "La limpieza exterior se realizará con un paño humedecido, no mojado."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el tema sobre máquinas y papel, el personal nunca debe manipular la parte interior de la fotocopiadora, siendo esta tarea exclusiva de un técnico cualificado."
+    },
+    {
+      "id": 1067,
+      "tema": "Tema3 - RD - 2568",
+      "articulo": "Artículo 33",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 33 del RD 2568/1986 (ROF), ¿qué tratamiento corresponde a los Alcaldes de las demás capitales de provincia?",
+      "opciones": [
+        "Ilustrísima",
+        "Señoría",
+        "Excelentísimo Señor",
+        "Excelencia"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 33 del RD 2568/1986 (ROF), los Alcaldes de las demás capitales de provincia tienen tratamiento de Ilustrísima."
+    },
+    {
+      "id": 1066,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 13",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 13 de el TREBEP (Estatuto Básico del Empleado Público), ¿a qué principios debe atender la designación del personal directivo profesional?",
+      "opciones": [
+        "Únicamente a la afiliación política y sindical.",
+        "A la libre designación directa sin requisitos.",
+        "A mérito, capacidad y criterios de idoneidad.",
+        "Exclusivamente a criterios de antigüedad."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 13 de el TREBEP (Estatuto Básico del Empleado Público), la designación atenderá a mérito, capacidad e idoneidad."
+    },
+    {
+      "id": 1065,
+      "tema": "Tema 14 Cargas",
+      "articulo": "Artículo 2",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 2 de Tema 14 Cargas, ¿a partir de qué peso se considera que una carga muy probablemente constituye un riesgo en sí misma?",
+      "opciones": [
+        "Más de 50 kg.",
+        "Más de 25 kg.",
+        "Más de 10 kg.",
+        "Más de 3 kg."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 2 de Tema 14 Cargas, las cargas superiores a 25 kg muy probablemente constituyen un riesgo en sí mismas para la salud laboral."
+    },
     {
       "id": 1064,
       "tema": "Tema 14 Cargas",

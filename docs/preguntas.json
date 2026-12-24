@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-24 07:47 UTC",
-  "total_preguntas": 1057,
+  "actualizado_utc": "2026-12-24 13:58 UTC",
+  "total_preguntas": 1064,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
@@ -14,7 +14,7 @@
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 304
+      "total": 306
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -38,7 +38,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 96
+      "total": 100
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -46,7 +46,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 140
+      "total": 141
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -62,6 +62,111 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1079,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 152",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 152 de la Constitución Española, ¿cómo se elige al Presidente de una Comunidad Autónoma?",
+      "opciones": [
+        "Por sufragio universal directo de todos los ciudadanos.",
+        "Por votación directa de los concejales de los municipios.",
+        "Por designación directa del Gobierno central del Estado.",
+        "Por la Asamblea de entre sus miembros y nombrado por el Rey."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 152 de la Constitución Española, el Presidente es elegido por la Asamblea de entre sus miembros y nombrado por el Rey."
+    },
+    {
+      "id": 1078,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 28",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 28 de el TREBEP (Estatuto Básico del Empleado Público), ¿qué percibirán los funcionarios por razón del servicio?",
+      "opciones": [
+        "Un plus de transporte mensual fijo.",
+        "Dietas extraordinarias por desplazamiento.",
+        "Indemnizaciones correspondientes por razón del servicio.",
+        "Compensaciones en días de descanso obligatorio."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Los funcionarios percibirán las indemnizaciones correspondientes por razón del servicio, según el artículo 28 de el TREBEP (Estatuto Básico del Empleado Público)."
+    },
+    {
+      "id": 1077,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 26",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 26 del TREBEP (Estatuto Básico del Empleado Público), ¿cuál es la retribución mínima que percibirán los funcionarios en prácticas durante su periodo de formación?",
+      "opciones": [
+        "El 50 por ciento de las retribuciones básicas.",
+        "El sueldo del grupo o subgrupo al que aspiran a ingresar.",
+        "Las retribuciones íntegras del puesto de trabajo.",
+        "El salario mínimo interprofesional."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 26 del TREBEP (Estatuto Básico del Empleado Público) establece que los funcionarios en prácticas percibirán, como mínimo, el sueldo del grupo o subgrupo al que aspiran a ingresar."
+    },
+    {
+      "id": 1076,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 21",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 21 del TREBEP, ¿dónde deben reflejarse las cuantías y los incrementos de las retribuciones de los empleados públicos para cada ejercicio presupuestario?",
+      "opciones": [
+        "En el convenio colectivo municipal.",
+        "En la correspondiente ley de presupuestos.",
+        "En los presupuestos del Estado exclusivamente.",
+        "En un decreto firmado por el Alcalde."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 21 del TREBEP, las cuantías e incrementos retributivos se reflejan en la correspondiente ley de presupuestos."
+    },
+    {
+      "id": 1075,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 23",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 23 de el TREBEP (Estatuto Básico del Empleado Público), señale la afirmación INCORRECTA sobre las retribuciones básicas:",
+      "opciones": [
+        "Se fijan en la Ley de Presupuestos Generales del Estado.",
+        "Los trienios consisten en una cantidad por cada tres años de servicio.",
+        "Están integradas por el sueldo y los trienios.",
+        "Incluyen los complementos de productividad y destino."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Artículo 23 de el TREBEP (Estatuto Básico del Empleado Público), las retribuciones básicas solo incluyen el sueldo y los trienios, no los complementos."
+    },
+    {
+      "id": 1074,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 23",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 23 de la Ley Orgánica 3/2007 de Igualdad, ¿qué fines debe incluir expresamente el sistema educativo?",
+      "opciones": [
+        "La educación en el respeto de los derechos y libertades fundamentales.",
+        "La supresión de toda actividad extraescolar mixta.",
+        "La formación exclusiva en materias técnicas y científicas.",
+        "La enseñanza obligatoria de la igualdad salarial y laboral."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 23 de la Ley Orgánica 3/2007 de Igualdad, el sistema educativo incluirá el respeto a los derechos fundamentales."
+    },
+    {
+      "id": 1073,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 34",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 34 de la Constitución Española, ¿para qué finalidad se reconoce expresamente el derecho de fundación?",
+      "opciones": [
+        "Para fines particulares de carácter estrictamente privado.",
+        "Para fines benéficos aprobados por el Gobierno.",
+        "Para fines de interés general, con arreglo a la ley.",
+        "Para fines exclusivamente mercantiles y de lucro."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El artículo 34 de la Constitución Española reconoce el derecho de fundación para fines de interés general, con arreglo a la ley."
+    },
     {
       "id": 1072,
       "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",

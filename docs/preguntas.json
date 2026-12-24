@@ -1,16 +1,16 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-24 13:58 UTC",
-  "total_preguntas": 1064,
+  "actualizado_utc": "2026-12-24 19:13 UTC",
+  "total_preguntas": 1074,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 97
+      "total": 99
     },
     {
       "nombre": "Tema 14 Cargas",
-      "total": 9
+      "total": 10
     },
     {
       "nombre": "Tema1 - Constitucion",
@@ -22,7 +22,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 78
+      "total": 79
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -30,7 +30,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 105
+      "total": 106
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -38,11 +38,11 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 100
+      "total": 102
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 42
+      "total": 43
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
@@ -58,10 +58,160 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 33
+      "total": 35
     }
   ],
   "preguntas": [
+    {
+      "id": 1089,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 38",
+      "modalidad": "repaso",
+      "pregunta": "En materia de tipos de papel y reprografía, ¿cuáles son las características principales que definen al papel tissue?",
+      "opciones": [
+        "Su absorbencia y suavidad.",
+        "Su alta rigidez y elevado peso.",
+        "Su impermeabilidad y resistencia al fuego.",
+        "Su acabado mate sin capacidad absorbente."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El papel tissue se caracteriza principalmente por su absorbencia y suavidad, según la materia sobre tipos y propiedades del papel."
+    },
+    {
+      "id": 1088,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 123",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 123 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cuál de las siguientes atribuciones corresponde al Pleno?",
+      "opciones": [
+        "La dirección de la policía municipal y seguridad ciudadana.",
+        "El nombramiento directo de todos los funcionarios de carrera.",
+        "La determinación de la organización de la administración ejecutiva.",
+        "La aprobación de los presupuestos y de la plantilla de personal."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El Pleno aprueba los presupuestos y la plantilla de personal conforme al artículo 123 de la Ley 7/1985 (LBRL)."
+    },
+    {
+      "id": 1087,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 11",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 11 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿a qué organismos debe ponerse en conocimiento la información obtenida por la Inspección de Trabajo?",
+      "opciones": [
+        "Exclusivamente a los juzgados de lo social de la provincia.",
+        "A la autoridad sanitaria y a la Administración de industria.",
+        "Únicamente al Instituto Nacional de la Seguridad Social.",
+        "Solamente al Ministerio de Hacienda y Administraciones Públicas."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 11 de la Ley 31/1995, la información de la Inspección de Trabajo se comunica a la autoridad sanitaria y a la de industria."
+    },
+    {
+      "id": 1086,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 58",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 58 de la Ley Orgánica 3/2007, ¿cuál es el objeto de la Comisión institucional de Andalucía contra la violencia de género?",
+      "opciones": [
+        "Gestionar exclusivamente los recursos económicos de las asociaciones de mujeres.",
+        "Otorgar subvenciones directas a los Ayuntamientos andaluces en materia de igualdad.",
+        "Coordinar, impulsar y evaluar las acciones en Andalucía contra la violencia de género.",
+        "Juzgar y sancionar los delitos relacionados con la violencia de género en Andalucía."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 58 de la Ley Orgánica 3/2007, la Comisión tiene por objeto coordinar, impulsar y evaluar las acciones contra la violencia de género en Andalucía."
+    },
+    {
+      "id": 1085,
+      "tema": "Tema 14 Cargas",
+      "articulo": "Artículo 5",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 5 de Tema 14 Cargas, referido a la consulta y participación de los trabajadores, ¿qué derecho específico se otorga conforme al art. 18.2 LPRL?",
+      "opciones": [
+        "Sancionar el incumplimiento de las normas",
+        "Aprobar el presupuesto anual en prevención",
+        "Efectuar propuestas para mejorar la seguridad y salud",
+        "Establecer la jornada laboral semanal del centro"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el Artículo 5 de Tema 14 Cargas, los trabajadores tienen derecho a efectuar propuestas para mejorar la seguridad y la salud en el trabajo."
+    },
+    {
+      "id": 1084,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 40",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según los criterios de reciclaje del Tema 12 sobre papel, ¿a qué contenedor específico deben destinar los ordenanzas el papel usado recogido en las oficinas?",
+      "opciones": [
+        "Al contenedor de color amarillo.",
+        "Al contenedor de materia orgánica.",
+        "Al contenedor de color verde.",
+        "Al contenedor de color azul."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Tema 12 sobre máquinas y papel, la recolección y separación del papel se realiza en los contenedores destinados a ello, los de color azul."
+    },
+    {
+      "id": 1083,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 89",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 89 de el TREBEP (Estatuto Básico del Empleado Público), señale la afirmación INCORRECTA sobre la excedencia voluntaria por interés particular:",
+      "opciones": [
+        "Exige un periodo previo de cinco años de servicios efectivos.",
+        "El tiempo en esta situación es computable para trienios y ascensos.",
+        "Su concesión queda subordinada a las necesidades del servicio.",
+        "No podrá declararse si el funcionario tiene un expediente disciplinario."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 89 del TREBEP, el tiempo en excedencia por interés particular no es computable a efectos de ascensos, trienios ni Seguridad Social."
+    },
+    {
+      "id": 1082,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 4",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 4 de la Ley de Igualdad, ¿cómo debe ser el enfoque de las políticas y acciones de los poderes públicos para erradicar la violencia de género?",
+      "opciones": [
+        "Un enfoque multidisciplinar y coordinado.",
+        "Un enfoque exclusivamente policial y cerrado.",
+        "Un enfoque de carácter privado y voluntario.",
+        "Un enfoque sectorial y aislado por áreas."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 4 de la Ley, la actuación debe inspirarse en un enfoque multidisciplinar y coordinado."
+    },
+    {
+      "id": 1081,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 24",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 24 del TREBEP (Estatuto Básico del Empleado Público), ¿cómo se establecen la cuantía y estructura de las retribuciones complementarias?",
+      "opciones": [
+        "A través de los presupuestos generales del Estado.",
+        "Por acuerdo de la mesa general de negociación.",
+        "Por las correspondientes leyes de cada Administración Pública.",
+        "Mediante real decreto del Consejo de Ministros."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 24 del TREBEP, la cuantía y estructura de las retribuciones complementarias se establecen por las leyes de cada Administración Pública."
+    },
+    {
+      "id": 1080,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 1",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 1 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿qué regula dicho texto normativo?",
+      "opciones": [
+        "Las relaciones económicas, laborales y sociales del personal laboral.",
+        "Las normas de tráfico y movilidad urbana de la ciudad de Córdoba.",
+        "Las competencias exclusivas del Alcalde y de la Junta de Gobierno.",
+        "Unicamente las retribuciones y pluses salariales de los funcionarios."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 1 del Convenio Colectivo del Ayuntamiento de Córdoba, este regula las relaciones económicas, laborales y sociales con el personal laboral."
+    },
     {
       "id": 1079,
       "tema": "Tema1 - Constitucion",

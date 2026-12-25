@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-25 13:58 UTC",
-  "total_preguntas": 1087,
+  "actualizado_utc": "2026-12-25 19:12 UTC",
+  "total_preguntas": 1093,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
@@ -14,15 +14,15 @@
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 309
+      "total": 310
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 35
+      "total": 36
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 80
+      "total": 81
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -30,7 +30,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 107
+      "total": 108
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -38,7 +38,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 103
+      "total": 104
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -46,7 +46,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 143
+      "total": 144
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -62,6 +62,96 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1108,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 3",
+      "modalidad": "repaso",
+      "pregunta": "En materia de atención al ciudadano, ¿cuál de las siguientes actuaciones NO forma parte de las funciones de orientación e información que debe realizar el personal subalterno?",
+      "opciones": [
+        "Ayudar al ciudadano a rellenar un impreso.",
+        "Interpretar jurídicamente una norma administrativa.",
+        "Explicar qué trámite debe realizar el ciudadano.",
+        "Informar sobre los requisitos de un procedimiento."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Tema 10 sobre Relaciones con la Administración, el personal no debe interpretar normas ni emitir juicios jurídicos, limitándose a orientar sobre trámites y requisitos."
+    },
+    {
+      "id": 1107,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 70",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 70 del TREBEP (Estatuto Básico del Empleado Público), ¿en qué plazo improrrogable debe desarrollarse la ejecución de la Oferta de empleo público?",
+      "opciones": [
+        "En el plazo improrrogable de cuatro años.",
+        "En el plazo improrrogable de dos años.",
+        "En el plazo improrrogable de tres años.",
+        "En el plazo improrrogable de un año."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "La ejecución de la Oferta de empleo público deberá desarrollarse en el plazo improrrogable de tres años, según el artículo 70 del TREBEP."
+    },
+    {
+      "id": 1106,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 40",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 40 de la Ley 31/1995 de Prevención de Riesgos Laborales, si un trabajador considera que las medidas de seguridad no son suficientes, ¿a qué organismo puede recurrir?",
+      "opciones": [
+        "A la Inspección de Trabajo y Seguridad Social.",
+        "Al Defensor del Pueblo de la Junta de Andalucía.",
+        "Directamente al Ministerio de Hacienda y Función Pública.",
+        "Al Juzgado de lo Social de guardia."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al art. 40 de la Ley 31/1995, los trabajadores y sus representantes podrán recurrir a la Inspección de Trabajo y Seguridad Social."
+    },
+    {
+      "id": 1105,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 13",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 13 de la Ley 7/1985 de Bases del Régimen Local (LBRL), señale la afirmación INCORRECTA sobre la creación de nuevos municipios:",
+      "opciones": [
+        "Deben contar con al menos 2.000 habitantes.",
+        "No debe suponer disminución en la calidad de los servicios prestados.",
+        "Deben basarse en núcleos de población territorialmente diferenciados.",
+        "Deben ser financieramente sostenibles."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El Artículo 13 de la Ley 7/1985 de Bases del Régimen Local (LBRL) establece que la creación de nuevos municipios requiere una población mínima de 4.000 habitantes, no 2.000."
+    },
+    {
+      "id": 1104,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 20",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 20 de la Constitución Española, ¿cuál es el único medio para acordar el secuestro de publicaciones, grabaciones y otros medios de información?",
+      "opciones": [
+        "Por orden directa del Gobierno central.",
+        "Mediante resolución judicial.",
+        "Por acuerdo del Pleno del Ayuntamiento.",
+        "Por decisión de las fuerzas de seguridad."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 20 de la Constitución Española establece que el secuestro de publicaciones o medios de información solo podrá acordarse en virtud de resolución judicial."
+    },
+    {
+      "id": 1103,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 24",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 24 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo deben actuar las Administraciones educativas respecto a los libros de texto?",
+      "opciones": [
+        "Promoviendo exclusivamente la presencia de autores masculinos.",
+        "Fomentando contenidos tradicionales y estereotipos clásicos.",
+        "Eliminando y rechazando contenidos sexistas y discriminatorios.",
+        "Manteniendo la neutralidad sin revisar los materiales."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 24 de la Ley Orgánica 3/2007 de Igualdad, se deben eliminar y rechazar los contenidos y estereotipos sexistas en los libros de texto."
+    },
     {
       "id": 1102,
       "tema": "Tema11 Ley 31 - 1995",

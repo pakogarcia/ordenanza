@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-24 19:13 UTC",
-  "total_preguntas": 1074,
+  "actualizado_utc": "2026-12-25 07:48 UTC",
+  "total_preguntas": 1079,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 99
+      "total": 101
     },
     {
       "nombre": "Tema 14 Cargas",
@@ -14,7 +14,7 @@
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 306
+      "total": 308
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -30,7 +30,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 106
+      "total": 107
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -62,6 +62,81 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1094,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 16",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre máquinas y equipos de oficina, ¿qué tipo de tinta emplea la multicopista digital?",
+      "opciones": [
+        "Tinta especial de base acuosa para offset.",
+        "Una pasta grasa de secado ultra rápido.",
+        "Tinta líquida de inyección continua.",
+        "Tinta en polvo de secado instantáneo."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el temario sobre maquinaria de oficina, la multicopista utiliza una pasta grasa de secado ultra rápido, similar a las tintas de offset."
+    },
+    {
+      "id": 1093,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 15",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el temario sobre uso de multicopistas, cuando un Ordenanza del Ayuntamiento de Córdoba va a realizar muchas copias y carga el papel en la bandeja, ¿qué debe ajustar primero para evitar que se mueva?",
+      "opciones": [
+        "Las pestañas movibles de la bandeja de papel.",
+        "La velocidad del escáner del documento.",
+        "El sistema de entintado y los cilindros.",
+        "El cliché electrónico de tipo manual."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al temario sobre máquinas y papel, primero se carga el papel ajustándolo con las pestañas movibles de la bandeja."
+    },
+    {
+      "id": 1092,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 17",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 17 de la Constitución Española, señale la afirmación INCORRECTA sobre la libertad personal y la detención preventiva:",
+      "opciones": [
+        "La detención preventiva no podrá durar más de 72 horas.",
+        "Se garantiza la asistencia de abogado al detenido.",
+        "La detención preventiva podrá durar un máximo de diez días.",
+        "Toda persona detenida debe ser informada de sus derechos."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 17.2 de la Constitución Española, la detención preventiva dura máximo 72 horas, no diez días."
+    },
+    {
+      "id": 1091,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 25",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 25 de la Constitución Española, ¿cómo deben estar orientadas las penas privativas de libertad y las medidas de seguridad?",
+      "opciones": [
+        "Hacia la reinserción social.",
+        "Hacia el castigo ejemplar.",
+        "Hacia la reeducación moral.",
+        "Hacia la prevención general."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 25 de la Constitución Española, las penas privativas de libertad y medidas de seguridad estarán orientadas hacia la reinserción social."
+    },
+    {
+      "id": 1090,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 22",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 22 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿quién preside el Pleno del Ayuntamiento?",
+      "opciones": [
+        "El Teniente de Alcalde más antiguo.",
+        "El Secretario General del Ayuntamiento.",
+        "El concejal de mayor edad.",
+        "El Alcalde."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 22 de la Ley 7/1985 de Bases del Régimen Local (LBRL) establece que el Pleno, integrado por todos los concejales, es presidido por el Alcalde."
+    },
     {
       "id": 1089,
       "tema": "Tema - 12 - máquinas - papel",

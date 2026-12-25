@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-25 07:48 UTC",
-  "total_preguntas": 1079,
+  "actualizado_utc": "2026-12-25 13:58 UTC",
+  "total_preguntas": 1087,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 101
+      "total": 103
     },
     {
       "nombre": "Tema 14 Cargas",
@@ -14,7 +14,7 @@
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 308
+      "total": 309
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -22,7 +22,7 @@
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 79
+      "total": 80
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -38,7 +38,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 102
+      "total": 103
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -46,11 +46,11 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 141
+      "total": 143
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "total": 26
+      "total": 27
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
@@ -62,6 +62,126 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1102,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 32",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 32 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿pueden las Mutuas Colaboradoras con la Seguridad Social desarrollar las funciones de los servicios de prevención ajenos?",
+      "opciones": [
+        "Únicamente en el ámbito de las administraciones públicas.",
+        "No, tienen prohibido desarrollar esas funciones.",
+        "Sí, en cualquier caso y sin ninguna restricción legal.",
+        "Solo si cuentan con una autorización especial del Gobierno."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 32 de la Ley 31/1995, las Mutuas Colaboradoras con la Seguridad Social no pueden desarrollar las funciones de los servicios de prevención ajenos."
+    },
+    {
+      "id": 1101,
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 6",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 6 de la Ley 12/2007 de Igualdad de Andalucía, ¿qué documento debe integrar preceptivamente el informe de evaluación de impacto de género en su tramitación?",
+      "opciones": [
+        "La Memoria de Análisis de Impacto Normativo (MAIN).",
+        "El dictamen vinculante del Consejo Consultivo.",
+        "La memoria económica de los presupuestos.",
+        "El informe anual de la Intervención General."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 6 de la Ley 12/2007 de Igualdad de Andalucía, dicho informe quedará integrado en la MAIN."
+    },
+    {
+      "id": 1100,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 32",
+      "modalidad": "repaso",
+      "pregunta": "En relación con el uso de las máquinas destructoras de papel en las oficinas municipales, ¿qué velocidad de funcionamiento suelen alcanzar generalmente según el manual de uso?",
+      "opciones": [
+        "Entre 6 y 15 metros por minuto.",
+        "Entre 2 y 5 metros por minuto.",
+        "Entre 20 y 30 metros por minuto.",
+        "Entre 40 y 60 metros por minuto."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el texto sobre el manejo de máquinas destructoras de papel, estas funcionan generalmente a velocidades que oscilan entre los 6 y 15 metros por minuto."
+    },
+    {
+      "id": 1099,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 62",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 62 del TREBEP, ¿cuál de los siguientes actos NO forma parte de la adquisición de la condición de funcionario de carrera?",
+      "opciones": [
+        "Superación de un periodo de prueba obligatorio.",
+        "Acatamiento de la Constitución.",
+        "Superación del proceso selectivo.",
+        "Nombramiento publicado en el boletín."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al art. 62 del TREBEP, no se exige un periodo de prueba para adquirir la condición de funcionario de carrera."
+    },
+    {
+      "id": 1098,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 6",
+      "modalidad": "negativa",
+      "pregunta": "Respecto a los elementos y uso de las fotocopiatrices en los centros de trabajo, señale la afirmación INCORRECTA:",
+      "opciones": [
+        "El documento original se coloca sobre el vidrio de contacto.",
+        "El tóner es un cartucho de tinta exclusivamente de tipo líquido.",
+        "Las fotocopiadoras monocromáticas solo utilizan tóner de color negro.",
+        "La lámpara de exposición transmite la imagen original al tambor."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el temario sobre máquinas de oficina, la tinta del tóner puede ser un componente de tipo polvo o líquido, no exclusivamente líquido."
+    },
+    {
+      "id": 1097,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 8",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 8 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se califica jurídicamente todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad?",
+      "opciones": [
+        "Una discriminación indirecta por motivos familiares.",
+        "Una diferenciación justificada por causas médicas.",
+        "Un trato diferenciado de carácter laboral.",
+        "Una discriminación directa por razón de sexo."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 8 de la Ley Orgánica 3/2007 de Igualdad, el trato desfavorable por embarazo o maternidad constituye discriminación directa por razón de sexo."
+    },
+    {
+      "id": 1096,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 12",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 12 de la Constitución Española, ¿a qué edad se alcanza la mayoría de edad en España?",
+      "opciones": [
+        "A los diecisiete años.",
+        "A los dieciocho años.",
+        "A los veintiún años.",
+        "A los dieciséis años."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 12 de la Constitución Española establece de forma literal que los españoles son mayores de edad al cumplir los dieciocho años."
+    },
+    {
+      "id": 1095,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 22",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 22 de la Ley Orgánica 3/2007 de Igualdad, ¿qué pueden establecer las corporaciones locales para avanzar hacia un reparto equitativo de los tiempos?",
+      "opciones": [
+        "Regulaciones horarias obligatorias para el comercio.",
+        "Jornadas laborales reducidas para los funcionarios.",
+        "Planes Municipales de organización del tiempo de la ciudad.",
+        "Comisiones de estudio de horarios y jornadas laborales."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 22 de la Ley Orgánica 3/2007 de Igualdad, las corporaciones locales podrán establecer Planes Municipales de organización del tiempo."
+    },
     {
       "id": 1094,
       "tema": "Tema - 12 - máquinas - papel",

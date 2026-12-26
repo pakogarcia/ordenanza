@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-26 13:57 UTC",
-  "total_preguntas": 1110,
+  "actualizado_utc": "2026-12-26 19:12 UTC",
+  "total_preguntas": 1120,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
@@ -10,11 +10,11 @@
     },
     {
       "nombre": "Tema 14 Cargas",
-      "total": 10
+      "total": 11
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 313
+      "total": 314
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -38,15 +38,15 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 105
+      "total": 108
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 43
+      "total": 44
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 145
+      "total": 147
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -54,7 +54,7 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 54
+      "total": 56
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
@@ -62,6 +62,156 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1135,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 15",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 15 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué ámbito promoverá actuaciones para la detección precoz?",
+      "opciones": [
+        "Exclusivamente las Consejerías de Educación de las Comunidades.",
+        "Los Cuerpos y Fuerzas de Seguridad del Estado exclusivamente.",
+        "Las Administraciones sanitarias en el Consejo Interterritorial.",
+        "El Ministerio de Hacienda y Función Pública en los centros de trabajo."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 15 de la Ley Orgánica 1/2004, las Administraciones sanitarias promoverán estas actuaciones."
+    },
+    {
+      "id": 1134,
+      "tema": "Tema 14 Cargas",
+      "articulo": "Artículo 2",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 2 de Tema 14 Cargas, referente a los umbrales de peso, ¿qué carga se considera que muy probablemente constituye un riesgo en sí misma?",
+      "opciones": [
+        "Cualquier carga movida por grúa.",
+        "Las cargas superiores a 25 kg.",
+        "Las cargas superiores a 3 kg.",
+        "Las cargas inferiores a 3 kg."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 2 de Tema 14 Cargas, las cargas superiores a 25 kg muy probablemente constituyen un riesgo en sí mismas."
+    },
+    {
+      "id": 1133,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 16",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 16 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué organismo debe recibir el informe anual que emite la Comisión contra la Violencia de Género?",
+      "opciones": [
+        "A la Delegación del Gobierno para la Violencia de Género únicamente.",
+        "Al Ministerio de Igualdad y al Consejo de Ministros.",
+        "Exclusivamente al Defensor del Pueblo y a las Cortes Generales.",
+        "Al Observatorio Estatal de la Violencia sobre la Mujer y al Pleno del Consejo Interterritorial."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 16 de la Ley Orgánica 1/2004 establece que la Comisión emitirá un informe anual remitido al Observatorio Estatal de la Violencia sobre la Mujer y al Pleno del Consejo Interterritorial."
+    },
+    {
+      "id": 1132,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 21",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 21 de el TREBEP (Estatuto Básico del Empleado Público), ¿dónde deben reflejarse las cuantías de las retribuciones básicas para cada ejercicio presupuestario?",
+      "opciones": [
+        "En las ordenanzas fiscales municipales.",
+        "En la correspondiente ley de presupuestos.",
+        "En el convenio colectivo del personal.",
+        "En un decreto del Consejo de Ministros."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 21 de el TREBEP (Estatuto Básico del Empleado Público), las cuantías se reflejan en la ley de presupuestos."
+    },
+    {
+      "id": 1131,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 26",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 26 del TREBEP, las retribuciones de los funcionarios en prácticas se corresponderán como mínimo con:",
+      "opciones": [
+        "El salario mínimo interprofesional vigente en cada momento.",
+        "Las del sueldo del Subgrupo o Grupo en que aspiren a ingresar.",
+        "El cincuenta por ciento del sueldo base del puesto asignado.",
+        "Las retribuciones íntegras del puesto que estén desempeñando."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 26 del TREBEP, las retribuciones de los funcionarios en prácticas se corresponden como mínimo con el sueldo del Grupo o Subgrupo."
+    },
+    {
+      "id": 1130,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 154",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el artículo 154 de la Constitución Española, ¿cómo se denomina el cargo que nombra el Gobierno para dirigir la Administración del Estado en una Comunidad Autónoma?",
+      "opciones": [
+        "Un Delegado del Gobierno.",
+        "Un Subdelegado Provincial.",
+        "Un Consejero de la Junta.",
+        "El Presidente de la Comunidad."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 154 de la Constitución Española, un Delegado nombrado por el Gobierno dirigirá la Administración del Estado en la Comunidad Autónoma."
+    },
+    {
+      "id": 1129,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 10",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 10 de el TREBEP (Estatuto Básico del Empleado Público), señale la afirmación INCORRECTA sobre los funcionarios interinos:",
+      "opciones": [
+        "Los nombramientos de interinos dan derecho a la condición de funcionario de carrera.",
+        "Pueden nombrarse por vacantes cuando no sea posible cubrirlas por funcionarios.",
+        "La selección debe ser pública rigiéndose por los principios de igualdad y mérito.",
+        "Su nombramiento puede deberse al exceso o acumulación de tareas de carácter temporal."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 10.2 del TREBEP, el nombramiento de interino en ningún caso da lugar a la condición de funcionario de carrera."
+    },
+    {
+      "id": 1128,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 62",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 62 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se establece el protocolo de actuación frente al acoso sexual y por razón de sexo en las Administraciones públicas?",
+      "opciones": [
+        "Aprobándolo el Alcalde de forma unilateral.",
+        "Negociándolo con la representación legal de los trabajadores.",
+        "Por acuerdo exclusivo del órgano directivo de personal.",
+        "Mediante real decreto del Consejo de Ministros."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 62 de la Ley Orgánica 3/2007 de Igualdad, las Administraciones negociarán el protocolo con la representación legal de los trabajadores."
+    },
+    {
+      "id": 1127,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 8",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 8 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿con qué antelación mínima deben comunicarse las modificaciones sustanciales de las condiciones de trabajo a los representantes?",
+      "opciones": [
+        "Con cuarenta y ocho horas de antelación.",
+        "Al menos con diez días de antelación.",
+        "Al menos con quince días de antelación.",
+        "Al menos con treinta días de antelación."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 8 del Convenio Colectivo del Ayuntamiento de Córdoba, la antelación mínima es de quince días."
+    },
+    {
+      "id": 1126,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 16",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 16 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo deben actuar los Poderes Públicos en los nombramientos de cargos de responsabilidad?",
+      "opciones": [
+        "Exigirán obligatoriamente un cincuenta por ciento exacto.",
+        "No intervendrán en los nombramientos del sector público.",
+        "Delegarán dicha función en las comunidades autónomas.",
+        "Procurarán atender al principio de presencia equilibrada."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 16 de la Ley Orgánica 3/2007 de Igualdad, los Poderes Públicos procurarán atender a la presencia equilibrada."
+    },
     {
       "id": 1125,
       "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",

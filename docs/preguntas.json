@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-26 07:48 UTC",
-  "total_preguntas": 1102,
+  "actualizado_utc": "2026-12-26 13:57 UTC",
+  "total_preguntas": 1110,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
@@ -14,7 +14,7 @@
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 311
+      "total": 313
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
@@ -30,7 +30,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 108
+      "total": 111
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -38,7 +38,7 @@
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 104
+      "total": 105
     },
     {
       "nombre": "Tema5 - convenio - ayun",
@@ -54,14 +54,134 @@
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 53
+      "total": 54
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 38
+      "total": 39
     }
   ],
   "preguntas": [
+    {
+      "id": 1125,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 53",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 53 de la Ley Orgánica 3/2007 de Igualdad, las ausencias o faltas de puntualidad al trabajo por violencia de género tendrán la consideración de:",
+      "opciones": [
+        "Permisos retribuidos de carácter extraordinario.",
+        "Injustificadas y sujetas a sanción disciplinaria.",
+        "Excedencias forzosas automáticas de empleo.",
+        "Justificadas, previa comunicación a la empresa."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 53 de la Ley Orgánica 3/2007 de Igualdad, se consideran justificadas comunicándolo a la empresa."
+    },
+    {
+      "id": 1124,
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 76",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 76 del TREBEP, ¿qué titulación se exige para el acceso a los cuerpos o escalas del Grupo B de personal funcionario de carrera?",
+      "opciones": [
+        "Título de Bachiller o Técnico",
+        "Título de Graduado en ESO",
+        "Título de Técnico Superior",
+        "Título universitario de Grado"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 76 del TREBEP, para el acceso al Grupo B se exige estar en posesión del título de Técnico Superior."
+    },
+    {
+      "id": 1123,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 11",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 11 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cuál de las siguientes opciones constituye uno de los elementos del Municipio?",
+      "opciones": [
+        "El territorio, el padrón y los servicios públicos.",
+        "El territorio, la población y la organización.",
+        "La población, el presupuesto y la organización.",
+        "El territorio, la administración y los ciudadanos."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 11 de la Ley 7/1985 de Bases del Régimen Local (LBRL) establece expresamente que los elementos del Municipio son el territorio, la población y la organización."
+    },
+    {
+      "id": 1122,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 26",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Un ciudadano pregunta en la conserjería de un Ayuntamiento de menos de 5.000 habitantes si el municipio está obligado a prestar el servicio de biblioteca pública. Según el art. 26 de la Ley 7/1985 (LBRL), ¿qué debe responder el Ordenanza?",
+      "opciones": [
+        "Es un servicio voluntario que decide el Alcalde.",
+        "Solo si la Diputación provincial decide prestarlo.",
+        "Sí, es un servicio obligatorio para todos los municipios.",
+        "No, solo es obligatorio a partir de 5.000 habitantes."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 26 de la Ley 7/1985 (LBRL), los servicios de parque público, biblioteca y tratamiento de residuos son obligatorios solo para municipios con población superior a 5.000 habitantes."
+    },
+    {
+      "id": 1121,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 155",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 155 de la Constitución Española, señale la afirmación INCORRECTA sobre las medidas frente al incumplimiento de una Comunidad Autónoma:",
+      "opciones": [
+        "El Gobierno debe requerir previamente al Presidente de la Comunidad Autónoma.",
+        "El Gobierno podrá dar instrucciones a todas las autoridades autonómicas.",
+        "El Gobierno necesita la aprobación previa del Congreso de los Diputados.",
+        "Se requiere la aprobación por mayoría absoluta del Senado."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Artículo 155 de la Constitución Española. El Senado aprueba las medidas por mayoría absoluta, no se exige la aprobación previa del Congreso."
+    },
+    {
+      "id": 1120,
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 13",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 13 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué promoverán las Administraciones públicas en los medios de comunicación?",
+      "opciones": [
+        "Sanciones económicas inmediatas a todos los medios infractores.",
+        "Acuerdos de autorregulación con control preventivo y resolución extrajudicial.",
+        "La censura previa obligatoria en las emisiones de televisión.",
+        "La supresión total de la publicidad comercial en radio y televisión."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 13 de la Ley Orgánica 1/2004, la Administración promoverá acuerdos de autorregulación para cumplir la legislación publicitaria."
+    },
+    {
+      "id": 1119,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 102",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 102 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿quién aprueba las bases de las pruebas de selección y realiza las convocatorias?",
+      "opciones": [
+        "El Pleno de la Corporación local",
+        "El órgano de selección del tribunal",
+        "El Presidente de la Corporación",
+        "La Junta de Gobierno Local"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 102 de la Ley 7/1985 (LBRL), corresponde al Presidente de la Corporación aprobar las bases y efectuar la convocatoria."
+    },
+    {
+      "id": 1118,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 141",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 141 de la Constitución Española, ¿cómo habrá de ser aprobada cualquier alteración de los límites provinciales?",
+      "opciones": [
+        "Por las Cortes Generales mediante ley orgánica.",
+        "Mediante referéndum popular en la provincia.",
+        "Por real decreto acordado en Consejo de Ministros.",
+        "Por las Comunidades Autónomas afectadas."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 141 de la Constitución Española, cualquier alteración de los límites provinciales se aprueba por las Cortes Generales mediante ley orgánica."
+    },
     {
       "id": 1117,
       "tema": "Tema - 12 - máquinas - papel",

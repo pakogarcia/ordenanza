@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-25 19:12 UTC",
-  "total_preguntas": 1093,
+  "actualizado_utc": "2026-12-26 07:48 UTC",
+  "total_preguntas": 1102,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 103
+      "total": 104
     },
     {
       "nombre": "Tema 14 Cargas",
@@ -14,15 +14,15 @@
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 310
+      "total": 311
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 36
+      "total": 37
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 81
+      "total": 83
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
@@ -46,7 +46,7 @@
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 144
+      "total": 145
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -58,10 +58,145 @@
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 35
+      "total": 38
     }
   ],
   "preguntas": [
+    {
+      "id": 1117,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 12",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre manejo de máquinas y papel, ¿qué acción concreta debemos realizar tras instalar un nuevo cartucho de tóner?",
+      "opciones": [
+        "Imprimir diez copias de prueba consecutivas desde la bandeja principal.",
+        "Realizar una limpieza manual de los tambores y de los carriles guiadores.",
+        "Apagar el equipo inmediatamente durante una hora para asentar el tóner.",
+        "Hacer funcionar la máquina continuamente durante un corto período de tiempo."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Tema 12 sobre máquinas y papel, tras insertar el tóner se debe cerrar la cubierta y hacer funcionar la máquina continuamente un corto período."
+    },
+    {
+      "id": 1116,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 9",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 9 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se considera el trato adverso o efecto negativo a una persona por presentar una reclamación o recurso para impedir su discriminación?",
+      "opciones": [
+        "Un conflicto laboral ordinario.",
+        "Una falta disciplinaria leve.",
+        "Una actuación administrativa nula.",
+        "Discriminación por razón de sexo."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 9 de la Ley Orgánica 3/2007 de Igualdad, se considera discriminación por razón de sexo cualquier trato adverso por presentar quejas o recursos contra la discriminación."
+    },
+    {
+      "id": 1115,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 40",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 40 de la Ley Orgánica 3/2007 de Igualdad, ¿qué requisito debe cumplir el personal que asiste a víctimas de violencia de género?",
+      "opciones": [
+        "Tener una antigüedad mínima de dos años en la Administración.",
+        "Haber superado un curso superior de igualdad de género.",
+        "Estar especializado en derecho penal y civil.",
+        "No estar condenado ni incurso en causas por violencia de género."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 40 de la Ley Orgánica 3/2007, el personal de asistencia no debe estar condenado ni incurso en causas de violencia de género."
+    },
+    {
+      "id": 1114,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 29 bis",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 29 bis de la Ley Orgánica 3/2007 de Igualdad, ¿qué tipo de atención facilitará la Administración de la Junta de Andalucía a las menores de edad víctimas de violencia de género?",
+      "opciones": [
+        "Asesoramiento jurídico gratuito en vía judicial.",
+        "Ayuda económica directa a la unidad familiar.",
+        "Atención médica de urgencia en centros hospitalarios.",
+        "Atención psicológica especializada."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 29 bis de la Ley Orgánica 3/2007 de Igualdad, la Administración facilitará atención psicológica especializada a las menores que hayan sufrido violencia de género."
+    },
+    {
+      "id": 1113,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 16",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Tema 10 sobre relaciones con la Administración, cuando un ciudadano acude a la oficina, ¿cómo se cursa en general la notificación de una resolución al interesado?",
+      "opciones": [
+        "En un plazo máximo de 10 días desde que se dicta.",
+        "En un plazo improrrogable de 48 horas.",
+        "Únicamente el último día de cada mes.",
+        "En un plazo máximo de un mes completo."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al Tema 10 sobre relaciones con la Administración, la notificación se cursa en general en un plazo máximo de 10 días desde que se dicta."
+    },
+    {
+      "id": 1112,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 25",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 25 de la Ley 31/1995, señale la afirmación INCORRECTA sobre la protección de trabajadores especialmente sensibles:",
+      "opciones": [
+        "El empresario debe garantizarles una protección específica por sus características personales.",
+        "Se deben adoptar las medidas preventivas necesarias para su adecuada protección.",
+        "El empresario no tiene obligación de tener esto en cuenta en la evaluación de riesgos.",
+        "No se les empleará en puestos que puedan poner en peligro su propia integridad física."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 25 de la Ley 31/1995, el empresario SÍ debe tener en cuenta estos aspectos en la evaluación de riesgos."
+    },
+    {
+      "id": 1111,
+      "tema": "Tema1 - Constitucion",
+      "articulo": "Artículo 49",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 49 de la Constitución Española, ¿cómo deben actuar los poderes públicos respecto a las personas con discapacidad?",
+      "opciones": [
+        "Establecer un régimen especial de tutela y beneficencia.",
+        "Limitar su acceso a los entornos públicos no adaptados.",
+        "Fomentar su aislamiento preventivo en centros especiales.",
+        "Garantizar su plena autonomía personal y su inclusión social."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 49 de la Constitución Española, los poderes públicos impulsarán políticas para garantizar su autonomía e inclusión."
+    },
+    {
+      "id": 1110,
+      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "articulo": "Artículo 43",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 43 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe ser la atención integral y especializada que se garantiza a las víctimas?",
+      "opciones": [
+        "Exclusivamente sanitaria y económica.",
+        "Especializada, multidisciplinar y accesible.",
+        "Únicamente jurídica y psicológica.",
+        "Unilateral y de carácter asistencial."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 43 de la Ley Orgánica 3/2007 de Igualdad, la atención a las víctimas debe ser especializada, multidisciplinar y accesible."
+    },
+    {
+      "id": 1109,
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 35",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 35 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cuántos Delegados de Prevención corresponden a un centro de trabajo con una plantilla de entre 50 y 100 trabajadores?",
+      "opciones": [
+        "2 Delegados de Prevención.",
+        "1 Delegado de Prevención.",
+        "4 Delegados de Prevención.",
+        "3 Delegados de Prevención."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 35 de la Ley 31/1995, en los centros de trabajo de 50 a 100 trabajadores corresponde designar 2 Delegados de Prevención."
+    },
     {
       "id": 1108,
       "tema": "Tema10 - Relaciones - Administración",

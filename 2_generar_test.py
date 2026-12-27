@@ -34,7 +34,65 @@ FALLBACK_MODELS = [
 # Límites máximos permitidos por Telegram Poll (modo quiz)
 TELEGRAM_MAX_PREGUNTA = 300
 TELEGRAM_MAX_OPCION = 100
+TELEGRAM_MAX_OPCION_NUEVA = 95
 TELEGRAM_MAX_EXPLICACION = 200
+
+PATRONES_NORMAS: list[tuple[str, tuple[str, ...]]] = [
+    ("constitucion", (r"\bconstituci[oó]n\b", r"\bce\b", r"\bcarta magna\b")),
+    ("ley_7_1985", (r"\b7/1985\b", r"\blbrl\b", r"bases del r[eé]gimen local")),
+    ("rd_2568", (r"\b2568/1986\b", r"\brof\b", r"reglamento de organizaci[oó]n,\s*funcionamiento")),
+    ("trebep", (r"\btrebep\b", r"\b5/2015\b", r"estatuto b[aá]sico del empleado p[uú]blico")),
+    ("convenio", (r"convenio colectivo", r"acuerdo regulador")),
+    ("lo_3_2007", (r"\b3/2007\b", r"ley org[aá]nica\s*3/2007")),
+    ("ley_12_2007", (r"\b12/2007\b", r"igualdad de g[eé]nero en andaluc[ií]a")),
+    ("lo_1_2004", (r"\b1/2004\b", r"ley org[aá]nica\s*1/2004")),
+    ("ley_13_2007", (r"\b13/2007\b", r"ley\s*13/2007")),
+    ("ley_31_1995", (r"\b31/1995\b", r"\blprl\b", r"prevenci[oó]n de riesgos laborales")),
+    ("maquinas_papel", (r"\breprograf[ií]a\b", r"\bfotocopiadora\b", r"\bplastificadora\b", r"\bencuadernadora\b", r"\bdestructora\b", r"\bguillotina\b", r"\bt[oó]ner\b", r"\bgramaje\b", r"\bdin\s*a4\b")),
+    ("cargas", (r"manipulaci[oó]n manual de cargas", r"\b487/1997\b")),
+    ("emergencias", (r"plan de autoprotecci[oó]n", r"plan de emergencia")),
+]
+
+
+def _norma_esperada_de_referencia(referencia: str) -> str | None:
+    ref_low = referencia.lower()
+    if "constitucion" in ref_low or "constitución" in ref_low:
+        return "constitucion"
+    if "7 - 1985" in ref_low or "7-1985" in ref_low or "7/1985" in ref_low:
+        return "ley_7_1985"
+    if "2568" in ref_low:
+        return "rd_2568"
+    if "trebep" in ref_low:
+        return "trebep"
+    if "convenio" in ref_low:
+        return "convenio"
+    if "3 - 2007" in ref_low or "3-2007" in ref_low or "3/2007" in ref_low:
+        return "lo_3_2007"
+    if "12 - 2007" in ref_low or "12-2007" in ref_low or "12/2007" in ref_low:
+        return "ley_12_2007"
+    if "1 - 2004" in ref_low or "1-2004" in ref_low or "1/2004" in ref_low:
+        return "lo_1_2004"
+    if "13 - 2007" in ref_low or "13-2007" in ref_low or "13/2007" in ref_low:
+        return "ley_13_2007"
+    if "31-1995" in ref_low or "31 - 1995" in ref_low or "31/1995" in ref_low:
+        return "ley_31_1995"
+    if "máquinas" in ref_low or "papel" in ref_low:
+        return "maquinas_papel"
+    if "cargas" in ref_low:
+        return "cargas"
+    if "emergencias" in ref_low:
+        return "emergencias"
+    return None
+
+
+def detectar_normas_en_texto(texto: str) -> set[str]:
+    encontradas: set[str] = set()
+    for norma_id, patrones in PATRONES_NORMAS:
+        for pat in patrones:
+            if re.search(pat, texto, re.IGNORECASE):
+                encontradas.add(norma_id)
+                break
+    return encontradas
 
 MENSAJE_BIENVENIDA = (
     "👋 ¡Bienvenido/a a *OrdenanzaCordoba* (`@ordenayuncordoba_bot`), "
@@ -1188,6 +1246,7 @@ def buscar_pregunta_cacheada_no_vista(
             SELECT bp.id, bp.pregunta, bp.opciones_json, bp.indice_correcta, bp.explicacion
             FROM banco_preguntas bp
             WHERE bp.fragmento_id = ?
+              AND COALESCE(bp.oculta, 0) = 0
               AND bp.id NOT IN (
                   SELECT COALESCE(pregunta_id, -1)
                   FROM encuestas_enviadas
@@ -1262,8 +1321,8 @@ def leer_ejemplos_clase(ruta: str = EJEMPLOS_PATH) -> str:
     return ""
 
 
-def obtener_errores_longitud(test: PreguntaTest) -> list[str]:
-    """Comprueba que ningún campo supere los límites de Telegram (300/100/200)."""
+def obtener_errores_longitud(test: PreguntaTest, max_opcion: int = TELEGRAM_MAX_OPCION) -> list[str]:
+    """Comprueba que ningún campo supere los límites de Telegram (300/100/200 o 95 en nuevas)."""
     errores = []
     if len(test.pregunta) > TELEGRAM_MAX_PREGUNTA:
         errores.append(
@@ -1274,9 +1333,9 @@ def obtener_errores_longitud(test: PreguntaTest) -> list[str]:
             f"- 'opciones' tiene {len(test.opciones)} elementos (debe tener exactamente 4)."
         )
     for idx, opcion in enumerate(test.opciones):
-        if len(opcion) > TELEGRAM_MAX_OPCION:
+        if len(opcion) > max_opcion:
             errores.append(
-                f"- 'opciones[{idx}]' tiene {len(opcion)} caracteres (máximo permitido: {TELEGRAM_MAX_OPCION}, objetivo: <= 95)."
+                f"- 'opciones[{idx}]' tiene {len(opcion)} caracteres (máximo permitido: {max_opcion})."
             )
     if not (0 <= test.indice_correcta <= 3):
         errores.append(
@@ -1286,6 +1345,40 @@ def obtener_errores_longitud(test: PreguntaTest) -> list[str]:
         errores.append(
             f"- 'explicacion' tiene {len(test.explicacion)} caracteres (máximo permitido: {TELEGRAM_MAX_EXPLICACION}, objetivo: <= 190)."
         )
+    return errores
+
+
+def validar_pregunta_post_generacion(test: PreguntaTest, referencia: str) -> list[str]:
+    """
+    Valida antes de guardar en `banco_preguntas`:
+    1. Longitudes estrictas (pregunta <= 300, opciones <= 95, explicacion <= 200).
+    2. Coherencia de norma: que no cite otra norma conocida distinta a `referencia`.
+    3. Coherencia de artículo: si `referencia` indica Artículo N y el enunciado cita otro Artículo M sin citar N.
+    """
+    errores = obtener_errores_longitud(test, max_opcion=TELEGRAM_MAX_OPCION_NUEVA)
+
+    norma_esperada = _norma_esperada_de_referencia(referencia)
+    texto_enunciado = test.pregunta
+    normas_enunciado = detectar_normas_en_texto(texto_enunciado)
+    if norma_esperada and normas_enunciado:
+        ajenas = normas_enunciado - {norma_esperada}
+        if ajenas and norma_esperada not in normas_enunciado:
+            errores.append(
+                f"- Norma citada en enunciado ({', '.join(sorted(ajenas))}) difiere de la referencia '{referencia}' ({norma_esperada})."
+            )
+
+    m_ref_art = re.search(r"art[íi]culo\s+(\d+(?:\s+(?:bis|ter|quater))?)", referencia, re.IGNORECASE)
+    if m_ref_art:
+        art_esp = re.sub(r"\s+", " ", m_ref_art.group(1).lower())
+        arts_citados = {
+            re.sub(r"\s+", " ", a.lower())
+            for a in re.findall(r"(?:art[íi]culo|art\.?)\s+(\d+(?:\s+(?:bis|ter|quater))?)", texto_enunciado, re.IGNORECASE)
+        }
+        if arts_citados and art_esp not in arts_citados:
+            errores.append(
+                f"- Artículo citado en enunciado ({', '.join(sorted(arts_citados))}) difiere del de referencia ('{art_esp}')."
+            )
+
     return errores
 
 
@@ -1329,6 +1422,7 @@ def buscar_cualquier_pregunta_cacheada_respaldo(
                    bp.pregunta, bp.opciones_json, bp.indice_correcta, bp.explicacion
             FROM banco_preguntas bp
             JOIN fragmentos f ON f.id = bp.fragmento_id
+            WHERE COALESCE(bp.oculta, 0) = 0
             ORDER BY RANDOM()
             LIMIT 25
             """
@@ -1446,24 +1540,30 @@ Recuerda:
         temperature=0.4,
     )
 
-    response = llamar_gemini(
-        client=client,
-        contents=prompt,
-        config=config,
-    )
-    pregunta_test = PreguntaTest.model_validate_json(response.text)
-
-    intento = 0
-    errores = obtener_errores_longitud(pregunta_test)
-    while errores and intento < max_reintentos_resumen:
-        intento += 1
-        print(
-            f"[Aviso] Límites de Telegram superados (intento de resumen {intento}/{max_reintentos_resumen}):"
+    max_reintentos_validacion = 2
+    for intento_val in range(max_reintentos_validacion + 1):
+        prompt_actual = prompt if intento_val == 0 else (
+            prompt + "\n\nCORRECCIÓN OBLIGATORIA: En el intento anterior se detectaron estos errores que debes corregir:\n"
+            + "\n".join(errores_val)
         )
-        for err in errores:
-            print(f"  {err}")
+        response = llamar_gemini(
+            client=client,
+            contents=prompt_actual,
+            config=config,
+        )
+        pregunta_test = PreguntaTest.model_validate_json(response.text)
 
-        prompt_resumen = f"""El siguiente JSON generado supera los límites máximos de caracteres de Telegram:
+        intento = 0
+        errores = obtener_errores_longitud(pregunta_test, max_opcion=TELEGRAM_MAX_OPCION_NUEVA)
+        while errores and intento < max_reintentos_resumen:
+            intento += 1
+            print(
+                f"[Aviso] Límites de Telegram superados (intento de resumen {intento}/{max_reintentos_resumen}):"
+            )
+            for err in errores:
+                print(f"  {err}")
+
+            prompt_resumen = f"""El siguiente JSON generado supera los límites máximos de caracteres de Telegram:
 {json.dumps(pregunta_test.model_dump(), ensure_ascii=False, indent=2)}
 
 Problemas detectados:
@@ -1471,7 +1571,7 @@ Problemas detectados:
 
 Por favor, resume y acorta los textos afectados manteniendo el rigor jurídico, la referencia exacta a '{referencia}', la homogeneidad de las 4 opciones y el mismo indice_correcta, cumpliendo estrictamente:
 - pregunta: máximo 280 caracteres (límite absoluto 300).
-- cada opción de opciones: máximo 95 caracteres (límite absoluto 100).
+- cada opción de opciones: máximo 95 caracteres.
 - explicacion: máximo 190 caracteres (límite absoluto 200).
 
 Texto original de referencia ({referencia}):
@@ -1479,15 +1579,26 @@ Texto original de referencia ({referencia}):
 {contenido}
 \"\"\""""
 
-        response = llamar_gemini(
-            client=client,
-            contents=prompt_resumen,
-            config=config,
-        )
-        pregunta_test = PreguntaTest.model_validate_json(response.text)
-        errores = obtener_errores_longitud(pregunta_test)
+            response = llamar_gemini(
+                client=client,
+                contents=prompt_resumen,
+                config=config,
+            )
+            pregunta_test = PreguntaTest.model_validate_json(response.text)
+            errores = obtener_errores_longitud(pregunta_test, max_opcion=TELEGRAM_MAX_OPCION_NUEVA)
 
-    return pregunta_test
+        errores_val = validar_pregunta_post_generacion(pregunta_test, referencia)
+        if not errores_val:
+            return pregunta_test
+
+        print(
+            f"[Aviso validador] Pregunta rechazada para '{referencia}' "
+            f"(intento {intento_val + 1}/{max_reintentos_validacion + 1}): {'; '.join(errores_val)}"
+        )
+
+    msg_descarte = f"[Descarte validador] Descartada tras {max_reintentos_validacion} reintentos para '{referencia}': {'; '.join(errores_val)}"
+    print(msg_descarte)
+    raise ValueError(msg_descarte)
 
 
 def mezclar_opciones_test(

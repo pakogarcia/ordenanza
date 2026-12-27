@@ -9,6 +9,7 @@ DB_PATH = "temario.db"
 INVENTARIO_PATH = "inventario_temario.txt"
 CHUNK_SIZE = 1500
 CHUNK_OVERLAP = 200
+MAX_FRAGMENTO_CHARS = 4000
 
 
 def obtener_archivos_pdf() -> list[str]:
@@ -104,19 +105,55 @@ def normalizar_espacios_y_saltos(texto: str) -> str:
     return "".join(resultado).strip()
 
 
+def _partir_fragmento_largo(referencia: str, contenido: str, max_chars: int = MAX_FRAGMENTO_CHARS) -> list[tuple[str, str]]:
+    """Parte un fragmento que supera `max_chars` en sub-partes coherentes para no saturar prompts."""
+    if len(contenido) <= max_chars:
+        return [(referencia, contenido)]
+    partes: list[tuple[str, str]] = []
+    inicio = 0
+    long_c = len(contenido)
+    idx_parte = 1
+    paso = 2200
+    while inicio < long_c:
+        fin = min(inicio + paso, long_c)
+        if fin < long_c:
+            corte = max(
+                contenido.rfind(". ", inicio + paso // 2, fin),
+                contenido.rfind("\n", inicio + paso // 2, fin),
+            )
+            if corte != -1:
+                fin = corte + 1
+        trozo = contenido[inicio:fin].strip()
+        if trozo:
+            etiqueta = referencia if idx_parte == 1 else f"{referencia} (parte {idx_parte})"
+            partes.append((etiqueta, trozo))
+            idx_parte += 1
+        if fin >= long_c:
+            break
+        inicio = max(inicio + 1, fin)
+    return partes
+
+
 def dividir_en_fragmentos(texto: str, nombre_tema: str) -> list[tuple[str, str]]:
     """
-    Divide el texto por artículos (tanto si 'Artículo X' va en línea propia, con título en la misma
-    línea, pegado a 'bis'/'ter' como '28bis', o al final de línea tras punto como '. Artículo 9.').
+    Divide el texto por artículos (incluyendo encabezados con sangría, ordinales 1º/1ª,
+    bis/ter/quater y Disposiciones adicionales/transitorias/derogatorias/finales) y parte
+    automáticamente cualquier fragmento que supere `MAX_FRAGMENTO_CHARS` (4.000).
     """
     # Insertar salto de línea si un encabezado 'Artículo X.' quedó al final de una línea tras un punto
     texto = re.sub(
-        r"(?<=\.)\s+((?:Art[íi]culo|Art\.)\s+\d+\s*(?:bis|ter|quater)?\.)(?=\s|$)",
+        r"(?<=\.)\s+((?:Art[íi]culo|Art\.)\s+\d+\s*(?:[ºª]|\.[ºª])?\s*(?:bis|ter|quater)?\.)(?=\s|$)",
         r"\n\1",
         texto,
     )
     patron_articulo = re.compile(
-        r"(?m)^((?:Art[íi]culo|Art\.)\s+\d+\s*(?:bis|ter|quater)?)\.?(?=\s|$)"
+        r"(?m)^\s*(?:"
+        r"((?:Art[íi]culo|Art\.)\s+\d+\s*(?:[ºª]|\.[ºª])?\s*(?:bis|ter|quater)?)"
+        r"(?=\s*(?:\.|—|-|:|$|\n|[A-ZÁÉÍÓÚÑ]))"
+        r"(?!\s+(?:CE\b|LECrim\b|de\s+la\b|del\b))"
+        r"|"
+        r"(Disposici[oó]n\s+(?:adicional|transitoria|derogatoria|final)(?:\s+(?:[uú]nica|primera|segunda|tercera|cuarta|quinta|sexta|s[eé]ptima|octava|novena|d[eé]cima|\d+[ªº]?))?)"
+        r")\.?"
     )
     coincidencias = list(patron_articulo.finditer(texto))
 
@@ -124,16 +161,19 @@ def dividir_en_fragmentos(texto: str, nombre_tema: str) -> list[tuple[str, str]]
 
     if coincidencias:
         for i, match in enumerate(coincidencias):
-            ref_bruta = re.sub(r"\s+", " ", match.group(1).strip())
-            num_match = re.search(
-                r"(\d+)\s*(bis|ter|quater)?", ref_bruta, re.IGNORECASE
-            )
-            if num_match:
-                num_parte = num_match.group(1)
-                sufijo = f" {num_match.group(2).lower()}" if num_match.group(2) else ""
-                art_str = f"Artículo {num_parte}{sufijo}"
+            ref_bruta = re.sub(r"\s+", " ", (match.group(1) or match.group(2) or "").strip())
+            if ref_bruta.lower().startswith("disposici"):
+                art_str = ref_bruta[0].upper() + ref_bruta[1:]
             else:
-                art_str = ref_bruta
+                num_match = re.search(
+                    r"(\d+)\s*(?:[ºª]|\.[ºª])?\s*(bis|ter|quater)?", ref_bruta, re.IGNORECASE
+                )
+                if num_match:
+                    num_parte = num_match.group(1)
+                    sufijo = f" {num_match.group(2).lower()}" if num_match.group(2) else ""
+                    art_str = f"Artículo {num_parte}{sufijo}"
+                else:
+                    art_str = ref_bruta
             referencia = f"{nombre_tema} | {art_str}"
 
             inicio_contenido = match.end()
@@ -146,7 +186,7 @@ def dividir_en_fragmentos(texto: str, nombre_tema: str) -> list[tuple[str, str]]
             contenido = normalizar_espacios_y_saltos(contenido_bruto)
 
             if contenido:
-                fragmentos.append((referencia, contenido))
+                fragmentos.extend(_partir_fragmento_largo(referencia, contenido))
     else:
         texto_limpio = normalizar_espacios_y_saltos(texto)
         num_frag = 1
@@ -252,10 +292,15 @@ def guardar_en_sqlite_preservando_usos(
         nuevos = 0
         actualizados = 0
         ids_activos: set[int] = set()
+        conteo_refs_lote: dict[str, int] = {}
 
         for referencia, contenido in todos_los_fragmentos:
-            if referencia in existentes_por_ref:
-                fid = existentes_por_ref[referencia]
+            conteo_refs_lote[referencia] = conteo_refs_lote.get(referencia, 0) + 1
+            num_oc = conteo_refs_lote[referencia]
+            ref_unica = referencia if num_oc == 1 else f"{referencia} ({num_oc})"
+
+            if ref_unica in existentes_por_ref:
+                fid = existentes_por_ref[ref_unica]
                 cursor.execute(
                     "UPDATE fragmentos SET contenido = ? WHERE id = ?",
                     (contenido, fid),
@@ -265,9 +310,11 @@ def guardar_en_sqlite_preservando_usos(
             else:
                 cursor.execute(
                     "INSERT INTO fragmentos (referencia, contenido, veces_usado, fallos_pendientes) VALUES (?, ?, 0, 0)",
-                    (referencia, contenido),
+                    (ref_unica, contenido),
                 )
-                ids_activos.add(int(cursor.lastrowid))
+                fid = int(cursor.lastrowid)
+                existentes_por_ref[ref_unica] = fid
+                ids_activos.add(fid)
                 nuevos += 1
 
         # Si algún artículo desapareció al actualizar un PDF, eliminarlo de `fragmentos` y `fallos_usuario`

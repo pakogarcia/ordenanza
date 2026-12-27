@@ -38,6 +38,7 @@ def exportar_preguntas_web(
                    bp.opciones_json, bp.indice_correcta, bp.explicacion
             FROM banco_preguntas bp
             JOIN fragmentos f ON f.id = bp.fragmento_id
+            WHERE COALESCE(bp.oculta, 0) = 0
             ORDER BY bp.id DESC
             """
         )
@@ -96,6 +97,10 @@ def exportar_preguntas_web(
 
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
+
+    print("Conteo por tema exportado:")
+    for t_info in payload["temas"]:
+        print(f"  - {t_info['nombre']}: {t_info['total']}")
 
     return len(preguntas_limpias)
 

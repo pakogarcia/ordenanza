@@ -1,32 +1,32 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-27 07:48 UTC",
-  "total_preguntas": 1126,
+  "actualizado_utc": "2026-12-27 10:28 UTC",
+  "total_preguntas": 1090,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 106
+      "total": 113
     },
     {
       "nombre": "Tema 14 Cargas",
-      "total": 11
+      "total": 9
     },
     {
       "nombre": "Tema1 - Constitucion",
-      "total": 314
+      "total": 308
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 38
+      "total": 39
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
-      "total": 83
+      "total": 87
     },
     {
       "nombre": "Tema13 - Emergencias Ayto Cordoba",
-      "total": 13
+      "total": 11
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
@@ -34,31 +34,31 @@
     },
     {
       "nombre": "Tema3 - RD - 2568",
-      "total": 26
+      "total": 17
     },
     {
       "nombre": "Tema4 - TREBEP",
-      "total": 108
+      "total": 109
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 45
+      "total": 38
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 148
+      "total": 124
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
-      "total": 27
+      "total": 28
     },
     {
       "nombre": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
-      "total": 56
+      "total": 57
     },
     {
       "nombre": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
-      "total": 39
+      "total": 38
     }
   ],
   "preguntas": [
@@ -904,7 +904,7 @@
     },
     {
       "id": 1085,
-      "tema": "Tema 14 Cargas",
+      "tema": "Tema11 Ley 31 - 1995",
       "articulo": "Artículo 5",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 5 de Tema 14 Cargas, referido a la consulta y participación de los trabajadores, ¿qué derecho específico se otorga conforme al art. 18.2 LPRL?",
@@ -949,7 +949,7 @@
     },
     {
       "id": 1082,
-      "tema": "Tema9 - Ley - 13 - 2007 - medidas - protencion",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
       "articulo": "Artículo 4",
       "modalidad": "directa",
       "pregunta": "Según el artículo 4 de la Ley de Igualdad, ¿cómo debe ser el enfoque de las políticas y acciones de los poderes públicos para erradicar la violencia de género?",
@@ -1744,7 +1744,7 @@
     },
     {
       "id": 1029,
-      "tema": "Tema 14 Cargas",
+      "tema": "Tema11 Ley 31 - 1995",
       "articulo": "Artículo 5",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el Artículo 5 de Tema 14 Cargas, cuando un trabajador de servicios auxiliares efectúa propuestas para mejorar su seguridad y salud, ¿en qué se basa este derecho?",
@@ -2371,96 +2371,6 @@
       ],
       "indice_correcta": 2,
       "explicacion": "Conforme al artículo 28 ter de la Ley Orgánica 1/2004, la indemnización será satisfecha por la o las personas civil o penalmente responsables."
-    },
-    {
-      "id": 987,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 155",
-      "modalidad": "importada",
-      "pregunta": "De acuerdo con el artículo 158.2 de la Constitución Española, el Fondo de Compensación se constituirá para corregir desequilibrios económicos interterritoriales y hacer efectivo el principio de solidaridad, con destino a:",
-      "opciones": [
-        "Gastos corrientes, distribuidos por el Gobierno entre las Comunidades Autónomas",
-        "Gastos de inversión, cuyos recursos serán distribuidos por las Cortes Generales entre las Comunidades Autónomas y provincias, en su caso",
-        "Gastos de inversión, distribuidos por el Senado entre las Comunidades Autónomas",
-        "La financiación de las Haciendas locales de las provincias con menor renta"
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Art. 158.2 CE: el Fondo de Compensación se destina a gastos de inversión y sus recursos los distribuyen las Cortes Generales entre Comunidades Autónomas y provincias, en su caso."
-    },
-    {
-      "id": 986,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 155",
-      "modalidad": "importada",
-      "pregunta": "Señale la respuesta incorrecta conforme al artículo 158.1 de la Constitución Española:",
-      "opciones": [
-        "En los Presupuestos Generales del Estado podrá establecerse una asignación a las Comunidades Autónomas",
-        "La asignación será en función del volumen de los servicios y actividades estatales que hayan asumido",
-        "La asignación será en función únicamente de la población y la extensión territorial",
-        "La asignación atenderá a la garantía de un nivel mínimo en la prestación de los servicios públicos fundamentales en todo el territorio español"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Art. 158.1 CE: la asignación atiende al volumen de servicios asumidos y a garantizar un nivel mínimo de servicios públicos fundamentales."
-    },
-    {
-      "id": 985,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 155",
-      "modalidad": "importada",
-      "pregunta": "Señale la respuesta correcta conforme al artículo 157.2 de la Constitución Española:",
-      "opciones": [
-        "Las Comunidades Autónomas podrán adoptar medidas tributarias sobre bienes situados fuera de su territorio si lo prevé su Estatuto",
-        "Las Comunidades Autónomas no podrán en ningún caso adoptar medidas tributarias sobre bienes situados fuera de su territorio o que supongan obstáculo para la libre circulación de mercancías o servicios",
-        "Las Comunidades Autónomas podrán obstaculizar la libre circulación de mercancías con fines de protección de su economía",
-        "Las Comunidades Autónomas podrán gravar bienes de otras Comunidades con autorización de las Cortes Generales"
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Art. 157.2 CE: no podrán adoptar medidas tributarias sobre bienes fuera de su territorio ni que obstaculicen la libre circulación de mercancías o servicios."
-    },
-    {
-      "id": 984,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 155",
-      "modalidad": "importada",
-      "pregunta": "¿Cuál de los siguientes no figura entre los recursos de las Comunidades Autónomas según el artículo 157.1 de la Constitución Española?",
-      "opciones": [
-        "Impuestos cedidos total o parcialmente por el Estado",
-        "Sus propios impuestos, tasas y contribuciones especiales",
-        "El producto de las operaciones de crédito",
-        "Tributos propios y participación en los de las Corporaciones locales"
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Art. 157.1 CE: los recursos son impuestos cedidos, recargos, impuestos propios, transferencias, rendimientos patrimoniales y producto de operaciones de crédito."
-    },
-    {
-      "id": 983,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 155",
-      "modalidad": "importada",
-      "pregunta": "De acuerdo con el artículo 156.2 de la Constitución Española, las Comunidades Autónomas podrán actuar como delegados o colaboradores del Estado para:",
-      "opciones": [
-        "La aprobación de los Presupuestos Generales del Estado",
-        "La recaudación, la gestión y la liquidación de los recursos tributarios de aquel",
-        "La fijación de los tipos de los impuestos estatales",
-        "La emisión de Deuda del Estado en su territorio"
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Art. 156.2 CE: podrán actuar como delegados o colaboradores del Estado para la recaudación, gestión y liquidación de sus recursos tributarios."
-    },
-    {
-      "id": 982,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 155",
-      "modalidad": "importada",
-      "pregunta": "Señale la respuesta incorrecta conforme al artículo 156.1 de la Constitución Española:",
-      "opciones": [
-        "Las Comunidades Autónomas gozarán de autonomía financiera para el desarrollo y ejecución de sus competencias",
-        "La autonomía financiera se ejercerá con arreglo al principio de coordinación con la Hacienda estatal",
-        "La autonomía financiera implica independencia de la Hacienda estatal, sin coordinación alguna",
-        "La autonomía financiera se ejercerá con arreglo al principio de solidaridad entre todos los españoles"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Art. 156.1 CE: la autonomía financiera se ejerce con arreglo a la coordinación con la Hacienda estatal y la solidaridad entre todos los españoles."
     },
     {
       "id": 981,
@@ -5478,21 +5388,6 @@
       "explicacion": "El art. 14 está fuera de sección; la Sección 1ª del Capítulo II va del art. 15 al 29."
     },
     {
-      "id": 780,
-      "tema": "Tema1 - Constitucion",
-      "articulo": "Artículo 1",
-      "modalidad": "importada",
-      "pregunta": "De acuerdo con la reforma constitucional de 2026 del artículo 69.3, en la elección de senadores:",
-      "opciones": [
-        "Formentera elige tres senadores e Ibiza uno",
-        "Ibiza y Formentera siguen eligiendo un senador conjunto",
-        "Ibiza y Formentera eligen un senador cada una",
-        "Ibiza elige tres senadores y Formentera uno"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Tras la reforma de 2026 del art. 69.3, Ibiza y Formentera eligen un senador cada una."
-    },
-    {
       "id": 779,
       "tema": "Tema1 - Constitucion",
       "articulo": "Artículo 1",
@@ -6274,7 +6169,7 @@
     },
     {
       "id": 727,
-      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "tema": "Tema1 - Constitucion",
       "articulo": "Artículo 30",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 30 de la Ley Orgánica 1/2004 contra la Violencia de Género, señale la afirmación INCORRECTA sobre el Observatorio Estatal de Violencia sobre la Mujer:",
@@ -9784,8 +9679,8 @@
     },
     {
       "id": 493,
-      "tema": "Tema13 - Emergencias Ayto Cordoba",
-      "articulo": "Artículo 4",
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 20",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 20 de Tema11 Ley 31 - 1995, ¿en qué materias debe adoptar medidas necesarias el empresario ante situaciones de emergencia?",
       "opciones": [
@@ -9844,8 +9739,8 @@
     },
     {
       "id": 489,
-      "tema": "Tema13 - Emergencias Ayto Cordoba",
-      "articulo": "Artículo 4",
+      "tema": "Tema11 Ley 31 - 1995",
+      "articulo": "Artículo 29",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el Artículo 29 de Tema11 Ley 31 - 1995, si un ordenanza observa un riesgo grave para la seguridad en su centro de trabajo, ¿qué debe hacer?",
       "opciones": [
@@ -9871,21 +9766,6 @@
       ],
       "indice_correcta": 3,
       "explicacion": "Según el art. 34 del Tema 11 (Ley 31/1995), la participación se canaliza en empresas o centros de trabajo con 6 o más trabajadores, no con 2."
-    },
-    {
-      "id": 487,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 52 de la Ley Orgánica 3/2007 de Igualdad, ¿qué medida debe adoptar la Administración de la Junta de Andalucía para facilitar la inserción laboral de mujeres víctimas de violencia de género?",
-      "opciones": [
-        "Establecer acuerdos con empresas y organizaciones sindicales.",
-        "Exigir que renuncien a su trabajo anterior para acceder a ayudas.",
-        "Prohibir la contratación de estas mujeres en el sector privado.",
-        "Limitar su acceso a la formación profesional básica."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "El artículo 52 de la Ley Orgánica 3/2007 de Igualdad establece que la Administración programará formación y acuerdos con empresas y sindicatos para la inserción laboral de estas mujeres."
     },
     {
       "id": 486,
@@ -10204,8 +10084,8 @@
     },
     {
       "id": 465,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 21",
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 28",
       "modalidad": "repaso",
       "pregunta": "Según el temario sobre máquinas y manejo de papel en el Ayuntamiento de Córdoba, ¿qué elementos imprescindibles componen cualquier tipo de fax?",
       "opciones": [
@@ -10368,21 +10248,6 @@
       "explicacion": "Según el temario sobre formatos informáticos, se usa JPG para compartir o mostrar imágenes por Web si no se van a editar."
     },
     {
-      "id": 454,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "repaso",
-      "pregunta": "Según el art. 10 bis de la Ley Orgánica 3/2007 de Igualdad, los programas dirigidos a hombres para la erradicación de la violencia de género podrán incluir:",
-      "opciones": [
-        "Sanciones económicas directas para los reincidentes.",
-        "Cursos obligatorios organizados exclusivamente por los sindicatos.",
-        "Medidas para la reducción del riesgo a través de la reeducación social.",
-        "La minoración de las ayudas destinadas a la protección de las víctimas."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el art. 10 bis de la Ley Orgánica 3/2007, estos programas pueden incluir medidas de reeducación social sin reducir fondos a las víctimas."
-    },
-    {
       "id": 453,
       "tema": "Tema10 - Relaciones - Administración",
       "articulo": "Fragmento 10",
@@ -10533,21 +10398,6 @@
       "explicacion": "El art. 28 bis de la Ley Orgánica 1/2004 establece que la reparación comprende compensación económica, recuperación, reparación simbólica y garantías de no repetición."
     },
     {
-      "id": 443,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 31",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 1 bis de la Ley Orgánica 3/2007 de Igualdad, ¿es obligatoria la interposición de denuncia para que se consideren víctimas de violencia de género y tengan sus derechos?",
-      "opciones": [
-        "No, no es necesaria la interposición de denuncia.",
-        "Sí, en todos los casos ante la autoridad policial o judicial.",
-        "Solo si se trata de violencia física y psicológica.",
-        "Únicamente cuando existan menores de edad afectados."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Conforme al artículo 1 bis de la Ley Orgánica 3/2007 de Igualdad, se consideran víctimas sin necesidad de interposición de denuncia."
-    },
-    {
       "id": 442,
       "tema": "Tema3 - RD - 2568",
       "articulo": "Artículo 35",
@@ -10638,21 +10488,6 @@
       "explicacion": "El Artículo 9 de la Ley 12/2007 de Igualdad de Andalucía obliga a las entidades instrumentales y corporaciones de derecho público, no a las entidades privadas en general."
     },
     {
-      "id": 436,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 39 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se denominan los servicios que deben ofrecer las Administraciones públicas para dar a conocer los derechos a las víctimas?",
-      "opciones": [
-        "Servicios de asistencia jurídica gratuita.",
-        "Servicios de inspección laboral.",
-        "Servicios de información accesibles.",
-        "Servicios de protección ciudadana."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el artículo 39 de la Ley Orgánica 3/2007 de Igualdad, las Administraciones contarán con servicios de información accesibles para las víctimas de violencia de género."
-    },
-    {
       "id": 435,
       "tema": "Tema - 12 - máquinas - papel",
       "articulo": "Fragmento 14",
@@ -10714,8 +10549,8 @@
     },
     {
       "id": 431,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 11",
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 47",
       "modalidad": "repaso",
       "pregunta": "Según el temario sobre conservación de material de oficina y papel del Ayuntamiento de Córdoba, ¿cuál es la temperatura ideal establecida para su almacenamiento?",
       "opciones": [
@@ -10819,8 +10654,8 @@
     },
     {
       "id": 424,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 35",
+      "tema": "Tema4 - TREBEP",
+      "articulo": "Artículo 13",
       "modalidad": "directa",
       "pregunta": "Según el Artículo 13 de el TREBEP (Estatuto Básico del Empleado Público), la designación del personal directivo profesional atenderá a los principios de:",
       "opciones": [
@@ -10876,21 +10711,6 @@
       ],
       "indice_correcta": 2,
       "explicacion": "En el ámbito del tratamiento de imágenes, la resolución de 300 ppp es la indicada para imágenes de alta calidad que se imprimirán en una imprenta o laboratorio fotográfico."
-    },
-    {
-      "id": 420,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 27",
-      "modalidad": "repaso",
-      "pregunta": "Según el art. 32 bis de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se gestionan las medidas de protección social del Plan integral personal de cada víctima?",
-      "opciones": [
-        "Mediante un registro municipal.",
-        "Mediante un expediente por cada ayuda.",
-        "A través de un informe de la policía.",
-        "A través de un expediente único."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Según el art. 32 bis de la Ley Orgánica 3/2007 de Igualdad, las medidas de protección social se gestionarán a través de un expediente único."
     },
     {
       "id": 419,
@@ -11086,21 +10906,6 @@
       ],
       "indice_correcta": 0,
       "explicacion": "Según el artículo 3 de la Ley Orgánica 1/2004, la Comisión de control se creará en un plazo máximo de un mes."
-    },
-    {
-      "id": 406,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 53 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se consideran las ausencias al trabajo de una empleada motivadas por violencia de género?",
-      "opciones": [
-        "Se considerarán como una excedencia forzosa.",
-        "Tendrán la consideración de justificadas.",
-        "Tendrán la consideración de injustificadas.",
-        "Se considerarán permisos retribuidos especiales."
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Conforme al artículo 53 de la Ley Orgánica 3/2007, dichas ausencias tendrán la consideración de justificadas."
     },
     {
       "id": 404,
@@ -11613,21 +11418,6 @@
       "explicacion": "Según el artículo 44 de la Constitución Española, los poderes públicos promoverán y tutelarán el acceso a la cultura."
     },
     {
-      "id": 367,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 1 bis de la Ley Orgánica 3/2007 de Igualdad, ¿es obligatoria la interposición de denuncia para que se reconozcan los derechos como víctima de violencia de género?",
-      "opciones": [
-        "Solo es obligatoria si se trata de violencia física.",
-        "Sí, es obligatorio presentar una denuncia formal previa.",
-        "No es necesaria la interposición de denuncia previa.",
-        "Solo cuando la víctima sea mayor de edad."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Conforme al artículo 1 bis de la Ley Orgánica 3/2007 de Igualdad, se tienen reconocidos los derechos sin necesidad de interposición de denuncia."
-    },
-    {
       "id": 366,
       "tema": "Tema10 - Relaciones - Administración",
       "articulo": "Fragmento 10",
@@ -11733,24 +11523,9 @@
       "explicacion": "Según el temario sobre máquinas de oficina y papel, a diferencia de las fotocopiadoras, el material que utilizan las impresoras para las copias se llaman cartuchos de tinta."
     },
     {
-      "id": 359,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 31",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 50 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben garantizar las Administraciones públicas respecto a la mujer en los procedimientos de vivienda protegida?",
-      "opciones": [
-        "La confidencialidad de los datos de su domicilio y situación.",
-        "La exención total de tasas en los trámites administrativos.",
-        "La adjudicación directa y preferente de un inmueble.",
-        "La gratuidad absoluta en el acceso a la vivienda protegida."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el art. 50 de la Ley Orgánica 3/2007 de Igualdad, se debe garantizar la confidencialidad de los datos del domicilio y situación de la mujer."
-    },
-    {
       "id": 358,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 119",
+      "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",
+      "articulo": "Artículo 7",
       "modalidad": "directa",
       "pregunta": "Según el artículo 7 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué deben adoptar las Administraciones educativas para la formación del profesorado?",
       "opciones": [
@@ -11806,21 +11581,6 @@
       ],
       "indice_correcta": 3,
       "explicacion": "Conforme al art. 27.2 de la Ley Orgánica 1/2004, el importe general es equivalente a seis meses de subsidio por desempleo."
-    },
-    {
-      "id": 353,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "repaso",
-      "pregunta": "Según el art. 32 bis de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se gestionan las medidas de protección social del Plan integral personal?",
-      "opciones": [
-        "Mediante múltiples expedientes abiertos.",
-        "A través de un expediente único.",
-        "A través de un registro municipal secreto.",
-        "Mediante un expediente judicial ordinario."
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Según el art. 32 bis de la Ley Orgánica 3/2007 de Igualdad, las medidas de protección social se gestionarán a través de un expediente único."
     },
     {
       "id": 352,
@@ -12664,8 +12424,8 @@
     },
     {
       "id": 295,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 35",
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 5",
       "modalidad": "directa",
       "pregunta": "Según el temario sobre máquinas y material de oficina, ¿qué características definen a las fotocopias profesionales o de alta producción?",
       "opciones": [
@@ -12754,8 +12514,8 @@
     },
     {
       "id": 288,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 20",
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 3",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según los apuntes de funcionamiento de máquinas de oficina del Temario del Ayuntamiento de Córdoba, ¿qué característica principal diferencia a las fotocopias xerográficas de las electrostáticas?",
       "opciones": [
@@ -12798,21 +12558,6 @@
       "explicacion": "Conforme al artículo 13 del Convenio Colectivo del Ayuntamiento de Córdoba, la ejecución de la OPE debe desarrollarse en el plazo improrrogable de tres años."
     },
     {
-      "id": 285,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 32 bis de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se denomina el plan que impulsa la Junta de Andalucía para proteger a las víctimas de violencia de género?",
-      "opciones": [
-        "Plan general de asistencia a la mujer.",
-        "Plan municipal de protección integral.",
-        "Plan especial de apoyo laboral y social.",
-        "Plan integral personal de carácter social."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Conforme al art. 32 bis de la Ley Orgánica 3/2007, se impulsa un Plan integral personal de carácter social para proteger a las víctimas de violencia de género."
-    },
-    {
       "id": 284,
       "tema": "Tema6 - Igualdad - 3 - 2007",
       "articulo": "Artículo 14",
@@ -12829,8 +12574,8 @@
     },
     {
       "id": 283,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 33",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 25",
       "modalidad": "repaso",
       "pregunta": "Según el art. 25 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo impulsará la Administración de la Junta de Andalucía la formación de los profesionales de los medios?",
       "opciones": [
@@ -12886,21 +12631,6 @@
       ],
       "indice_correcta": 0,
       "explicacion": "Según el Artículo 2 de el TREBEP (Estatuto Básico del Empleado Público), las Cortes Generales no se incluyen en su ámbito de aplicación general."
-    },
-    {
-      "id": 279,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 49 de la Ley Orgánica 3/2007 de Igualdad, ¿qué finalidad persigue la posibilidad de autorizar permutas de viviendas protegidas?",
-      "opciones": [
-        "Garantizar el acceso a la vivienda a las familias numerosas en situación de desempleo.",
-        "Renovar el parque público de viviendas de las Administraciones de Andalucía.",
-        "Proteger la integridad física y psicológica de mujeres víctimas de violencia de género.",
-        "Facilitar el cambio de domicilio por motivos laborales de los empleados públicos."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el artículo 49 de la Ley Orgánica 3/2007 de Igualdad, la permuta busca proteger la integridad física y psicológica de víctimas de violencia de género."
     },
     {
       "id": 278,
@@ -13084,8 +12814,8 @@
     },
     {
       "id": 266,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 11",
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 39",
       "modalidad": "repaso",
       "pregunta": "Según el Temario de Porteros/as del Ayuntamiento de Córdoba sobre tipos de papel, ¿con qué tipo de pasta se fabrica habitualmente el papel prensa?",
       "opciones": [
@@ -13099,8 +12829,8 @@
     },
     {
       "id": 265,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 33",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 22",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 22 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben incluir las Administraciones educativas en los planes de formación del profesorado?",
       "opciones": [
@@ -13458,21 +13188,6 @@
       "explicacion": "Conforme al Artículo 21 de la Ley Orgánica 3/2007 de Igualdad, se asegura formación específica a jueces, fiscales, fuerzas de seguridad y médicos forenses."
     },
     {
-      "id": 241,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "negativa",
-      "pregunta": "Según el Artículo 29 bis de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre la protección de la infancia y la adolescencia:",
-      "opciones": [
-        "La Junta garantiza protección social ante la violencia de género.",
-        "Se facilita atención psicológica a las menores que hayan sufrido violencia.",
-        "Se incorporan actuaciones ante la violencia ejercida por tecnologías y redes.",
-        "Se excluye expresamente de esta protección el acoso escolar por razón de género."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "El acoso escolar por razón de género sí está incluido expresamente en la protección. Artículo 29 bis de la Ley Orgánica 3/2007 de Igualdad."
-    },
-    {
       "id": 240,
       "tema": "Tema6 - Igualdad - 3 - 2007",
       "articulo": "Artículo 34",
@@ -13729,8 +13444,8 @@
     },
     {
       "id": 223,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 11",
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 41",
       "modalidad": "repaso",
       "pregunta": "Según el temario sobre características del papel, ¿cómo se denomina también al papel vegetal debido a sus propiedades y usos culinarios?",
       "opciones": [
@@ -13938,21 +13653,6 @@
       "explicacion": "Según el temario sobre uso de máquinas de oficina, la baja resolución (72 a 96 ppp) se destina a pantalla, no a impresión de alta calidad."
     },
     {
-      "id": 209,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 49 de la Ley Orgánica 3/2007 de Igualdad, ¿cuál es el fin principal de autorizar permutas de viviendas protegidas para mujeres?",
-      "opciones": [
-        "Otorgar una ayuda económica directa para la adquisición de vivienda",
-        "Proteger su integridad física y psicológica ante la violencia de género",
-        "Garantizar la gratuidad de los servicios públicos municipales en Córdoba",
-        "Facilitar el acceso al empleo público en las Administraciones públicas"
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Según el art. 49 de la Ley Orgánica 3/2007 de Igualdad, las permutas buscan proteger la integridad física y psicológica de víctimas de violencia de género."
-    },
-    {
       "id": 208,
       "tema": "Tema10 - Relaciones - Administración",
       "articulo": "Fragmento 16",
@@ -13999,8 +13699,8 @@
     },
     {
       "id": 205,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 119",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 22",
       "modalidad": "repaso",
       "pregunta": "Según el Artículo 22 de la Ley Orgánica 3/2007 de Igualdad, ¿quiénes adoptarán medidas para incluir formación en igualdad de género en los planes de profesorado?",
       "opciones": [
@@ -14014,8 +13714,8 @@
     },
     {
       "id": 204,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 34",
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 25",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] Según el artículo 25 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo impulsará la Administración la formación de los profesionales de los medios de comunicación?",
       "opciones": [
@@ -14044,8 +13744,8 @@
     },
     {
       "id": 202,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 5",
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 19",
       "modalidad": "directa",
       "pregunta": "Según el Temario de Porteros/as del Ayuntamiento de Córdoba (Tema 12), ¿a qué uso o destino corresponden las imágenes con una resolución de 300 ppp?",
       "opciones": [
@@ -14433,21 +14133,6 @@
       "explicacion": "Conforme al Tema 10 sobre relaciones con la Administración, la queja es la vía utilizada para mostrar disconformidad con el funcionamiento de los servicios."
     },
     {
-      "id": 176,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 12",
-      "modalidad": "negativa",
-      "pregunta": "Según el art. 57 bis de la Ley Orgánica 3/2007 de Igualdad, ¿cuál de las siguientes afirmaciones sobre la ventanilla única es INCORRECTA?",
-      "opciones": [
-        "Facilita la interconexión de los sistemas de atención, protección y seguridad.",
-        "Garantiza la cooperación, coordinación interinstitucional y trabajo en red.",
-        "Su establecimiento corresponde exclusivamente a los Ayuntamientos.",
-        "Da una respuesta integral a las víctimas de violencia de género."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el art. 57 bis de la LO 3/2007, es la Administración de la Junta de Andalucía la que establece este sistema único, no los Ayuntamientos."
-    },
-    {
       "id": 175,
       "tema": "Tema4 - TREBEP",
       "articulo": "Artículo 22",
@@ -14568,36 +14253,6 @@
       "explicacion": "Los cuerpos y escalas se crean, modifican y suprimen por ley, según el Artículo 75 del TREBEP (Estatuto Básico del Empleado Público)."
     },
     {
-      "id": 167,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 46 bis de la Ley Orgánica 3/2007 de Igualdad, ¿quiénes tienen derecho a la prestación económica anual en caso de violencia de género?",
-      "opciones": [
-        "Cualquier familiar que conviva en el domicilio.",
-        "Unicamente los hijos que residan fuera de Andalucía.",
-        "Unicamente los hijos mayores de edad y emancipados.",
-        "Los hijos menores de edad de las víctimas mortales."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Según el art. 46 bis de la Ley Orgánica 3/2007 de Igualdad, se reconoce a los hijos menores de edad de las víctimas mortales."
-    },
-    {
-      "id": 166,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 27",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 25 bis de la Ley Orgánica 3/2007 de Igualdad, ¿qué Administración promoverá la formación específica en materia de violencia de género en los servicios sociales?",
-      "opciones": [
-        "El Ayuntamiento de cada municipio.",
-        "La Administración General del Estado.",
-        "La Administración de la Junta de Andalucía.",
-        "La Diputación Provincial correspondiente."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Conforme al artículo 25 bis de la Ley Orgánica 3/2007 de Igualdad, la Junta de Andalucía promoverá dicha formación."
-    },
-    {
       "id": 165,
       "tema": "Tema6 - Igualdad - 3 - 2007",
       "articulo": "Artículo 8",
@@ -14688,36 +14343,6 @@
       "explicacion": "Según el art. 93.2 de la Ley 7/1985 (LBRL), la cuantía global de las retribuciones complementarias la fija el Pleno de la Corporación."
     },
     {
-      "id": 159,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 42 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se garantizará la atención de emergencia a las víctimas de violencia de género si así lo solicita la víctima?",
-      "opciones": [
-        "Que la atención sea realizada por mujeres.",
-        "Que la atención sea realizada en un centro penitenciario.",
-        "Que la atención sea realizada exclusivamente por hombres.",
-        "Que la atención se preste sin ningún tipo de asesoramiento."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el artículo 42 de la Ley Orgánica 3/2007, la Administración garantizará que la atención sea realizada por mujeres si la víctima lo solicita."
-    },
-    {
-      "id": 158,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 44 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se organiza la tipología de los centros de atención integral y acogida?",
-      "opciones": [
-        "En tres niveles de atención: emergencia, casas de acogida y pisos tutelados.",
-        "En dos niveles de atención: centros residenciales y centros de día.",
-        "En un único nivel asistencial gestionado por las Administraciones locales.",
-        "En cuatro niveles según la población del municipio donde se ubican."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "El artículo 44 de la Ley Orgánica 3/2007 establece que la tipología se organiza en tres niveles: emergencia, casas de acogida y pisos tutelados."
-    },
-    {
       "id": 157,
       "tema": "Tema1 - Constitucion",
       "articulo": "Artículo 2",
@@ -14776,21 +14401,6 @@
       ],
       "indice_correcta": 3,
       "explicacion": "Conforme al artículo 4 de la Ley Orgánica 1/2004, la Educación Secundaria Obligatoria desarrolla la relación pacífica y la igualdad de oportunidades."
-    },
-    {
-      "id": 153,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 7 bis de la Ley Orgánica 3/2007 de Igualdad, ¿qué naturaleza tiene el Observatorio Andaluz de la Violencia de Género?",
-      "opciones": [
-        "Un órgano unipersonal de carácter exclusivamente administrativo.",
-        "Un órgano colegiado, de composición interdepartamental y funciones asesoras.",
-        "Un servicio técnico municipal de atención directa a las víctimas.",
-        "Una comisión ejecutiva dependiente de la Junta de Andalucía."
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Según el artículo 7 bis de la Ley Orgánica 3/2007 de Igualdad, el Observatorio es un órgano colegiado, de composición interdepartamental y funciones asesoras."
     },
     {
       "id": 152,
@@ -14926,21 +14536,6 @@
       ],
       "indice_correcta": 2,
       "explicacion": "Tema 10: La información general orienta sobre la organización, servicios y competencias de la Administración andaluza."
-    },
-    {
-      "id": 142,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 41 de la Ley Orgánica 3/2007 de Igualdad, ¿qué corresponde asumir a los municipios en relación con las mujeres víctimas de violencia de género?",
-      "opciones": [
-        "Colaborar con la Junta de Andalucía en la atención e información.",
-        "Crear exclusivamente juzgados de violencia sobre la mujer.",
-        "Aprobar la ley autonómica contra la violencia machista.",
-        "Derivar todos los casos obligatoriamente al Defensor del Pueblo."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el artículo 41 de la Ley Orgánica 3/2007 de Igualdad, corresponde a los municipios colaborar con la Junta de Andalucía en la atención e información."
     },
     {
       "id": 140,
@@ -15138,21 +14733,6 @@
       "explicacion": "Según el art. 17.1 de la Ley 7/1985 (LBRL), la formación, mantenimiento, revisión y custodia del Padrón municipal corresponde al Ayuntamiento."
     },
     {
-      "id": 126,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 61",
-      "modalidad": "repaso",
-      "pregunta": "Según el art. 45 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo facilita la Administración andaluza el ingreso en centros a mujeres víctimas de violencia de género con problemas añadidos?",
-      "opciones": [
-        "Ingreso diferido tras superar un periodo de espera.",
-        "Ingreso condicionado a la autorización judicial previa.",
-        "Ingreso preferente en la red pública de centros existentes.",
-        "Ingreso obligatorio en centros privados concertados."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "El art. 45 de la Ley Orgánica 3/2007 de Igualdad prevé el ingreso preferente en la red pública de centros existentes."
-    },
-    {
       "id": 125,
       "tema": "Tema1 - Constitucion",
       "articulo": "Artículo 1",
@@ -15211,21 +14791,6 @@
       ],
       "indice_correcta": 2,
       "explicacion": "Conforme a la normativa reguladora del procedimiento administrativo, el rechazo de la notificación no detiene el procedimiento y este continúa."
-    },
-    {
-      "id": 121,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 33",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 37 de la Ley Orgánica 3/2007 de Igualdad, ¿qué profesionales integran las unidades de valoración integral de la violencia de género?",
-      "opciones": [
-        "Medicina Forense, Enfermería y Psicología.",
-        "Psiquiatría, Trabajo Social y Criminología.",
-        "Medicina General, Psicología y Derecho.",
-        "Medicina Forense, Psicología y Trabajo Social."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Según el artículo 37 de la Ley Orgánica 3/2007 de Igualdad, dichas unidades se integran por personal de la Medicina Forense, de la Psicología y del Trabajo Social."
     },
     {
       "id": 120,
@@ -15513,21 +15078,6 @@
       "explicacion": "Según el art. 60.4 de la Ley Orgánica 3/2007, la elaboración de los protocolos es impulsada por la Consejería competente en la materia."
     },
     {
-      "id": 99,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 42 de la Ley Orgánica 3/2007 de Igualdad, ¿quién debe realizar preferentemente la atención a las víctimas si estas lo solicitan?",
-      "opciones": [
-        "Personal sanitario especializado",
-        "Trabajadores sociales titulados",
-        "Funcionarios públicos acreditados",
-        "Mujeres"
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Según el artículo 42 de la Ley Orgánica 3/2007 de Igualdad, la Administración garantizará que la atención sea realizada por mujeres si la víctima lo solicita."
-    },
-    {
       "id": 98,
       "tema": "Tema6 - Igualdad - 3 - 2007",
       "articulo": "Artículo 25",
@@ -15676,21 +15226,6 @@
       ],
       "indice_correcta": 3,
       "explicacion": "Según el art. 8 de la Constitución Española, las bases de la organización militar se regulan por ley orgánica, no por ley ordinaria."
-    },
-    {
-      "id": 88,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 44 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se definen los centros que prestan protección inmediata y temporal a mujeres y menores en situaciones de crisis?",
-      "opciones": [
-        "Pisos tutelados",
-        "Casas de acogida",
-        "Centros de emergencia",
-        "Centros de atención integral especializada"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el artículo 44 de la Ley Orgánica 3/2007 de Igualdad, los centros de emergencia prestan acogida inmediata y temporal de corta duración."
     },
     {
       "id": 87,
@@ -15903,21 +15438,6 @@
       "explicacion": "Conforme al art. 25.2.b de la Ley 7/1985 (LBRL), los parques y jardines públicos son competencias municipales propias."
     },
     {
-      "id": 73,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "negativa",
-      "pregunta": "Según el artículo 41 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA respecto a las competencias de los municipios en violencia de género:",
-      "opciones": [
-        "Colaborar con la Junta de Andalucía en la atención a las mujeres.",
-        "Asumir la dirección exclusiva de los juzgados de violencia de género.",
-        "Derivar a servicios especializados los casos no atendibles localmente.",
-        "Crear las unidades de información y atención a mujeres víctimas."
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Los municipios no asumen la dirección de juzgados; sus funciones son la colaboración, creación de unidades y derivación según el art. 41 de la LO 3/2007."
-    },
-    {
       "id": 72,
       "tema": "Tema10 - Relaciones - Administración",
       "articulo": "Fragmento 2",
@@ -16006,21 +15526,6 @@
       ],
       "indice_correcta": 3,
       "explicacion": "Conforme al art. 25.1 del TREBEP, los funcionarios interinos perciben las retribuciones básicas y pagas extraordinarias del Subgrupo o Grupo."
-    },
-    {
-      "id": 65,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 11",
-      "modalidad": "negativa",
-      "pregunta": "Según el Artículo 45 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA respecto a la atención a colectivos especialmente vulnerables:",
-      "opciones": [
-        "La Junta de Andalucía solo podrá atender a mujeres, excluyendo a personas que convivan con ellas.",
-        "Se garantiza el ingreso en centros residenciales para mayores a quienes lo soliciten en el PIA.",
-        "Se pueden suscribir acuerdos con organizaciones sociales para mejorar la detección de casos.",
-        "Se facilitará el ingreso preferente en la red pública a mujeres víctimas de violencia de género."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "El Artículo 45 de la Ley Orgánica 3/2007 de Igualdad establece que se deben adoptar medidas específicas para personas vulnerables que convivan con la víctima, no excluyéndolas."
     },
     {
       "id": 64,
@@ -16203,21 +15708,6 @@
       "explicacion": "Según el artículo 6 de la Ley 7/1985 (LBRL), las entidades locales actúan con eficacia, descentralización, desconcentración y coordinación."
     },
     {
-      "id": 52,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "caso_practico",
-      "pregunta": "[Caso práctico] Según el art. 25 ter de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe ser la formación del personal encargado de la atención a las víctimas de violencia de género?",
-      "opciones": [
-        "Opcional y orientada exclusivamente a superiores.",
-        "Voluntaria y generalista para todo el personal.",
-        "Permanente, especializada y con carácter obligatorio.",
-        "Esporádica y centrada solo en trámites fiscales."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Conforme al art. 25 ter de la Ley Orgánica 3/2007 de Igualdad, se imparte formación permanente y especializada, con carácter obligatorio, al personal de atención a víctimas."
-    },
-    {
       "id": 51,
       "tema": "Tema4 - TREBEP",
       "articulo": "Artículo 7",
@@ -16248,21 +15738,6 @@
       "explicacion": "El artículo 13 de la Ley 7/1985 de Bases del Régimen Local (LBRL) establece expresamente que el convenio de fusión debe ser aprobado por mayoría simple de cada uno de los plenos."
     },
     {
-      "id": 49,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 36 de la Ley Orgánica 3/2007 de Igualdad, ¿qué medida deben tener los juzgados especializados en violencia de género para proteger a las víctimas?",
-      "opciones": [
-        "Un servicio exclusivo de escolta policial permanente en la entrada",
-        "Acceso al edificio totalmente independiente del resto de juzgados",
-        "Salas de espera compartidas para agilizar la tramitación procesal",
-        "Instalaciones que eviten el contacto directo entre víctimas y denunciado"
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Según el art. 36 de la Ley Orgánica 3/2007 de Igualdad, debe haber instalaciones que eviten el contacto directo entre víctimas y el denunciado."
-    },
-    {
       "id": 48,
       "tema": "Tema3 - RD - 2568",
       "articulo": "Artículo 34",
@@ -16291,21 +15766,6 @@
       ],
       "indice_correcta": 0,
       "explicacion": "El artículo 91 de la Ley 7/1985 de Bases del Régimen Local (LBRL) establece que los procesos de selección deben garantizar los principios de igualdad, mérito, capacidad y publicidad."
-    },
-    {
-      "id": 45,
-      "tema": "Tema6 - Igualdad - 3 - 2007",
-      "articulo": "Artículo 14",
-      "modalidad": "caso_practico",
-      "pregunta": "[Caso práctico] Según el artículo 42 de la Ley Orgánica 3/2007 de Igualdad, ante una situación de violencia de género, ¿quién debe garantizar la atención y acogida inmediata?",
-      "opciones": [
-        "Los Cuerpos y Fuerzas de Seguridad.",
-        "La Delegación del Gobierno central.",
-        "La Administración de la Junta de Andalucía.",
-        "El Ayuntamiento de Córdoba exclusivamente."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el artículo 42 de la Ley Orgánica 3/2007 de Igualdad, la Administración de la Junta de Andalucía garantiza esta atención de emergencia."
     },
     {
       "id": 44,
@@ -16519,8 +15979,8 @@
     },
     {
       "id": 30,
-      "tema": "Tema3 - RD - 2568",
-      "articulo": "Artículo 35",
+      "tema": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
+      "articulo": "Artículo 39",
       "modalidad": "repaso",
       "pregunta": "Según el artículo 39 de la Ley 12/2007 de Igualdad de Andalucía, ¿qué porcentaje mínimo de plazas se reserva en los cursos de formación para facilitar la promoción profesional?",
       "opciones": [
@@ -16819,8 +16279,8 @@
     },
     {
       "id": 10,
-      "tema": "Tema5 - convenio - ayun",
-      "articulo": "Artículo 12",
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 11",
       "modalidad": "caso_practico",
       "pregunta": "[Caso práctico] En la oficina de atención ciudadana del Ayuntamiento de Córdoba, el representante de una empresa (persona jurídica) pretende presentar una solicitud en papel. En materia de relaciones con la Administración, ¿es correcta esta presentación?",
       "opciones": [

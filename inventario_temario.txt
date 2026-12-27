@@ -1,8 +1,8 @@
 ============================================================================
-  INVENTARIO DE ARTÍCULOS EN BASE DE DATOS (523 FRAGMENTOS TOTALES)
+  INVENTARIO DE ARTÍCULOS EN BASE DE DATOS (607 FRAGMENTOS TOTALES)
 ============================================================================
 
-📚 Tema - 12 - máquinas - papel -> 47 artículos (preguntados al menos 1 vez: 44)
+📚 Tema - 12 - máquinas - papel -> 47 artículos (preguntados al menos 1 vez: 47)
 ----------------------------------------------------------------------------
    Fragmento 1, Fragmento 2, Fragmento 3, Fragmento 4, Fragmento 5, Fragmento 6, Fragmento 7, Fragmento 8
    Fragmento 9, Fragmento 10, Fragmento 11, Fragmento 12, Fragmento 13, Fragmento 14, Fragmento 15, Fragmento 16
@@ -11,7 +11,7 @@
    Fragmento 33, Fragmento 34, Fragmento 35, Fragmento 36, Fragmento 37, Fragmento 38, Fragmento 39, Fragmento 40
    Fragmento 41, Fragmento 42, Fragmento 43, Fragmento 44, Fragmento 45, Fragmento 46, Fragmento 47
 
-📚 Tema1 - Constitucion -> 75 artículos (preguntados al menos 1 vez: 74)
+📚 Tema1 - Constitucion -> 75 artículos (preguntados al menos 1 vez: 75)
 ----------------------------------------------------------------------------
    Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6, Art. 7, Art. 8
    Art. 9, Art. 10, Art. 11, Art. 12, Art. 13, Art. 14, Art. 15, Art. 16
@@ -30,7 +30,7 @@
    Fragmento 9, Fragmento 10, Fragmento 11, Fragmento 12, Fragmento 13, Fragmento 14, Fragmento 15, Fragmento 16
    Fragmento 17, Fragmento 18, Fragmento 19
 
-📚 Tema11 Ley 31 - 1995 -> 40 artículos (preguntados al menos 1 vez: 39)
+📚 Tema11 Ley 31 - 1995 -> 40 artículos (preguntados al menos 1 vez: 40)
 ----------------------------------------------------------------------------
    Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6, Art. 8, Art. 9
    Art. 10, Art. 11, Art. 12, Art. 13, Art. 14, Art. 15, Art. 16, Art. 17
@@ -38,11 +38,16 @@
    Art. 26, Art. 27, Art. 28, Art. 29, Art. 30, Art. 31, Art. 32, Art. 32 bis
    Art. 33, Art. 34, Art. 35, Art. 36, Art. 37, Art. 38, Art. 39, Art. 40
 
-📚 Tema13 - Emergencias Ayto Cordoba -> 8 artículos (preguntados al menos 1 vez: 8)
+📚 Tema13 - Emergencias Ayto Cordoba -> 44 artículos (preguntados al menos 1 vez: 8)
 ----------------------------------------------------------------------------
    Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6, Art. 7, Art. 8
+   Art. 3 (parte 2), Art. 4 (parte 2), Art. 4 (parte 3), Art. 4 (parte 4), Art. 4 (parte 5), Art. 4 (parte 6), Art. 4 (parte 7), Art. 4 (parte 8)
+   Art. 4 (parte 9), Art. 4 (parte 10), Art. 4 (parte 11), Art. 4 (parte 12), Art. 4 (parte 13), Art. 4 (parte 14), Art. 4 (parte 15), Art. 4 (parte 16)
+   Art. 4 (parte 17), Art. 4 (parte 18), Art. 4 (parte 19), Art. 4 (parte 20), Art. 4 (parte 21), Art. 4 (parte 22), Art. 4 (parte 23), Art. 4 (parte 24)
+   Art. 4 (parte 25), Art. 5 (parte 2), Art. 5 (parte 3), Art. 5 (parte 4), Art. 5 (parte 5), Art. 5 (parte 6), Art. 5 (parte 7), Art. 5 (parte 8)
+   Art. 5 (parte 9), Art. 6 (parte 2), Art. 6 (parte 3), Art. 8 (parte 2)
 
-📚 Tema2 - Ley - 7 - 1985 -> 72 artículos (preguntados al menos 1 vez: 69)
+📚 Tema2 - Ley - 7 - 1985 -> 93 artículos (preguntados al menos 1 vez: 72)
 ----------------------------------------------------------------------------
    Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6, Art. 7, Art. 8
    Art. 9, Art. 10, Art. 11, Art. 12, Art. 13, Art. 14, Art. 15, Art. 16
@@ -53,12 +58,15 @@
    Art. 101, Art. 102, Art. 103, Art. 103 bis, Art. 104, Art. 104 bis, Art. 121, Art. 122
    Art. 123, Art. 124, Art. 125, Art. 126, Art. 127, Art. 128, Art. 129, Art. 130
    Art. 131, Art. 132, Art. 133, Art. 134, Art. 135, Art. 136, Art. 137, Art. 138
+   Art. 13 (parte 2), Art. 13 (parte 3), Art. 13 (parte 4), Art. 16 (parte 2), Art. 16 (parte 3), Art. 17 (parte 2), Art. 17 (parte 3), Art. 21 (parte 2)
+   Art. 21 (parte 3), Art. 25 (parte 2), Art. 25 (parte 3), Art. 27 (parte 2), Art. 27 (parte 3), Art. 92 bis (parte 2), Art. 92 bis (parte 3), Art. 92 bis (parte 4)
+   Art. 92 bis (parte 5), Art. 99 (parte 2), Art. 99 (parte 3), Art. 123 (parte 2), Art. 123 (parte 3)
 
 📚 Tema3 - RD - 2568 -> 5 artículos (preguntados al menos 1 vez: 5)
 ----------------------------------------------------------------------------
    Art. 33, Art. 34, Art. 35, Art. 55, Art. 119
 
-📚 Tema4 - TREBEP -> 57 artículos (preguntados al menos 1 vez: 54)
+📚 Tema4 - TREBEP -> 74 artículos (preguntados al menos 1 vez: 57)
 ----------------------------------------------------------------------------
    Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6, Art. 7, Art. 8
    Art. 9, Art. 10, Art. 11, Art. 12, Art. 13, Art. 21, Art. 22, Art. 23
@@ -67,15 +75,17 @@
    Art. 49, Art. 50, Art. 51, Art. 52, Art. 53, Art. 54, Art. 55, Art. 56
    Art. 59, Art. 60, Art. 62, Art. 70, Art. 74, Art. 75, Art. 76, Art. 85
    Art. 86, Art. 87, Art. 88, Art. 89, Art. 90, Art. 91, Art. 92, Art. 95
-   Art. 96
+   Art. 96, Art. 48 (parte 2), Art. 48 (parte 3), Art. 49 (parte 2), Art. 49 (parte 3), Art. 49 (parte 4), Art. 49 (parte 5), Art. 49 (parte 6)
+   Art. 49 (parte 7), Art. 49 (parte 8), Art. 49 (parte 9), Art. 49 (parte 10), Art. 49 (parte 11), Art. 87 (parte 2), Art. 87 (parte 3), Art. 89 (parte 2)
+   Art. 89 (parte 3), Art. 89 (parte 4)
 
-📚 Tema5 - convenio - ayun -> 21 artículos (preguntados al menos 1 vez: 20)
+📚 Tema5 - convenio - ayun -> 21 artículos (preguntados al menos 1 vez: 21)
 ----------------------------------------------------------------------------
    Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6, Art. 7, Art. 8
    Art. 9, Art. 10, Art. 11, Art. 12, Art. 13, Art. 14, Art. 15, Art. 16
    Art. 17, Art. 18, Art. 19, Art. 20, Art. 21
 
-📚 Tema6 - Igualdad - 3 - 2007 -> 45 artículos (preguntados al menos 1 vez: 43)
+📚 Tema6 - Igualdad - 3 - 2007 -> 45 artículos (preguntados al menos 1 vez: 45)
 ----------------------------------------------------------------------------
    Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6, Art. 7, Art. 8
    Art. 9, Art. 10, Art. 11, Art. 12, Art. 13, Art. 14, Art. 15, Art. 16
@@ -84,13 +94,13 @@
    Art. 33, Art. 34, Art. 35, Art. 55, Art. 56, Art. 57, Art. 58, Art. 59
    Art. 60, Art. 61, Art. 62, Art. 63, Art. 64
 
-📚 Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia -> 20 artículos (preguntados al menos 1 vez: 18)
+📚 Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia -> 20 artículos (preguntados al menos 1 vez: 20)
 ----------------------------------------------------------------------------
    Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6, Art. 7, Art. 8
    Art. 9, Art. 9 bis, Art. 10, Art. 11, Art. 11 bis, Art. 12, Art. 13, Art. 31
    Art. 32, Art. 33, Art. 39, Art. 40
 
-📚 Tema8 - Ley - 1 - 2004 - Proteccion - violencia -> 35 artículos (preguntados al menos 1 vez: 34)
+📚 Tema8 - Ley - 1 - 2004 - Proteccion - violencia -> 35 artículos (preguntados al menos 1 vez: 35)
 ----------------------------------------------------------------------------
    Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6, Art. 7, Art. 8
    Art. 9, Art. 10, Art. 11, Art. 12, Art. 13, Art. 14, Art. 15, Art. 16
@@ -98,7 +108,7 @@
    Art. 24, Art. 25, Art. 26, Art. 27, Art. 28, Art. 28 bis, Art. 28 ter, Art. 29
    Art. 30, Art. 31, Art. 32
 
-📚 Tema9 - Ley - 13 - 2007 - medidas - protencion -> 73 artículos (preguntados al menos 1 vez: 69)
+📚 Tema9 - Ley - 13 - 2007 - medidas - protencion -> 78 artículos (preguntados al menos 1 vez: 73)
 ----------------------------------------------------------------------------
    Art. 1, Art. 1 bis, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6, Art. 7
    Art. 7 bis, Art. 8, Art. 9, Art. 10, Art. 10 bis, Art. 11, Art. 12, Art. 13
@@ -109,10 +119,11 @@
    Art. 40, Art. 41, Art. 41 bis, Art. 42, Art. 43, Art. 44, Art. 45, Art. 46
    Art. 46 bis, Art. 47, Art. 48, Art. 49, Art. 50, Art. 51, Art. 52, Art. 53
    Art. 54, Art. 55, Art. 56, Art. 57, Art. 57 bis, Art. 57 ter, Art. 58, Art. 59
-   Art. 60
+   Art. 60, Art. 3 (parte 2), Art. 3 (parte 3), Art. 3 (parte 4), Art. 8 (parte 2), Art. 8 (parte 3)
 
-📚 Tema 14 Cargas -> 6 artículos (preguntados al menos 1 vez: 0)
+📚 Tema 14 Cargas -> 11 artículos (preguntados al menos 1 vez: 6)
 ----------------------------------------------------------------------------
-   Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6
+   Art. 1, Art. 2, Art. 3, Art. 4, Art. 5, Art. 6, Art. 6 (parte 2), Art. 6 (parte 3)
+   Art. 6 (parte 4), Art. 6 (parte 5), Art. 6 (parte 6)
 
 ============================================================================

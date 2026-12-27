@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-27 10:47 UTC",
-  "total_preguntas": 1127,
+  "actualizado_utc": "2026-12-27 13:57 UTC",
+  "total_preguntas": 1134,
   "temas": [
     {
       "tema_id": 1,
@@ -12,7 +12,7 @@
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 197
+      "total": 198
     },
     {
       "tema_id": 3,
@@ -22,7 +22,7 @@
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 102
+      "total": 105
     },
     {
       "tema_id": 5,
@@ -62,12 +62,12 @@
     {
       "tema_id": 12,
       "nombre": "Tema 12 · Máquinas de Reprografía y Papel",
-      "total": 112
+      "total": 113
     },
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 11
+      "total": 13
     },
     {
       "tema_id": 14,
@@ -76,6 +76,118 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1238,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 89",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 89 de el TREBEP (Estatuto Básico del Empleado Público), ¿cuál de las siguientes es una modalidad de excedencia para los funcionarios de carrera?",
+      "opciones": [
+        "Excedencia extraordinaria por estudios.",
+        "Excedencia voluntaria por interés particular.",
+        "Excedencia obligatoria por méritos.",
+        "Excedencia temporal por motivos sindicales."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El art. 89 del TREBEP establece las modalidades de excedencia para funcionarios, entre ellas la voluntaria por interés particular."
+    },
+    {
+      "id": 1237,
+      "tema_id": 12,
+      "tema": "Tema 12 · Máquinas de Reprografía y Papel",
+      "articulo": "Fragmento 15",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre el funcionamiento de las multicopistas, ¿qué nombre recibe también el cliché, entendido como la superficie o relieve donde se encuentra la imagen a reproducir?",
+      "opciones": [
+        "Punzón",
+        "Bandeja de salida",
+        "Master",
+        "Sistema de admisión"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El texto establece que el cliché, también llamado Master, es la superficie o relieve donde está la imagen a reproducir en la multicopista."
+    },
+    {
+      "id": 1236,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 8)",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 49 e) del TREBEP, ¿hasta qué edad máxima se puede reconocer el permiso por cuidado de hijo menor afectado por cáncer u otra enfermedad grave?",
+      "opciones": [
+        "Hasta los 18 años de edad.",
+        "Hasta que el hijo cumpla 26 años.",
+        "Hasta que el hijo cumpla 23 años.",
+        "No existe límite máximo de edad."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 49 e) del TREBEP, este permiso se puede reconocer como máximo hasta que el hijo cumpla los 23 años."
+    },
+    {
+      "id": 1235,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 48 (parte 2)",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 48 del TREBEP, señale la afirmación INCORRECTA sobre el permiso por lactancia:",
+      "opciones": [
+        "El derecho de lactancia se puede transferir al otro progenitor.",
+        "Es un derecho individual que no puede transferirse al otro progenitor.",
+        "Se puede sustituir por una hora de ausencia o reducción de jornada.",
+        "Se incrementa proporcionalmente en los casos de parto múltiple."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 48 del TREBEP, el permiso por lactancia es un derecho individual no transferible al otro progenitor."
+    },
+    {
+      "id": 1234,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 16)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 4 (parte 16) de Tema13 - Emergencias Ayto Cordoba, en caso de un accidente de origen eléctrico, ¿qué actuación inicial se debe realizar obligatoriamente de forma inmediata?",
+      "opciones": [
+        "Tocar directamente al afectado para separarlo con las manos.",
+        "Avisar primero a los servicios de ayuda externa sin actuar.",
+        "Apagar los extintores próximos del edificio municipal.",
+        "Cortar inmediatamente el suministro de energía eléctrica."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Art. 4 (parte 16) de Tema13 - Emergencias Ayto Cordoba, ante un accidente eléctrico se debe cortar inmediatamente el suministro de energía eléctrica."
+    },
+    {
+      "id": 1233,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 9)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 4 (parte 9) de Tema13 - Emergencias Ayto Cordoba, ante una llamada de amenaza, la persona que la reciba debe:",
+      "opciones": [
+        "Ignorar los datos del formulario y colgar rápido",
+        "Discutir con el interlocutor para que desista",
+        "Conservar la calma, ser cortés y escuchar con atención",
+        "Colgar inmediatamente para avisar a la policía"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al Artículo 4 (parte 9) de Tema13 - Emergencias Ayto Cordoba, se debe conservar la calma, ser cortés y escuchar con atención."
+    },
+    {
+      "id": 1232,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21 (parte 3)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 21 (parte 3) de la Ley 7/1985 (LBRL), ¿en qué órgano puede delegar el Alcalde el ejercicio de las atribuciones contempladas en el párrafo j)?",
+      "opciones": [
+        "En cualquier concejal sin delegación.",
+        "En la Junta de Gobierno Local.",
+        "En la Comisión Informativa.",
+        "En el Pleno del Ayuntamiento."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 21 (parte 3) de la Ley 7/1985 (LBRL), el Alcalde podrá delegar las atribuciones del párrafo j) en la Junta de Gobierno Local."
+    },
     {
       "id": 1231,
       "tema_id": 2,

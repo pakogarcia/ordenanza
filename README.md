@@ -97,6 +97,7 @@ El módulo de auditoría continua (`5_auditoria_seguridad.py`, **14 controles au
 ├── 4_ver_estadisticas.py      # Panel local de rendimiento individual y repasos pendientes
 ├── 5_auditoria_seguridad.py   # Auditoría automatizada (14 controles: BD, AES, RGPD, web y secretos)
 ├── 6_exportar_web.py          # Exportador seguro de banco_preguntas hacia docs/preguntas.json
+├── 7_auditoria_banco.py       # Auditoría y limpieza de banco_preguntas (norma/artículo y campo oculta)
 ├── ejemplos_clase.txt         # Preguntas reales de convocatorias oficiales de Ordenanza/Conserje
 ├── actualizar_temario.bat     # Procesa nuevos PDFs, pasa la auditoría de seguridad y sube a GitHub
 ├── ver_temario.bat            # Muestra el inventario completo de artículos por tema
@@ -108,6 +109,13 @@ El módulo de auditoría continua (`5_auditoria_seguridad.py`, **14 controles au
 ├── requirements.txt           # Dependencias del proyecto
 └── .env.example               # Plantilla de variables de entorno
 ```
+
+---
+
+## 📥 Origen de la modalidad `importada`
+
+- Las **218 preguntas** con `modalidad = 'importada'` (todas de **Tema 1 · Constitución Española**) proceden del cuestionario propio aportado en formato `.docx` el 20/12/2026 (*Cuestionario de Constitución Española*, elaborado con patrones de exámenes oficiales de Auxiliar, Ordenanza y Subalterno), importadas directamente a `banco_preguntas` para ampliar el banco web y el caché de repasos a coste `0 €`.
+- Al pasarlas por el validador de norma/artículo y `7_auditoria_banco.py`, **211** quedaron activas y **7** quedaron marcadas con `oculta = 1` por corresponder a artículos no incluidos en el PDF actual de Constitución (`Art. 69.3` y `Arts. 156–158`, IDs `780` y `982–987`).
 
 ---
 

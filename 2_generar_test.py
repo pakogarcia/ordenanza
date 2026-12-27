@@ -21,6 +21,7 @@ DB_PATH = "temario.db"
 EJEMPLOS_PATH = "ejemplos_clase.txt"
 NUM_PREGUNTAS_POR_TANDA = int(os.getenv("NUM_PREGUNTAS", "5"))
 MAX_REPASOS_POR_TANDA = 2
+MAX_PREGUNTAS_POR_ARTICULO = 6
 FALLBACK_MODELS = [
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
@@ -1082,10 +1083,12 @@ def sincronizar_suscriptores(
 def obtener_fragmentos_nuevos_tanda(
     cantidad: int = NUM_PREGUNTAS_POR_TANDA,
     db_path: str = DB_PATH,
+    max_preguntas_articulo: int = MAX_PREGUNTAS_POR_ARTICULO,
 ) -> list[tuple[int, str, str, int]]:
     """
-    Selecciona `cantidad` fragmentos nuevos para la tanda común priorizando los de menor
-    `veces_usado` y evitando los preguntados en las últimas 48 horas.
+    Selecciona `cantidad` fragmentos nuevos para la tanda común priorizando los artículos
+    con menos preguntas activas en `banco_preguntas` (y menor `veces_usado`), respetando el
+    tope `max_preguntas_articulo` y evitando los preguntados en las últimas 48 horas.
     """
     if not os.path.exists(db_path):
         raise FileNotFoundError(
@@ -1109,27 +1112,40 @@ def obtener_fragmentos_nuevos_tanda(
 
         cursor.execute(
             """
-            SELECT id, referencia, contenido, veces_usado
-            FROM fragmentos
-            ORDER BY veces_usado ASC, RANDOM()
+            SELECT f.id, f.referencia, f.contenido, f.veces_usado,
+                   COALESCE(bp.num_preguntas, 0) AS num_preguntas
+            FROM fragmentos f
+            LEFT JOIN (
+                SELECT fragmento_id, COUNT(*) AS num_preguntas
+                FROM banco_preguntas
+                WHERE COALESCE(oculta, 0) = 0
+                GROUP BY fragmento_id
+            ) bp ON bp.fragmento_id = f.id
+            ORDER BY num_preguntas ASC, f.veces_usado ASC, RANDOM()
             """
         )
-        for fid, ref, cont, veces in cursor.fetchall():
+        candidatos = cursor.fetchall()
+
+        # 1ª pasada: ni recién preguntados en 48h ni por encima del tope por artículo
+        for fid, ref, cont, veces, num_p in candidatos:
             if len(seleccionados) >= cantidad:
                 break
-            if fid not in ids_usados and fid not in recien_preguntados:
+            if fid not in ids_usados and fid not in recien_preguntados and num_p < max_preguntas_articulo:
                 seleccionados.append((fid, ref, cont, veces))
                 ids_usados.add(fid)
 
+        # 2ª pasada: si faltan, relajar regla de 48h manteniendo el tope por artículo
         if len(seleccionados) < cantidad:
-            cursor.execute(
-                """
-                SELECT id, referencia, contenido, veces_usado
-                FROM fragmentos
-                ORDER BY veces_usado ASC, RANDOM()
-                """
-            )
-            for fid, ref, cont, veces in cursor.fetchall():
+            for fid, ref, cont, veces, num_p in candidatos:
+                if len(seleccionados) >= cantidad:
+                    break
+                if fid not in ids_usados and num_p < max_preguntas_articulo:
+                    seleccionados.append((fid, ref, cont, veces))
+                    ids_usados.add(fid)
+
+        # 3ª pasada de respaldo: si todo el banco superara el tope, completar por menor num_preguntas
+        if len(seleccionados) < cantidad:
+            for fid, ref, cont, veces, _ in candidatos:
                 if len(seleccionados) >= cantidad:
                     break
                 if fid not in ids_usados:
@@ -1193,13 +1209,28 @@ def limpiar_fallo_personal_enviado(
         conn.commit()
 
 
+def _tokens_similitud(texto: str) -> set[str]:
+    """Extrae tokens alfanuméricos normalizados en minúsculas para similitud Jaccard."""
+    t = re.sub(r"^(?:🔄\s*)?(?:\[Repaso\]\s*)?", "", texto).strip().lower()
+    return set(re.findall(r"[a-záéíóúüñ0-9]+", t))
+
+
+def similitud_jaccard(texto_a: str, texto_b: str) -> float:
+    """Calcula la similitud de Jaccard entre los tokens de dos enunciados."""
+    ta = _tokens_similitud(texto_a)
+    tb = _tokens_similitud(texto_b)
+    if not ta or not tb:
+        return 0.0
+    return len(ta & tb) / len(ta | tb)
+
+
 def guardar_en_banco_preguntas(
     fragmento_id: int,
     modalidad: str,
     test: PreguntaTest,
     db_path: str = DB_PATH,
 ) -> int:
-    """Guarda una pregunta generada en `banco_preguntas` evitando duplicados por enunciado."""
+    """Guarda una pregunta generada en `banco_preguntas` evitando duplicados exactos y por similitud (Jaccard > 0.85)."""
     preg_limpia = re.sub(r"^(?:🔄\s*)?(?:\[Repaso\]\s*)?", "", test.pregunta).strip()
     with sqlite3.connect(db_path) as conn:
         cursor = conn.cursor()
@@ -1210,6 +1241,18 @@ def guardar_en_banco_preguntas(
         existente = cursor.fetchone()
         if existente:
             return int(existente[0])
+
+        cursor.execute(
+            "SELECT id, pregunta FROM banco_preguntas WHERE fragmento_id = ? AND COALESCE(oculta, 0) = 0",
+            (fragmento_id,),
+        )
+        for ex_id, ex_preg in cursor.fetchall():
+            sim = similitud_jaccard(preg_limpia, ex_preg)
+            if sim > 0.85:
+                print(
+                    f"[Dedup Jaccard] Pregunta similar ({sim:.2f} > 0.85) a ID {ex_id} en fragmento {fragmento_id}; no se duplica."
+                )
+                return int(ex_id)
 
         cursor.execute(
             """

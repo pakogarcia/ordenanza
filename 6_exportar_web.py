@@ -10,11 +10,38 @@ OUTPUT_DIR = "docs"
 OUTPUT_JSON = os.path.join(OUTPUT_DIR, "preguntas.json")
 
 
+TEMAS_CANONICOS: list[tuple[int, str, tuple[str, ...]]] = [
+    (1, "Tema 1 · Constitución Española", ("constitucion", "constitución")),
+    (2, "Tema 2 · Ley 7/1985 Bases del Régimen Local", ("7 - 1985", "7-1985")),
+    (3, "Tema 3 · RD 2568/1986 (ROF)", ("2568",)),
+    (4, "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)", ("trebep",)),
+    (5, "Tema 5 · Convenio Colectivo Ayto. Córdoba", ("convenio",)),
+    (6, "Tema 6 · LO 3/2007 de Igualdad", ("3 - 2007", "3-2007")),
+    (7, "Tema 7 · Ley 12/2007 de Igualdad de Andalucía", ("12 - 2007", "12-2007")),
+    (8, "Tema 8 · LO 1/2004 Violencia de Género", ("1 - 2004", "1-2004")),
+    (9, "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)", ("13 - 2007", "13-2007")),
+    (10, "Tema 10 · Relaciones con la Administración", ("relaciones",)),
+    (11, "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales", ("31 - 1995", "31-1995")),
+    (12, "Tema 12 · Máquinas de Reprografía y Papel", ("máquinas", "maquinas", "papel")),
+    (13, "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba", ("emergencias",)),
+    (14, "Tema 14 · Manipulación Manual de Cargas", ("cargas",)),
+]
+
+
+def resolver_tema_canonico(tema_raw: str) -> tuple[int, str]:
+    """Devuelve `(tema_id, etiqueta_bonita)` estable para el selector y filtrado web."""
+    t_low = tema_raw.strip().lower()
+    # Comprobar primero los patrones con prefijo numérico de 2 dígitos (ej. 13-2007 antes que 3-2007)
+    for tid, etiqueta, claves in sorted(TEMAS_CANONICOS, key=lambda x: x[0], reverse=True):
+        if any(re.search(rf"(?<!\d){re.escape(c)}(?!\d)", t_low) for c in claves):
+            return tid, etiqueta
+    t = re.sub(r"\s*-\s*", " - ", tema_raw.strip())
+    return 99, re.sub(r"\s+", " ", t)
+
+
 def limpiar_titulo_tema(tema_raw: str) -> str:
-    """Devuelve un nombre legible y ordenado del tema para mostrar en el selector web."""
-    t = tema_raw.strip()
-    t = re.sub(r"\s*-\s*", " - ", t)
-    return re.sub(r"\s+", " ", t)
+    """Devuelve la etiqueta canónica legible del tema."""
+    return resolver_tema_canonico(tema_raw)[1]
 
 
 def exportar_preguntas_web(
@@ -46,7 +73,7 @@ def exportar_preguntas_web(
 
     preguntas_limpias = []
     vistas_texto = set()
-    temas_conteo: dict[str, int] = {}
+    temas_conteo: dict[int, dict[str, object]] = {}
 
     for pid, ref, modalidad, preg, opc_json, idx_corr, expl in filas:
         try:
@@ -66,13 +93,16 @@ def exportar_preguntas_web(
         vistas_texto.add(clave_dedup)
 
         tema_raw = ref.split(" | ", 1)[0] if " | " in ref else "Temario General"
-        tema = limpiar_titulo_tema(tema_raw)
+        tema_id, tema = resolver_tema_canonico(tema_raw)
         articulo = ref.split(" | ", 1)[1].strip() if " | " in ref else ref
 
-        temas_conteo[tema] = temas_conteo.get(tema, 0) + 1
+        if tema_id not in temas_conteo:
+            temas_conteo[tema_id] = {"tema_id": tema_id, "nombre": tema, "total": 0}
+        temas_conteo[tema_id]["total"] = int(temas_conteo[tema_id]["total"]) + 1
         preguntas_limpias.append(
             {
                 "id": int(pid),
+                "tema_id": tema_id,
                 "tema": tema,
                 "articulo": articulo,
                 "modalidad": modalidad or "directa",
@@ -89,8 +119,8 @@ def exportar_preguntas_web(
         "actualizado_utc": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "total_preguntas": len(preguntas_limpias),
         "temas": [
-            {"nombre": nombre, "total": count}
-            for nombre, count in sorted(temas_conteo.items(), key=lambda x: x[0])
+            temas_conteo[tid]
+            for tid in sorted(temas_conteo.keys())
         ],
         "preguntas": preguntas_limpias,
     }

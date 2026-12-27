@@ -571,18 +571,13 @@
 
         const grid = document.getElementById("tema-grid");
         grid.innerHTML = "";
-        const temasOrdenados = [...bankData.temas].sort((a, b) => {
-          const na = (a.nombre.match(/\d+/) || [999])[0];
-          const nb = (b.nombre.match(/\d+/) || [999])[0];
-          const diff = parseInt(na, 10) - parseInt(nb, 10);
-          return diff !== 0 ? diff : a.nombre.localeCompare(b.nombre, "es");
-        });
+        const temasOrdenados = [...bankData.temas].sort((a, b) => (a.tema_id || 99) - (b.tema_id || 99));
         temasOrdenados.forEach(t => {
           const lbl = document.createElement("label");
           lbl.className = "tema-chip checked";
           const cb = document.createElement("input");
           cb.type = "checkbox";
-          cb.value = t.nombre;
+          cb.value = String(t.tema_id);
           cb.checked = true;
           cb.dataset.total = t.total;
           cb.addEventListener("change", () => {
@@ -654,14 +649,14 @@
 
     document.getElementById("btn-start").addEventListener("click", () => {
       if (!bankData || !bankData.preguntas.length) return;
-      const selectedTemas = new Set(
-        [...document.querySelectorAll('#tema-grid input[type="checkbox"]:checked')].map(c => c.value)
+      const selectedTemaIds = new Set(
+        [...document.querySelectorAll('#tema-grid input[type="checkbox"]:checked')].map(c => parseInt(c.value, 10))
       );
-      if (!selectedTemas.size) {
+      if (!selectedTemaIds.size) {
         alert("Selecciona al menos un tema para comenzar el test.");
         return;
       }
-      let pool = bankData.preguntas.filter(q => selectedTemas.has(q.tema));
+      let pool = bankData.preguntas.filter(q => selectedTemaIds.has(q.tema_id));
 
       if (selectedMode === "fallos") {
         const failIds = new Set(getStoredFails());

@@ -3,54 +3,99 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OrdenanzaCordoba — Repaso Oficial de Oposiciones</title>
-  <meta name="description" content="Plataforma gratuita de test tipo oposición para Ordenanza del Ayuntamiento de Córdoba. Más de 1.000 preguntas oficiales por temas, simulacros y repaso de fallos." />
-  <meta property="og:title" content="OrdenanzaCordoba — Banco Oficial de Test" />
-  <meta property="og:description" content="Practica por temas, realiza simulacros con penalización o repasa tus fallos pendientes para Ordenanza del Ayuntamiento de Córdoba." />
+  <title>OrdenanzaCordoba — Aula Oficial de Test</title>
+  <meta name="description" content="Plataforma gratuita de test tipo oposición para Ordenanza y Subalterno del Ayuntamiento de Córdoba. Entrena por temas, realiza simulacros oficiales y repasa tus fallos." />
+  <meta property="og:title" content="OrdenanzaCordoba — Aula Oficial de Test" />
+  <meta property="og:description" content="Practica por temas, realiza simulacros con penalización o repasa tus fallos pendientes para Ordenanza y Subalterno del Ayuntamiento de Córdoba." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://pakogarcia.github.io/ordenanza/" />
   <meta property="og:locale" content="es_ES" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314365d'/%3E%3Cpath d='M16 26h32v4H16zm4 6h5v16h-5zm9.5 0h5v16h-5zm9.5 0h5v16h-5zM14 50h36v4H14zM32 10L14 22h36z' fill='%23d99b26'/%3E%3C/svg%3E" />
   <style>
     :root {
-      --bg: #f4f6fb;
+      --bg: #f1f5f9;
       --card: #ffffff;
+      --card-subtle: #f8fafc;
       --primary: #14365d;
       --primary-light: #1e4d82;
+      --primary-soft: #eff6ff;
       --accent: #d99b26;
-      --text: #1e293b;
-      --muted: #64748b;
+      --accent-soft: #fef3c7;
+      --accent-text: #92400e;
+      --text: #0f172a;
+      --muted: #475569;
       --border: #e2e8f0;
       --ok-bg: #dcfce7;
       --ok-border: #16a34a;
       --ok-text: #14532d;
+      --warn-bg: #fef9c3;
+      --warn-border: #ca8a04;
+      --warn-text: #713f12;
       --err-bg: #fee2e2;
       --err-border: #dc2626;
       --err-text: #7f1d1d;
+      --expl-bg: #f0f9ff;
+      --expl-border: #0284c7;
+      --expl-text: #0c4a6e;
+      --tag-bg: #e0f2fe;
+      --tag-text: #0369a1;
+      --shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0b1220;
+      --card: #111a2e;
+      --card-subtle: #16223b;
+      --primary: #3b82f6;
+      --primary-light: #60a5fa;
+      --primary-soft: rgba(59, 130, 246, 0.14);
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.18);
+      --accent-text: #fcd34d;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #243352;
+      --ok-bg: rgba(22, 163, 74, 0.2);
+      --ok-border: #22c55e;
+      --ok-text: #bbf7d0;
+      --warn-bg: rgba(202, 138, 4, 0.2);
+      --warn-border: #eab308;
+      --warn-text: #fef08a;
+      --err-bg: rgba(220, 38, 38, 0.2);
+      --err-border: #ef4444;
+      --err-text: #fecaca;
+      --expl-bg: rgba(14, 165, 233, 0.14);
+      --expl-border: #38bdf8;
+      --expl-text: #bae6fd;
+      --tag-bg: rgba(56, 189, 248, 0.16);
+      --tag-text: #7dd3fc;
+      --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
+      line-height: 1.55;
       min-height: 100vh;
       display: flex;
       flex-direction: column;
+      -webkit-font-smoothing: antialiased;
     }
 
     header {
-      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      background: linear-gradient(135deg, #14365d 0%, #1e4d82 100%);
       color: #fff;
-      padding: 1.25rem 1rem;
+      padding: 1rem;
       border-bottom: 4px solid var(--accent);
-      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
     }
 
     .header-inner {
-      max-width: 820px;
+      max-width: 880px;
       margin: 0 auto;
       display: flex;
       justify-content: space-between;
@@ -59,24 +104,58 @@
       gap: 0.75rem;
     }
 
-    .brand h1 { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; }
-    .brand p { font-size: 0.85rem; color: #cbd5e1; }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .brand h1 { font-size: 1.2rem; font-weight: 800; letter-spacing: -0.02em; color: #fff; }
+    .brand p { font-size: 0.82rem; color: #cbd5e1; }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
 
     .tg-link {
-      background: rgba(255,255,255,0.15);
+      background: rgba(255, 255, 255, 0.15);
       color: #fff;
       text-decoration: none;
       padding: 0.45rem 0.85rem;
       border-radius: 999px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 600;
-      border: 1px solid rgba(255,255,255,0.25);
+      border: 1px solid rgba(255, 255, 255, 0.28);
       transition: background 0.2s;
     }
-    .tg-link:hover { background: rgba(255,255,255,0.25); }
+    .tg-link:hover { background: rgba(255, 255, 255, 0.26); }
+
+    .theme-btn {
+      background: rgba(255, 255, 255, 0.15);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      padding: 0.42rem 0.75rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .theme-btn:hover { background: rgba(255, 255, 255, 0.26); }
 
     main {
-      max-width: 820px;
+      max-width: 880px;
       width: 100%;
       margin: 1.25rem auto;
       padding: 0 1rem 2rem;
@@ -85,47 +164,97 @@
 
     .card {
       background: var(--card);
-      border-radius: 14px;
+      border-radius: 16px;
       padding: 1.35rem;
-      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+      box-shadow: var(--shadow);
       border: 1px solid var(--border);
       margin-bottom: 1rem;
+    }
+
+    /* Pantalla de carga */
+    .loading-box {
+      text-align: center;
+      padding: 2.5rem 1rem;
+    }
+    .spinner {
+      width: 40px;
+      height: 40px;
+      border: 4px solid var(--border);
+      border-top-color: var(--primary);
+      border-radius: 50%;
+      margin: 0 auto 1rem;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* Hero de inicio que vende */
+    .hero-banner {
+      background: linear-gradient(135deg, var(--primary-soft) 0%, var(--card-subtle) 100%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 1.1rem;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      margin-bottom: 0.45rem;
+      letter-spacing: 0.02em;
+    }
+    .hero-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 0.35rem;
+      letter-spacing: -0.015em;
+    }
+    .hero-desc {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+    .hero-modes-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.45rem;
+      font-size: 0.82rem;
+      color: var(--text);
+    }
+    .hero-modes-list li {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.45rem 0.65rem;
     }
 
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 0.75rem;
-      margin-bottom: 1rem;
+      margin-bottom: 1.1rem;
     }
-
     .stat-box {
-      background: #f8fafc;
+      background: var(--card-subtle);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 12px;
       padding: 0.75rem;
       text-align: center;
     }
     .stat-box .num { font-size: 1.35rem; font-weight: 800; color: var(--primary); }
     .stat-box .lbl { font-size: 0.75rem; color: var(--muted); }
 
-    label {
+    label.section-label {
       display: block;
-      font-weight: 600;
-      font-size: 0.9rem;
-      margin-bottom: 0.35rem;
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 0.45rem;
       color: var(--primary);
-    }
-
-    select, .btn-group { margin-bottom: 1rem; width: 100%; }
-
-    select {
-      padding: 0.65rem 0.75rem;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      font-size: 0.95rem;
-      background: #fff;
-      color: var(--text);
     }
 
     .tema-toolbar {
@@ -134,48 +263,46 @@
       align-items: center;
       gap: 0.5rem;
       flex-wrap: wrap;
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.45rem;
     }
-    .tema-actions {
-      display: flex;
-      gap: 0.4rem;
-    }
+    .tema-actions { display: flex; gap: 0.4rem; }
     .btn-mini {
-      padding: 0.3rem 0.6rem;
-      border-radius: 6px;
+      padding: 0.35rem 0.65rem;
+      border-radius: 8px;
       border: 1px solid var(--border);
-      background: #fff;
+      background: var(--card);
       color: var(--primary);
       font-size: 0.78rem;
       font-weight: 600;
       cursor: pointer;
     }
-    .btn-mini:hover { background: #eff6ff; border-color: var(--primary); }
+    .btn-mini:hover { background: var(--primary-soft); border-color: var(--primary); }
     .tema-summary {
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       color: var(--muted);
       font-weight: 600;
+      margin-bottom: 0.45rem;
     }
     .tema-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
       gap: 0.45rem;
-      max-height: 230px;
+      max-height: 245px;
       overflow-y: auto;
-      padding: 0.5rem;
+      padding: 0.55rem;
       border: 1px solid var(--border);
-      border-radius: 10px;
-      background: #f8fafc;
-      margin-bottom: 1rem;
+      border-radius: 12px;
+      background: var(--card-subtle);
+      margin-bottom: 1.1rem;
     }
     .tema-chip {
       display: flex;
       align-items: center;
       gap: 0.45rem;
-      padding: 0.45rem 0.6rem;
+      padding: 0.5rem 0.65rem;
       border-radius: 8px;
       border: 1px solid var(--border);
-      background: #fff;
+      background: var(--card);
       cursor: pointer;
       font-size: 0.82rem;
       font-weight: 500;
@@ -185,14 +312,14 @@
     }
     .tema-chip.checked {
       border-color: var(--primary);
-      background: #eff6ff;
+      background: var(--primary-soft);
       color: var(--primary);
       font-weight: 600;
     }
     .tema-chip input {
       accent-color: var(--primary);
-      width: 15px;
-      height: 15px;
+      width: 16px;
+      height: 16px;
       cursor: pointer;
       flex-shrink: 0;
     }
@@ -200,32 +327,32 @@
       margin-left: auto;
       font-size: 0.75rem;
       color: var(--muted);
-      font-weight: 600;
+      font-weight: 700;
       flex-shrink: 0;
     }
 
     .mode-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
       gap: 0.65rem;
-      margin-bottom: 1rem;
+      margin-bottom: 1.1rem;
     }
-
     .mode-btn {
       border: 2px solid var(--border);
-      background: #fff;
-      border-radius: 10px;
-      padding: 0.75rem;
+      background: var(--card);
+      border-radius: 12px;
+      padding: 0.85rem;
       text-align: left;
       cursor: pointer;
       transition: all 0.15s;
+      color: var(--text);
     }
     .mode-btn.active {
       border-color: var(--primary);
-      background: #eff6ff;
+      background: var(--primary-soft);
     }
-    .mode-btn strong { display: block; font-size: 0.92rem; color: var(--primary); }
-    .mode-btn span { font-size: 0.78rem; color: var(--muted); }
+    .mode-btn strong { display: block; font-size: 0.94rem; color: var(--primary); margin-bottom: 0.15rem; }
+    .mode-btn span { font-size: 0.79rem; color: var(--muted); display: block; }
 
     .qty-row {
       display: flex;
@@ -235,12 +362,13 @@
     }
     .qty-pill {
       flex: 1;
-      min-width: 70px;
-      padding: 0.55rem;
-      border-radius: 8px;
+      min-width: 72px;
+      padding: 0.6rem;
+      border-radius: 10px;
       border: 1px solid var(--border);
-      background: #fff;
-      font-weight: 600;
+      background: var(--card);
+      color: var(--text);
+      font-weight: 700;
       cursor: pointer;
       text-align: center;
     }
@@ -250,54 +378,100 @@
       border-color: var(--primary);
     }
 
+    .inline-alert {
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 0.85rem;
+    }
+
     .btn-primary {
       width: 100%;
-      padding: 0.85rem 1.2rem;
+      padding: 0.9rem 1.2rem;
       background: var(--primary);
       color: #fff;
       border: none;
-      border-radius: 10px;
+      border-radius: 12px;
       font-size: 1rem;
       font-weight: 700;
       cursor: pointer;
-      transition: background 0.2s;
+      transition: filter 0.18s;
     }
-    .btn-primary:hover { background: var(--primary-light); }
+    .btn-primary:hover { filter: brightness(1.08); }
+
     .btn-secondary {
       padding: 0.65rem 1rem;
-      background: #e2e8f0;
+      background: var(--card-subtle);
       color: var(--text);
-      border: none;
-      border-radius: 8px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
       font-size: 0.9rem;
       font-weight: 600;
       cursor: pointer;
     }
+    .btn-secondary:hover { border-color: var(--primary); }
 
+    /* Hueco previsto para acceso premium */
+    .premium-teaser {
+      margin-top: 1.1rem;
+      padding: 0.95rem 1.1rem;
+      border-radius: 12px;
+      border: 1px dashed var(--accent);
+      background: var(--card-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+    .premium-teaser strong { color: var(--text); font-size: 0.92rem; display: block; }
+    .premium-teaser span { color: var(--muted); font-size: 0.8rem; }
+    .premium-badge {
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-size: 0.78rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Tarjeta de pregunta */
+    .quiz-header-sticky {
+      position: sticky;
+      top: 0.4rem;
+      z-index: 10;
+      background: var(--card);
+      padding-bottom: 0.55rem;
+      margin-bottom: 0.65rem;
+    }
     .quiz-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 0.65rem;
-      font-size: 0.85rem;
+      gap: 0.5rem;
+      margin-bottom: 0.55rem;
+      font-size: 0.86rem;
       color: var(--muted);
-      font-weight: 600;
+      font-weight: 700;
     }
-
     .timer-badge {
-      background: #fef3c7;
-      color: #92400e;
-      padding: 0.25rem 0.6rem;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      padding: 0.25rem 0.65rem;
       border-radius: 999px;
       font-variant-numeric: tabular-nums;
+      font-weight: 800;
     }
-
     .progress-bar {
-      height: 7px;
+      height: 8px;
       background: var(--border);
       border-radius: 999px;
       overflow: hidden;
-      margin-bottom: 1rem;
     }
     .progress-fill {
       height: 100%;
@@ -308,60 +482,69 @@
 
     .tag-tema {
       display: inline-block;
-      background: #e0f2fe;
-      color: #0369a1;
-      font-size: 0.75rem;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      font-size: 0.76rem;
       font-weight: 700;
-      padding: 0.2rem 0.55rem;
+      padding: 0.25rem 0.6rem;
       border-radius: 6px;
-      margin-bottom: 0.6rem;
+      margin-bottom: 0.65rem;
     }
 
     .question-text {
       font-size: 1.08rem;
-      font-weight: 600;
+      font-weight: 700;
       margin-bottom: 1rem;
-      color: #0f172a;
+      color: var(--text);
     }
 
-    .options-list { display: flex; flex-direction: column; gap: 0.6rem; }
-
+    .options-list { display: flex; flex-direction: column; gap: 0.65rem; }
     .option-btn {
       display: flex;
       align-items: flex-start;
-      gap: 0.65rem;
+      gap: 0.7rem;
       width: 100%;
+      min-height: 52px;
       text-align: left;
-      padding: 0.85rem 1rem;
-      border-radius: 10px;
+      padding: 0.9rem 1rem;
+      border-radius: 12px;
       border: 2px solid var(--border);
-      background: #fff;
+      background: var(--card);
       font-size: 0.96rem;
       color: var(--text);
       cursor: pointer;
-      transition: all 0.15s;
+      transition: all 0.14s;
     }
-    .option-btn:hover:not(:disabled) { border-color: var(--primary-light); background: #f8fafc; }
+    .option-btn:hover:not(:disabled) { border-color: var(--primary); background: var(--primary-soft); }
     .option-btn:disabled { cursor: default; }
-
-    .option-btn.selected { border-color: var(--primary); background: #eff6ff; }
+    .option-btn.selected { border-color: var(--primary); background: var(--primary-soft); }
     .option-btn.correct { border-color: var(--ok-border); background: var(--ok-bg); color: var(--ok-text); font-weight: 600; }
     .option-btn.wrong { border-color: var(--err-border); background: var(--err-bg); color: var(--err-text); }
 
     .opt-letter {
       font-weight: 800;
-      min-width: 22px;
+      min-width: 24px;
       color: var(--primary);
     }
+    .option-btn.correct .opt-letter { color: var(--ok-border); }
+    .option-btn.wrong .opt-letter { color: var(--err-border); }
 
     .explanation-box {
       margin-top: 1rem;
-      padding: 0.85rem 1rem;
-      background: #f0f9ff;
-      border-left: 4px solid #0284c7;
-      border-radius: 6px;
+      padding: 0.9rem 1rem;
+      background: var(--expl-bg);
+      border-left: 4px solid var(--expl-border);
+      border-radius: 10px;
       font-size: 0.9rem;
-      color: #0c4a6e;
+      color: var(--expl-text);
+    }
+    .explanation-ref {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.25rem;
+      opacity: 0.9;
     }
 
     .quiz-actions {
@@ -372,20 +555,57 @@
       margin-top: 1.15rem;
     }
 
+    /* Resultados con semáforo */
     .score-banner {
       text-align: center;
-      padding: 1rem;
-      background: #f8fafc;
-      border-radius: 12px;
+      padding: 1.15rem;
+      background: var(--card-subtle);
+      border-radius: 14px;
       border: 1px solid var(--border);
       margin-bottom: 1rem;
     }
-    .score-big { font-size: 2.3rem; font-weight: 800; color: var(--primary); }
-    .score-sub { font-size: 0.9rem; color: var(--muted); }
+    .score-big { font-size: 2.4rem; font-weight: 800; color: var(--primary); }
+    .score-sub { font-size: 0.92rem; color: var(--muted); margin-top: 0.25rem; }
+
+    .breakdown-section {
+      margin-bottom: 1.15rem;
+    }
+    .breakdown-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 0.5rem;
+    }
+    .semaforo-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 0.8rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card-subtle);
+      font-size: 0.82rem;
+    }
+    .semaforo-pill {
+      padding: 0.18rem 0.5rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.75rem;
+      white-space: nowrap;
+    }
+    .sem-ok { background: var(--ok-bg); color: var(--ok-text); }
+    .sem-warn { background: var(--warn-bg); color: var(--warn-text); }
+    .sem-err { background: var(--err-bg); color: var(--err-text); }
 
     .review-item {
       border-bottom: 1px solid var(--border);
-      padding: 0.85rem 0;
+      padding: 0.9rem 0;
     }
     .review-item:last-child { border-bottom: none; }
 
@@ -393,33 +613,68 @@
 
     footer {
       text-align: center;
-      padding: 1.15rem 1rem;
-      font-size: 0.9rem;
+      padding: 1.1rem 1rem;
+      font-size: 0.86rem;
       color: #e2e8f0;
-      background: var(--primary);
+      background: #14365d;
       border-top: 3px solid var(--accent);
       margin-top: auto;
     }
     footer strong { color: #fbbf24; }
     footer a { color: #ffffff; text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .stats-grid { grid-template-columns: 1fr; gap: 0.5rem; }
+      .card { padding: 1rem; border-radius: 12px; }
+      .question-text { font-size: 1rem; }
+      .option-btn { padding: 0.85rem; font-size: 0.93rem; }
+    }
   </style>
 </head>
 <body>
   <header>
     <div class="header-inner">
       <div class="brand">
-        <h1>🏛️ OrdenanzaCordoba — Aula de Repaso</h1>
-        <p id="meta-info">Por Pako García · Cargando banco de preguntas...</p>
+        <svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M16 26h32v4H16zm4 6h5v16h-5zm9.5 0h5v16h-5zm9.5 0h5v16h-5zM14 50h36v4H14zM32 10L14 22h36z" fill="#d99b26"/>
+        </svg>
+        <div>
+          <h1>OrdenanzaCordoba</h1>
+          <p id="meta-info">Oposiciones Ordenanza · Cargando banco oficial...</p>
+        </div>
       </div>
-      <a class="tg-link" href="https://t.me/ordenayuncordoba_bot" target="_blank" rel="noopener">
-        📲 Bot @ordenayuncordoba_bot
-      </a>
+      <div class="header-actions">
+        <button type="button" id="btn-theme" class="theme-btn" aria-label="Cambiar entre modo claro y oscuro">🌙 Oscuro</button>
+        <a class="tg-link" href="https://t.me/ordenayuncordoba_bot" target="_blank" rel="noopener">
+          📲 @ordenayuncordoba_bot
+        </a>
+      </div>
     </div>
   </header>
 
   <main>
-    <!-- PANTALLA DE INICIO / CONFIGURACIÓN -->
-    <section id="screen-home" class="card">
+    <!-- ESTADO DE CARGA / ERROR -->
+    <section id="screen-loading" class="card loading-box" aria-live="polite">
+      <div class="spinner" id="loading-spinner"></div>
+      <p id="loading-msg" style="font-weight: 600; color: var(--muted);">Cargando el banco oficial de preguntas...</p>
+      <button type="button" id="btn-retry-load" class="btn-secondary hidden" style="margin-top: 0.85rem;">🔄 Reintentar carga</button>
+    </section>
+
+    <!-- PANTALLA DE INICIO -->
+    <section id="screen-home" class="card hidden">
+      <div class="hero-banner">
+        <span class="hero-badge">AYUNTAMIENTO DE CÓRDOBA · ORDENANZA / SUBALTERNO</span>
+        <h2 class="hero-title">Entrena con <span id="hero-total">-</span> preguntas oficiales verificadas</h2>
+        <p class="hero-desc">
+          Web de repaso gratuita conectada con el bot diario de Telegram <strong>@ordenayuncordoba_bot</strong>. Elige los temas que quieras reforzar y entrena a tu ritmo:
+        </p>
+        <ul class="hero-modes-list">
+          <li><strong>📖 Estudio Inmediato:</strong> corrige al instante con artículo y explicación.</li>
+          <li><strong>⏱️ Simulacro Oficial:</strong> cronómetro y nota real (+1 / −0,25) al finalizar.</li>
+          <li><strong>🔄 Repasar Mis Fallos:</strong> ataca solo los errores guardados en tu dispositivo.</li>
+        </ul>
+      </div>
+
       <div class="stats-grid">
         <div class="stat-box">
           <div class="num" id="stat-total-bank">-</div>
@@ -427,7 +682,7 @@
         </div>
         <div class="stat-box">
           <div class="num" id="stat-local-ok">0</div>
-          <div class="lbl">Tus aciertos (navegador)</div>
+          <div class="lbl">Tus aciertos</div>
         </div>
         <div class="stat-box">
           <div class="num" id="stat-local-fails">0</div>
@@ -436,16 +691,16 @@
       </div>
 
       <div class="tema-toolbar">
-        <label style="margin-bottom: 0;">📚 Selecciona uno o varios temas:</label>
+        <label class="section-label" style="margin-bottom: 0;">📚 Selecciona uno o varios temas:</label>
         <div class="tema-actions">
           <button type="button" id="btn-temas-all" class="btn-mini">✅ Todos</button>
           <button type="button" id="btn-temas-none" class="btn-mini">🧹 Ninguno</button>
         </div>
       </div>
-      <div id="tema-summary" class="tema-summary" aria-live="polite" style="margin-bottom: 0.4rem;"></div>
+      <div id="tema-summary" class="tema-summary" aria-live="polite"></div>
       <div id="tema-grid" class="tema-grid"></div>
 
-      <label>🎯 Modo de entrenamiento:</label>
+      <label class="section-label">🎯 Modo de entrenamiento:</label>
       <div class="mode-grid">
         <button type="button" class="mode-btn active" data-mode="estudio" aria-label="Modo Estudio Inmediato" aria-pressed="true">
           <strong>📖 Estudio Inmediato</strong>
@@ -461,7 +716,7 @@
         </button>
       </div>
 
-      <label>🔢 Número de preguntas:</label>
+      <label class="section-label">🔢 Número de preguntas:</label>
       <div class="qty-row">
         <button type="button" class="qty-pill" data-qty="10" aria-label="10 preguntas" aria-pressed="false">10</button>
         <button type="button" class="qty-pill active" data-qty="20" aria-label="20 preguntas" aria-pressed="true">20</button>
@@ -469,20 +724,34 @@
         <button type="button" class="qty-pill" data-qty="all" aria-label="Todas las preguntas" aria-pressed="false">Todas</button>
       </div>
 
+      <div id="home-alert" class="inline-alert hidden" role="alert"></div>
+
       <button type="button" id="btn-start" class="btn-primary">🚀 Comenzar Test</button>
-      <div style="text-align: right; margin-top: 0.65rem;">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.75rem;">
+        <button type="button" id="btn-home-fails" class="btn-mini" aria-label="Repasar solo mis fallos guardados">🔄 Repasar solo mis fallos</button>
         <button type="button" id="btn-reset-progress" class="btn-mini" aria-label="Borrar mi progreso guardado en este dispositivo">🗑️ Borrar mi progreso</button>
+      </div>
+
+      <!-- Hueco previsto para futuro acceso premium -->
+      <div class="premium-teaser" aria-label="Área Premium prevista para futuras convocatorias">
+        <div>
+          <strong>🔒 Acceso Academias y Área Premium</strong>
+          <span>Seguimiento en la nube, simulacros por convocatoria y rankings exclusivos.</span>
+        </div>
+        <span class="premium-badge">Próximamente</span>
       </div>
     </section>
 
     <!-- PANTALLA DEL CUESTIONARIO -->
     <section id="screen-quiz" class="card hidden">
-      <div class="quiz-top">
-        <span id="quiz-counter">Pregunta 1 de 20</span>
-        <span id="quiz-timer" class="timer-badge hidden">60:00</span>
-        <button type="button" id="btn-quit" class="btn-secondary" style="padding: 0.3rem 0.65rem; font-size: 0.8rem;">Salir</button>
+      <div class="quiz-header-sticky">
+        <div class="quiz-top">
+          <span id="quiz-counter">Pregunta 1 de 20</span>
+          <span id="quiz-timer" class="timer-badge hidden">⏱️ 60:00</span>
+          <button type="button" id="btn-quit" class="btn-secondary" style="padding: 0.35rem 0.7rem; font-size: 0.8rem;">Salir</button>
+        </div>
+        <div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
       </div>
-      <div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
 
       <div id="quiz-tag" class="tag-tema"></div>
       <div id="quiz-question" class="question-text"></div>
@@ -491,7 +760,7 @@
 
       <div class="quiz-actions">
         <button type="button" id="btn-skip" class="btn-secondary">Dejar en blanco</button>
-        <button type="button" id="btn-next" class="btn-primary hidden" style="width: auto; padding: 0.65rem 1.35rem;">Siguiente ➡️</button>
+        <button type="button" id="btn-next" class="btn-primary hidden" style="width: auto; padding: 0.7rem 1.4rem;">Siguiente ➡️</button>
       </div>
     </section>
 
@@ -502,12 +771,23 @@
         <div class="score-sub" id="res-resumen"></div>
       </div>
 
-      <div style="display: flex; gap: 0.65rem; flex-wrap: wrap; margin-bottom: 1rem;">
-        <button type="button" id="btn-restart" class="btn-primary" style="flex: 1;">🏠 Volver al Menú</button>
-        <button type="button" id="btn-retry-fails" class="btn-secondary hidden" style="flex: 1;">🔄 Repasar fallos de este test</button>
+      <div style="display: flex; gap: 0.65rem; flex-wrap: wrap; margin-bottom: 1.1rem;">
+        <button type="button" id="btn-restart" class="btn-primary" style="flex: 1; min-width: 170px;">🏠 Volver al Menú</button>
+        <button type="button" id="btn-retry-fails" class="btn-secondary hidden" style="flex: 1; min-width: 170px;">🔄 Repasar fallos de este test</button>
+        <button type="button" id="btn-results-saved-fails" class="btn-secondary hidden" style="flex: 1; min-width: 170px;">📌 Repasar solo mis fallos</button>
       </div>
 
-      <h3 style="font-size: 1rem; color: var(--primary); margin-bottom: 0.5rem;">📋 Revisión de respuestas:</h3>
+      <div class="breakdown-section">
+        <h3 class="breakdown-title">📊 Semáforo por Tema</h3>
+        <div id="res-by-tema" class="breakdown-grid"></div>
+      </div>
+
+      <div class="breakdown-section">
+        <h3 class="breakdown-title">📌 Semáforo por Artículo</h3>
+        <div id="res-by-art" class="breakdown-grid"></div>
+      </div>
+
+      <h3 class="breakdown-title" style="margin-top: 0.5rem;">📋 Revisión detallada de respuestas:</h3>
       <div id="res-review"></div>
     </section>
   </main>
@@ -520,6 +800,7 @@
   <script>
     const LS_FAILS = "ordenanza_fallos_ids_v1";
     const LS_OK_COUNT = "ordenanza_aciertos_count_v1";
+    const LS_THEME = "ordenanza_theme_v1";
 
     let bankData = null;
     let selectedMode = "estudio";
@@ -530,6 +811,24 @@
     let answers = [];
     let timerInterval = null;
     let secondsLeft = 3600;
+
+    // Gestión de tema claro/oscuro con respeto a prefers-color-scheme
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      const btn = document.getElementById("btn-theme");
+      if (btn) btn.textContent = theme === "dark" ? "☀️ Claro" : "🌙 Oscuro";
+    }
+    (function initTheme() {
+      const saved = localStorage.getItem(LS_THEME);
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      applyTheme(saved || (prefersDark ? "dark" : "light"));
+    })();
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      const next = cur === "dark" ? "light" : "dark";
+      localStorage.setItem(LS_THEME, next);
+      applyTheme(next);
+    });
 
     function hashEnunciado(texto) {
       let h = 2166136261;
@@ -582,8 +881,21 @@
       return parseInt(localStorage.getItem(LS_OK_COUNT) || "0", 10) || 0;
     }
 
+    function showHomeAlert(msg) {
+      const el = document.getElementById("home-alert");
+      if (!msg) {
+        el.classList.add("hidden");
+        el.textContent = "";
+      } else {
+        el.textContent = msg;
+        el.classList.remove("hidden");
+      }
+    }
+
     function refreshHomeStats() {
-      document.getElementById("stat-total-bank").textContent = bankData ? bankData.total_preguntas : "-";
+      const total = bankData ? bankData.total_preguntas : "-";
+      document.getElementById("stat-total-bank").textContent = total;
+      document.getElementById("hero-total").textContent = total;
       document.getElementById("stat-local-ok").textContent = getOkCount();
       document.getElementById("stat-local-fails").textContent = getStoredFails().length;
     }
@@ -608,9 +920,18 @@
     }
 
     async function init() {
+      const loadSec = document.getElementById("screen-loading");
+      const spinner = document.getElementById("loading-spinner");
+      const loadMsg = document.getElementById("loading-msg");
+      const retryBtn = document.getElementById("btn-retry-load");
+      spinner.classList.remove("hidden");
+      retryBtn.classList.add("hidden");
+      loadMsg.textContent = "Cargando el banco oficial de preguntas...";
+
       try {
         const todayVer = new Date().toISOString().slice(0, 10).replace(/-/g, "");
         const resp = await fetch("preguntas.json?v=" + todayVer);
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
         bankData = await resp.json();
         pruneStaleFails();
         document.getElementById("meta-info").textContent =
@@ -630,6 +951,7 @@
           cb.addEventListener("change", () => {
             lbl.classList.toggle("checked", cb.checked);
             updateTemaSummary();
+            showHomeAlert("");
           });
           const spanName = document.createElement("span");
           spanName.textContent = t.nombre;
@@ -643,10 +965,16 @@
         });
         updateTemaSummary();
         refreshHomeStats();
+        loadSec.classList.add("hidden");
+        document.getElementById("screen-home").classList.remove("hidden");
       } catch (e) {
-        document.getElementById("meta-info").textContent = "Error cargando preguntas.json";
+        spinner.classList.add("hidden");
+        loadMsg.textContent = "⚠️ No se pudo cargar preguntas.json. Comprueba tu conexión.";
+        retryBtn.classList.remove("hidden");
       }
     }
+
+    document.getElementById("btn-retry-load").addEventListener("click", init);
 
     function updateTemaSummary() {
       const checks = [...document.querySelectorAll('#tema-grid input[type="checkbox"]')];
@@ -668,6 +996,7 @@
         cb.closest(".tema-chip").classList.add("checked");
       });
       updateTemaSummary();
+      showHomeAlert("");
     });
 
     document.getElementById("btn-temas-none").addEventListener("click", () => {
@@ -685,6 +1014,7 @@
       localStorage.removeItem(LS_FAILS);
       localStorage.removeItem(LS_OK_COUNT);
       refreshHomeStats();
+      showHomeAlert("Progreso borrado correctamente en este dispositivo.");
     });
 
     document.querySelectorAll(".mode-btn").forEach(btn => {
@@ -696,6 +1026,7 @@
         btn.classList.add("active");
         btn.setAttribute("aria-pressed", "true");
         selectedMode = btn.dataset.mode;
+        showHomeAlert("");
       });
     });
 
@@ -711,32 +1042,15 @@
       });
     });
 
-    document.getElementById("btn-start").addEventListener("click", () => {
-      if (!bankData || !bankData.preguntas.length) return;
-      const selectedTemaIds = new Set(
-        [...document.querySelectorAll('#tema-grid input[type="checkbox"]:checked')].map(c => parseInt(c.value, 10))
-      );
-      if (!selectedTemaIds.size) {
-        alert("Selecciona al menos un tema para comenzar el test.");
-        return;
-      }
-      let pool = bankData.preguntas.filter(q => selectedTemaIds.has(q.tema_id));
-
-      if (selectedMode === "fallos") {
-        const failIds = new Set(getStoredFails());
-        pool = pool.filter(q => failIds.has(q.id));
-        if (!pool.length) {
-          alert("¡No tienes fallos pendientes en este filtro! Elige Estudio o Simulacro.");
-          return;
-        }
-      }
-
-      pool = shuffleArray(pool);
-      const limit = selectedQty === "all" ? pool.length : Math.min(selectedQty, pool.length);
-      currentQuestions = pool.slice(0, limit).map(shuffleQuestionOptions);
+    function startQuizWithPool(pool, modeOverride) {
+      if (modeOverride) selectedMode = modeOverride;
+      const shuffled = shuffleArray(pool);
+      const limit = selectedQty === "all" ? shuffled.length : Math.min(selectedQty, shuffled.length);
+      currentQuestions = shuffled.slice(0, limit).map(shuffleQuestionOptions);
       currentIndex = 0;
       answers = new Array(currentQuestions.length).fill(null);
 
+      showHomeAlert("");
       document.getElementById("screen-home").classList.add("hidden");
       document.getElementById("screen-results").classList.add("hidden");
       document.getElementById("screen-quiz").classList.remove("hidden");
@@ -760,7 +1074,47 @@
       }
 
       renderQuestion();
+    }
+
+    document.getElementById("btn-start").addEventListener("click", () => {
+      if (!bankData || !bankData.preguntas.length) return;
+      const selectedTemaIds = new Set(
+        [...document.querySelectorAll('#tema-grid input[type="checkbox"]:checked')].map(c => parseInt(c.value, 10))
+      );
+      if (!selectedTemaIds.size) {
+        showHomeAlert("Selecciona al menos un tema para comenzar el test.");
+        return;
+      }
+      let pool = bankData.preguntas.filter(q => selectedTemaIds.has(q.tema_id));
+      if (!pool.length) {
+        showHomeAlert("No hay preguntas disponibles en los temas seleccionados.");
+        return;
+      }
+
+      if (selectedMode === "fallos") {
+        const failIds = new Set(getStoredFails());
+        pool = pool.filter(q => failIds.has(q.id));
+        if (!pool.length) {
+          showHomeAlert("¡Enhorabuena! No tienes fallos pendientes en los temas seleccionados.");
+          return;
+        }
+      }
+
+      startQuizWithPool(pool);
     });
+
+    function startSavedFailsQuiz() {
+      if (!bankData || !bankData.preguntas.length) return;
+      const failIds = new Set(getStoredFails());
+      const pool = bankData.preguntas.filter(q => failIds.has(q.id));
+      if (!pool.length) {
+        showHomeAlert("No tienes fallos pendientes guardados en este dispositivo.");
+        return;
+      }
+      startQuizWithPool(pool, "fallos");
+    }
+
+    document.getElementById("btn-home-fails").addEventListener("click", startSavedFailsQuiz);
 
     function updateTimerUI() {
       const m = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
@@ -778,7 +1132,7 @@
 
       const explEl = document.getElementById("quiz-explanation");
       explEl.classList.add("hidden");
-      explEl.textContent = "";
+      explEl.innerHTML = "";
 
       const nextBtn = document.getElementById("btn-next");
       const skipBtn = document.getElementById("btn-skip");
@@ -801,7 +1155,7 @@
     }
 
     function handleAnswer(chosenIdx) {
-      if (answers[currentIndex] !== null && selectedMode === "estudio") return;
+      if (answers[currentIndex] !== null && selectedMode !== "simulacro") return;
       answers[currentIndex] = chosenIdx;
       const q = currentQuestions[currentIndex];
       const buttons = document.querySelectorAll("#quiz-options .option-btn");
@@ -816,14 +1170,11 @@
       setStoredFailsEntries(fails);
 
       if (selectedMode === "simulacro") {
-        buttons.forEach((b, idx) => {
-          b.classList.toggle("selected", idx === chosenIdx);
-        });
+        buttons.forEach((b, idx) => b.classList.toggle("selected", idx === chosenIdx));
         goNextOrFinish();
         return;
       }
 
-      // Modo Estudio o Repaso de Fallos: corrección instantánea
       buttons.forEach((b, idx) => {
         b.disabled = true;
         if (idx === q.indice_correcta) b.classList.add("correct");
@@ -831,8 +1182,15 @@
       });
 
       const explEl = document.getElementById("quiz-explanation");
-      explEl.textContent = `💡 ${q.explicacion}`;
+      const refDiv = document.createElement("div");
+      refDiv.className = "explanation-ref";
+      refDiv.textContent = `Referencia: ${q.tema} · ${q.articulo}`;
+      const txtDiv = document.createElement("div");
+      txtDiv.textContent = `💡 ${q.explicacion}`;
+      explEl.innerHTML = "";
+      explEl.append(refDiv, txtDiv);
       explEl.classList.remove("hidden");
+
       document.getElementById("btn-skip").classList.add("hidden");
       document.getElementById("btn-next").classList.remove("hidden");
     }
@@ -859,6 +1217,33 @@
       refreshHomeStats();
     });
 
+    function renderSemaforoGrid(containerId, statsMap) {
+      const container = document.getElementById(containerId);
+      container.innerHTML = "";
+      const entries = [...statsMap.entries()].sort((a, b) => b[1].wrong - a[1].wrong || a[0].localeCompare(b[0], "es"));
+      entries.forEach(([label, st]) => {
+        const card = document.createElement("div");
+        card.className = "semaforo-card";
+        const nameSpan = document.createElement("span");
+        nameSpan.textContent = label;
+        const pct = st.total ? Math.round((st.ok / st.total) * 100) : 0;
+        const pill = document.createElement("span");
+        let cls = "sem-ok";
+        let icon = "🟢";
+        if (st.wrong >= 2 || pct < 50) {
+          cls = "sem-err";
+          icon = "🔴";
+        } else if (st.wrong === 1 || pct < 80) {
+          cls = "sem-warn";
+          icon = "🟡";
+        }
+        pill.className = `semaforo-pill ${cls}`;
+        pill.textContent = `${icon} ${st.ok}/${st.total} (${st.wrong} fallos)`;
+        card.append(nameSpan, pill);
+        container.appendChild(card);
+      });
+    }
+
     function finishQuiz() {
       clearInterval(timerInterval);
       document.getElementById("screen-quiz").classList.add("hidden");
@@ -869,27 +1254,45 @@
       const reviewEl = document.getElementById("res-review");
       reviewEl.innerHTML = "";
       const failedInSession = [];
+      const byTema = new Map();
+      const byArt = new Map();
 
       currentQuestions.forEach((q, i) => {
         const ans = answers[i];
         let badge = "";
+        let isOk = false, isWrong = false;
         if (ans === null || ans === -1) {
           blank++;
           badge = "⚪ En blanco";
         } else if (ans === q.indice_correcta) {
           ok++;
+          isOk = true;
           badge = "✅ Correcta";
         } else {
           wrong++;
+          isWrong = true;
           badge = `❌ Fallo (marcaste ${letters[ans]})`;
           failedInSession.push(q);
         }
+
+        const tSt = byTema.get(q.tema) || { total: 0, ok: 0, wrong: 0 };
+        tSt.total++;
+        if (isOk) tSt.ok++;
+        if (isWrong) tSt.wrong++;
+        byTema.set(q.tema, tSt);
+
+        const artKey = `${q.tema.split(" · ")[0]} · ${q.articulo}`;
+        const aSt = byArt.get(artKey) || { total: 0, ok: 0, wrong: 0 };
+        aSt.total++;
+        if (isOk) aSt.ok++;
+        if (isWrong) aSt.wrong++;
+        byArt.set(artKey, aSt);
 
         const item = document.createElement("div");
         item.className = "review-item";
 
         const metaDiv = document.createElement("div");
-        metaDiv.style.cssText = "font-size:0.8rem; color:#64748b; font-weight:700;";
+        metaDiv.style.cssText = "font-size:0.8rem; color:var(--muted); font-weight:700;";
         metaDiv.textContent = `${i + 1}. ${q.tema} · ${q.articulo} — ${badge}`;
 
         const qDiv = document.createElement("div");
@@ -897,16 +1300,19 @@
         qDiv.textContent = q.pregunta;
 
         const ansDiv = document.createElement("div");
-        ansDiv.style.cssText = "font-size:0.88rem; color:#15803d; font-weight:600;";
+        ansDiv.style.cssText = "font-size:0.88rem; color:var(--ok-border); font-weight:700;";
         ansDiv.textContent = `Correcta: ${letters[q.indice_correcta]}) ${q.opciones[q.indice_correcta]}`;
 
         const explDiv = document.createElement("div");
-        explDiv.style.cssText = "font-size:0.84rem; color:#0c4a6e; margin-top:0.2rem;";
+        explDiv.style.cssText = "font-size:0.84rem; color:var(--expl-text); margin-top:0.2rem;";
         explDiv.textContent = `💡 ${q.explicacion}`;
 
         item.append(metaDiv, qDiv, ansDiv, explDiv);
         reviewEl.appendChild(item);
       });
+
+      renderSemaforoGrid("res-by-tema", byTema);
+      renderSemaforoGrid("res-by-art", byArt);
 
       const rawScore = Math.max(0, ok - 0.25 * wrong);
       const nota10 = ((rawScore / currentQuestions.length) * 10).toFixed(2).replace(".", ",");
@@ -917,18 +1323,17 @@
       const retryBtn = document.getElementById("btn-retry-fails");
       if (failedInSession.length > 0) {
         retryBtn.classList.remove("hidden");
-        retryBtn.onclick = () => {
-          currentQuestions = failedInSession.map(shuffleQuestionOptions);
-          currentIndex = 0;
-          answers = new Array(currentQuestions.length).fill(null);
-          selectedMode = "estudio";
-          document.getElementById("screen-results").classList.add("hidden");
-          document.getElementById("screen-quiz").classList.remove("hidden");
-          document.getElementById("quiz-timer").classList.add("hidden");
-          renderQuestion();
-        };
+        retryBtn.onclick = () => startQuizWithPool(failedInSession, "estudio");
       } else {
         retryBtn.classList.add("hidden");
+      }
+
+      const savedFailsBtn = document.getElementById("btn-results-saved-fails");
+      if (getStoredFails().length > 0) {
+        savedFailsBtn.classList.remove("hidden");
+        savedFailsBtn.onclick = startSavedFailsQuiz;
+      } else {
+        savedFailsBtn.classList.add("hidden");
       }
 
       refreshHomeStats();

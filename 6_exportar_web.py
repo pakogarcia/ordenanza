@@ -147,6 +147,16 @@ def exportar_preguntas_web(
             f"({len(payload['temas'])} temas cargados, {total_frags} bloques/artículos, {len(preguntas_limpias)} preguntas activas en web)",
             readme_txt,
         )
+        nuevo_txt = re.sub(
+            r"\(\d+\s+artículos/bloques\s+repartidos\s+en\s+\d+\s+documentos\)",
+            f"({total_frags} artículos/bloques repartidos en {len(payload['temas'])} documentos)",
+            nuevo_txt,
+        )
+        nuevo_txt = re.sub(
+            r"\(actualmente\s+\*\*[\d.,+]+\s+preguntas\*\*\s+sin\s+duplicados\)",
+            f"(actualmente **{len(preguntas_limpias)} preguntas** sin duplicados)",
+            nuevo_txt,
+        )
         if nuevo_txt != readme_txt:
             with open(readme_path, "w", encoding="utf-8") as wf:
                 wf.write(nuevo_txt)

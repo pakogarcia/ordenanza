@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-27 10:42 UTC",
-  "total_preguntas": 1128,
+  "actualizado_utc": "2026-12-27 10:47 UTC",
+  "total_preguntas": 1127,
   "temas": [
     {
       "tema_id": 1,
@@ -32,7 +32,7 @@
     {
       "tema_id": 6,
       "nombre": "Tema 6 · LO 3/2007 de Igualdad",
-      "total": 112
+      "total": 111
     },
     {
       "tema_id": 7,
@@ -15243,22 +15243,6 @@
       ],
       "indice_correcta": 3,
       "explicacion": "Conforme al Artículo 89 de la Ley 7/1985 (LBRL), el personal local se integra por funcionarios, laborales y eventuales."
-    },
-    {
-      "id": 212,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
-      "articulo": "Artículo 19",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 19 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben incorporar los proyectos de disposiciones de carácter general sometidos al Consejo de Ministros?",
-      "opciones": [
-        "Un informe de impacto ambiental obligatorio.",
-        "Un certificado de viabilidad administrativa.",
-        "Una memoria económica y presupuestaria previa.",
-        "Un informe sobre su impacto por razón de género."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Conforme al art. 19 de la Ley Orgánica 3/2007 de Igualdad, se debe incorporar un informe de impacto por razón de género."
     },
     {
       "id": 211,

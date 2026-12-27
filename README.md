@@ -16,7 +16,7 @@
 
 **OrdenanzaCordoba** combina un **bot automatizado en Telegram (`@ordenayuncordoba_bot`)** con una **Web interactiva de Repaso y Simulacros en GitHub Pages** ([pakogarcia.github.io/ordenanza](https://pakogarcia.github.io/ordenanza/)).
 
-Transforma los PDFs oficiales del temario en una base de datos estructurada (471 artículos/bloques repartidos en 11 documentos) y genera **baterías diarias de preguntas tipo test** adaptadas al nivel real de Ordenanza (Agrupación Profesional), con **repaso personalizado de fallos** y **Liga Semanal gamificada**.
+Transforma los PDFs oficiales del temario en una base de datos estructurada (607 artículos/bloques repartidos en 14 documentos) y genera **baterías diarias de preguntas tipo test** adaptadas al nivel real de Ordenanza (Agrupación Profesional), con **repaso personalizado de fallos** y **Liga Semanal gamificada**.
 
 ---
 
@@ -24,7 +24,7 @@ Transforma los PDFs oficiales del temario en una base de datos estructurada (471
 
 👉 **Acceso directo:** **[https://pakogarcia.github.io/ordenanza/](https://pakogarcia.github.io/ordenanza/)**
 
-- **Sincronización automática:** Cada tanda diaria del bot exporta las preguntas únicas a `docs/preguntas.json` mediante `6_exportar_web.py` (actualmente **407+ preguntas** sin duplicados).
+- **Sincronización automática:** Cada tanda diaria del bot exporta las preguntas únicas a `docs/preguntas.json` mediante `6_exportar_web.py` (actualmente **1.127 preguntas** sin duplicados).
 - **3 Modos de entrenamiento:**
   - 📖 **Estudio Inmediato:** corrección al instante con su artículo y explicación jurídica.
   - ⏱️ **Simulacro Oficial:** cronómetro y puntuación real de examen (`+1,00` acierto / `-0,25` fallo) con nota sobre `10` y revisión final.

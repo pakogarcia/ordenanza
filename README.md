@@ -104,7 +104,7 @@ El módulo de auditoría continua (`5_auditoria_seguridad.py`, **14 controles au
 ├── ver_suscriptores.bat       # Muestra el listado de suscriptores activos
 ├── ver_estadisticas.bat       # Muestra estadísticas individuales y repasos pendientes
 ├── auditoria_seguridad.bat    # Ejecuta manualmente la auditoría completa de seguridad
-├── inventario_temario.txt     # Desglose actualizado de los 11 temas cargados (471 bloques/artículos)
+├── inventario_temario.txt     # Desglose actualizado (14 temas cargados, 607 bloques/artículos, 1038 preguntas activas en web)
 ├── temario.db                 # Base de datos SQLite cifrada (usuarios, banco de preguntas y estadísticas)
 ├── requirements.txt           # Dependencias del proyecto
 └── .env.example               # Plantilla de variables de entorno

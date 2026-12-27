@@ -87,7 +87,10 @@ def exportar_preguntas_web(
 
         # Quitar el prefijo visual de repaso de Telegram si estuviera en la pregunta cacheada
         preg_limpia = re.sub(r"^(?:🔄\s*)?(?:\[Repaso\]\s*)?", "", preg).strip()
-        clave_dedup = preg_limpia.lower()
+        clave_dedup = (
+            preg_limpia.lower(),
+            tuple(str(o).strip().lower() for o in opciones),
+        )
         if clave_dedup in vistas_texto:
             continue
         vistas_texto.add(clave_dedup)
@@ -131,6 +134,22 @@ def exportar_preguntas_web(
     print("Conteo por tema exportado:")
     for t_info in payload["temas"]:
         print(f"  - {t_info['nombre']}: {t_info['total']}")
+
+    # Sincronizar cifras del README.md automáticamente si existe
+    readme_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "README.md")
+    if os.path.exists(readme_path):
+        with sqlite3.connect(db_path) as conn:
+            total_frags = conn.execute("SELECT COUNT(*) FROM fragmentos").fetchone()[0]
+        with open(readme_path, "r", encoding="utf-8") as rf:
+            readme_txt = rf.read()
+        nuevo_txt = re.sub(
+            r"\(\d+\s+temas\s+cargados,\s*\d+\s+bloques/artículos,\s*\d+\s+preguntas\s+activas\s+en\s+web\)",
+            f"({len(payload['temas'])} temas cargados, {total_frags} bloques/artículos, {len(preguntas_limpias)} preguntas activas en web)",
+            readme_txt,
+        )
+        if nuevo_txt != readme_txt:
+            with open(readme_path, "w", encoding="utf-8") as wf:
+                wf.write(nuevo_txt)
 
     return len(preguntas_limpias)
 

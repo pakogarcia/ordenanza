@@ -4,6 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>OrdenanzaCordoba — Repaso Oficial de Oposiciones</title>
+  <meta name="description" content="Plataforma gratuita de test tipo oposición para Ordenanza del Ayuntamiento de Córdoba. Más de 1.000 preguntas oficiales por temas, simulacros y repaso de fallos." />
+  <meta property="og:title" content="OrdenanzaCordoba — Banco Oficial de Test" />
+  <meta property="og:description" content="Practica por temas, realiza simulacros con penalización o repasa tus fallos pendientes para Ordenanza del Ayuntamiento de Córdoba." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pakogarcia.github.io/ordenanza/" />
+  <meta property="og:locale" content="es_ES" />
   <style>
     :root {
       --bg: #f4f6fb;
@@ -23,6 +29,7 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -435,20 +442,20 @@
           <button type="button" id="btn-temas-none" class="btn-mini">🧹 Ninguno</button>
         </div>
       </div>
-      <div id="tema-summary" class="tema-summary" style="margin-bottom: 0.4rem;"></div>
+      <div id="tema-summary" class="tema-summary" aria-live="polite" style="margin-bottom: 0.4rem;"></div>
       <div id="tema-grid" class="tema-grid"></div>
 
       <label>🎯 Modo de entrenamiento:</label>
       <div class="mode-grid">
-        <button type="button" class="mode-btn active" data-mode="estudio">
+        <button type="button" class="mode-btn active" data-mode="estudio" aria-label="Modo Estudio Inmediato" aria-pressed="true">
           <strong>📖 Estudio Inmediato</strong>
           <span>Ves si aciertas y la explicación jurídica al instante.</span>
         </button>
-        <button type="button" class="mode-btn" data-mode="simulacro">
+        <button type="button" class="mode-btn" data-mode="simulacro" aria-label="Modo Simulacro Oficial" aria-pressed="false">
           <strong>⏱️ Simulacro Oficial</strong>
           <span>Cronómetro y puntuación real (+1 / -0,25) corregida al final.</span>
         </button>
-        <button type="button" class="mode-btn" data-mode="fallos">
+        <button type="button" class="mode-btn" data-mode="fallos" aria-label="Modo Repasar Mis Fallos" aria-pressed="false">
           <strong>🔄 Repasar Mis Fallos</strong>
           <span>Solo las preguntas que hayas fallado en este dispositivo.</span>
         </button>
@@ -456,13 +463,16 @@
 
       <label>🔢 Número de preguntas:</label>
       <div class="qty-row">
-        <button type="button" class="qty-pill" data-qty="10">10</button>
-        <button type="button" class="qty-pill active" data-qty="20">20</button>
-        <button type="button" class="qty-pill" data-qty="50">50</button>
-        <button type="button" class="qty-pill" data-qty="all">Todas</button>
+        <button type="button" class="qty-pill" data-qty="10" aria-label="10 preguntas" aria-pressed="false">10</button>
+        <button type="button" class="qty-pill active" data-qty="20" aria-label="20 preguntas" aria-pressed="true">20</button>
+        <button type="button" class="qty-pill" data-qty="50" aria-label="50 preguntas" aria-pressed="false">50</button>
+        <button type="button" class="qty-pill" data-qty="all" aria-label="Todas las preguntas" aria-pressed="false">Todas</button>
       </div>
 
       <button type="button" id="btn-start" class="btn-primary">🚀 Comenzar Test</button>
+      <div style="text-align: right; margin-top: 0.65rem;">
+        <button type="button" id="btn-reset-progress" class="btn-mini" aria-label="Borrar mi progreso guardado en este dispositivo">🗑️ Borrar mi progreso</button>
+      </div>
     </section>
 
     <!-- PANTALLA DEL CUESTIONARIO -->
@@ -477,7 +487,7 @@
       <div id="quiz-tag" class="tag-tema"></div>
       <div id="quiz-question" class="question-text"></div>
       <div id="quiz-options" class="options-list"></div>
-      <div id="quiz-explanation" class="explanation-box hidden"></div>
+      <div id="quiz-explanation" class="explanation-box hidden" role="status" aria-live="polite"></div>
 
       <div class="quiz-actions">
         <button type="button" id="btn-skip" class="btn-secondary">Dejar en blanco</button>
@@ -521,16 +531,51 @@
     let timerInterval = null;
     let secondsLeft = 3600;
 
-    function getStoredFails() {
+    function hashEnunciado(texto) {
+      let h = 2166136261;
+      const s = (texto || "").trim().toLowerCase();
+      for (let i = 0; i < s.length; i++) {
+        h ^= s.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return (h >>> 0).toString(16);
+    }
+
+    function getStoredFailsEntries() {
       try {
-        return JSON.parse(localStorage.getItem(LS_FAILS) || "[]");
+        const raw = JSON.parse(localStorage.getItem(LS_FAILS) || "[]");
+        if (!Array.isArray(raw)) return [];
+        return raw.map(item =>
+          typeof item === "number" ? { id: item, h: null } : item
+        ).filter(item => item && typeof item.id === "number");
       } catch {
         return [];
       }
     }
 
-    function setStoredFails(ids) {
-      localStorage.setItem(LS_FAILS, JSON.stringify([...new Set(ids)]));
+    function getStoredFails() {
+      return getStoredFailsEntries().map(e => e.id);
+    }
+
+    function setStoredFailsEntries(entries) {
+      const seen = new Map();
+      entries.forEach(e => {
+        if (e && typeof e.id === "number") seen.set(e.id, e);
+      });
+      localStorage.setItem(LS_FAILS, JSON.stringify([...seen.values()]));
+    }
+
+    function pruneStaleFails() {
+      if (!bankData || !bankData.preguntas) return;
+      const byId = new Map(bankData.preguntas.map(q => [q.id, hashEnunciado(q.pregunta)]));
+      const valid = [];
+      for (const entry of getStoredFailsEntries()) {
+        const currentHash = byId.get(entry.id);
+        if (!currentHash) continue;
+        if (entry.h && entry.h !== currentHash) continue;
+        valid.push({ id: entry.id, h: currentHash });
+      }
+      setStoredFailsEntries(valid);
     }
 
     function getOkCount() {
@@ -564,8 +609,10 @@
 
     async function init() {
       try {
-        const resp = await fetch("preguntas.json?v=" + Date.now());
+        const todayVer = new Date().toISOString().slice(0, 10).replace(/-/g, "");
+        const resp = await fetch("preguntas.json?v=" + todayVer);
         bankData = await resp.json();
+        pruneStaleFails();
         document.getElementById("meta-info").textContent =
           `${bankData.total_preguntas} preguntas oficiales · Actualizado ${bankData.actualizado_utc}`;
 
@@ -631,18 +678,35 @@
       updateTemaSummary();
     });
 
+    document.getElementById("btn-reset-progress").addEventListener("click", () => {
+      if (!confirm("¿Seguro que quieres borrar tus aciertos y fallos pendientes guardados en este dispositivo?")) {
+        return;
+      }
+      localStorage.removeItem(LS_FAILS);
+      localStorage.removeItem(LS_OK_COUNT);
+      refreshHomeStats();
+    });
+
     document.querySelectorAll(".mode-btn").forEach(btn => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll(".mode-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".mode-btn").forEach(b => {
+          b.classList.remove("active");
+          b.setAttribute("aria-pressed", "false");
+        });
         btn.classList.add("active");
+        btn.setAttribute("aria-pressed", "true");
         selectedMode = btn.dataset.mode;
       });
     });
 
     document.querySelectorAll(".qty-pill").forEach(pill => {
       pill.addEventListener("click", () => {
-        document.querySelectorAll(".qty-pill").forEach(p => p.classList.remove("active"));
+        document.querySelectorAll(".qty-pill").forEach(p => {
+          p.classList.remove("active");
+          p.setAttribute("aria-pressed", "false");
+        });
         pill.classList.add("active");
+        pill.setAttribute("aria-pressed", "true");
         selectedQty = pill.dataset.qty === "all" ? "all" : parseInt(pill.dataset.qty, 10);
       });
     });
@@ -742,14 +806,14 @@
       const q = currentQuestions[currentIndex];
       const buttons = document.querySelectorAll("#quiz-options .option-btn");
 
-      let fails = getStoredFails();
+      let fails = getStoredFailsEntries();
       if (chosenIdx === q.indice_correcta) {
-        fails = fails.filter(id => id !== q.id);
+        fails = fails.filter(e => e.id !== q.id);
         localStorage.setItem(LS_OK_COUNT, String(getOkCount() + 1));
       } else if (chosenIdx !== -1) {
-        fails.push(q.id);
+        fails.push({ id: q.id, h: hashEnunciado(q.pregunta) });
       }
-      setStoredFails(fails);
+      setStoredFailsEntries(fails);
 
       if (selectedMode === "simulacro") {
         buttons.forEach((b, idx) => {

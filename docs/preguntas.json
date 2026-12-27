@@ -1,38 +1,38 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-27 10:32 UTC",
-  "total_preguntas": 1090,
+  "actualizado_utc": "2026-12-27 10:39 UTC",
+  "total_preguntas": 1038,
   "temas": [
     {
       "tema_id": 1,
       "nombre": "Tema 1 · Constitución Española",
-      "total": 308
+      "total": 301
     },
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 112
+      "total": 107
     },
     {
       "tema_id": 3,
       "nombre": "Tema 3 · RD 2568/1986 (ROF)",
-      "total": 17
+      "total": 12
     },
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 109
+      "total": 102
     },
     {
       "tema_id": 5,
       "nombre": "Tema 5 · Convenio Colectivo Ayto. Córdoba",
-      "total": 38
+      "total": 35
     },
     {
       "tema_id": 6,
       "nombre": "Tema 6 · LO 3/2007 de Igualdad",
-      "total": 124
+      "total": 112
     },
     {
       "tema_id": 7,
@@ -42,12 +42,12 @@
     {
       "tema_id": 8,
       "nombre": "Tema 8 · LO 1/2004 Violencia de Género",
-      "total": 57
+      "total": 55
     },
     {
       "tema_id": 9,
       "nombre": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
-      "total": 38
+      "total": 37
     },
     {
       "tema_id": 10,
@@ -57,12 +57,12 @@
     {
       "tema_id": 11,
       "nombre": "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales",
-      "total": 87
+      "total": 78
     },
     {
       "tema_id": 12,
       "nombre": "Tema 12 · Máquinas de Reprografía y Papel",
-      "total": 113
+      "total": 112
     },
     {
       "tema_id": 13,
@@ -171,22 +171,6 @@
       ],
       "indice_correcta": 1,
       "explicacion": "Según la normativa de procedimiento administrativo, ante una notificación infructuosa se debe realizar obligatoriamente mediante anuncio en el BOE."
-    },
-    {
-      "id": 1135,
-      "tema_id": 8,
-      "tema": "Tema 8 · LO 1/2004 Violencia de Género",
-      "articulo": "Artículo 15",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 15 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿qué ámbito promoverá actuaciones para la detección precoz?",
-      "opciones": [
-        "Exclusivamente las Consejerías de Educación de las Comunidades.",
-        "Los Cuerpos y Fuerzas de Seguridad del Estado exclusivamente.",
-        "Las Administraciones sanitarias en el Consejo Interterritorial.",
-        "El Ministerio de Hacienda y Función Pública en los centros de trabajo."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Conforme al artículo 15 de la Ley Orgánica 1/2004, las Administraciones sanitarias promoverán estas actuaciones."
     },
     {
       "id": 1134,
@@ -347,22 +331,6 @@
       ],
       "indice_correcta": 3,
       "explicacion": "Conforme al artículo 53 de la Ley Orgánica 3/2007 de Igualdad, se consideran justificadas comunicándolo a la empresa."
-    },
-    {
-      "id": 1124,
-      "tema_id": 4,
-      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "articulo": "Artículo 76",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 76 del TREBEP, ¿qué titulación se exige para el acceso a los cuerpos o escalas del Grupo B de personal funcionario de carrera?",
-      "opciones": [
-        "Título de Bachiller o Técnico",
-        "Título de Graduado en ESO",
-        "Título de Técnico Superior",
-        "Título universitario de Grado"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Conforme al artículo 76 del TREBEP, para el acceso al Grupo B se exige estar en posesión del título de Técnico Superior."
     },
     {
       "id": 1123,
@@ -539,22 +507,6 @@
       ],
       "indice_correcta": 0,
       "explicacion": "Conforme al Tema 10 sobre relaciones con la Administración, la notificación se cursa en general en un plazo máximo de 10 días desde que se dicta."
-    },
-    {
-      "id": 1112,
-      "tema_id": 11,
-      "tema": "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales",
-      "articulo": "Artículo 25",
-      "modalidad": "negativa",
-      "pregunta": "Según el Artículo 25 de la Ley 31/1995, señale la afirmación INCORRECTA sobre la protección de trabajadores especialmente sensibles:",
-      "opciones": [
-        "El empresario debe garantizarles una protección específica por sus características personales.",
-        "Se deben adoptar las medidas preventivas necesarias para su adecuada protección.",
-        "El empresario no tiene obligación de tener esto en cuenta en la evaluación de riesgos.",
-        "No se les empleará en puestos que puedan poner en peligro su propia integridad física."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el artículo 25 de la Ley 31/1995, el empresario SÍ debe tener en cuenta estos aspectos en la evaluación de riesgos."
     },
     {
       "id": 1111,
@@ -781,22 +733,6 @@
       "explicacion": "Según el temario sobre máquinas de oficina, la tinta del tóner puede ser un componente de tipo polvo o líquido, no exclusivamente líquido."
     },
     {
-      "id": 1097,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
-      "articulo": "Artículo 8",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 8 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se califica jurídicamente todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad?",
-      "opciones": [
-        "Una discriminación indirecta por motivos familiares.",
-        "Una diferenciación justificada por causas médicas.",
-        "Un trato diferenciado de carácter laboral.",
-        "Una discriminación directa por razón de sexo."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Conforme al artículo 8 de la Ley Orgánica 3/2007 de Igualdad, el trato desfavorable por embarazo o maternidad constituye discriminación directa por razón de sexo."
-    },
-    {
       "id": 1096,
       "tema_id": 1,
       "tema": "Tema 1 · Constitución Española",
@@ -811,22 +747,6 @@
       ],
       "indice_correcta": 1,
       "explicacion": "El artículo 12 de la Constitución Española establece de forma literal que los españoles son mayores de edad al cumplir los dieciocho años."
-    },
-    {
-      "id": 1095,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
-      "articulo": "Artículo 22",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 22 de la Ley Orgánica 3/2007 de Igualdad, ¿qué pueden establecer las corporaciones locales para avanzar hacia un reparto equitativo de los tiempos?",
-      "opciones": [
-        "Regulaciones horarias obligatorias para el comercio.",
-        "Jornadas laborales reducidas para los funcionarios.",
-        "Planes Municipales de organización del tiempo de la ciudad.",
-        "Comisiones de estudio de horarios y jornadas laborales."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el artículo 22 de la Ley Orgánica 3/2007 de Igualdad, las corporaciones locales podrán establecer Planes Municipales de organización del tiempo."
     },
     {
       "id": 1094,
@@ -1181,22 +1101,6 @@
       "explicacion": "El artículo 34 de la Constitución Española reconoce el derecho de fundación para fines de interés general, con arreglo a la ley."
     },
     {
-      "id": 1072,
-      "tema_id": 8,
-      "tema": "Tema 8 · LO 1/2004 Violencia de Género",
-      "articulo": "Artículo 15",
-      "modalidad": "repaso",
-      "pregunta": "Según el art. 15 de la Ley Orgánica 1/2004 contra la Violencia de Género, ¿dónde promoverán las Administraciones sanitarias actuaciones para la detección precoz?",
-      "opciones": [
-        "Exclusivamente en los centros de atención primaria locales.",
-        "En los colegios oficiales de médicos y enfermeros provinciales.",
-        "En las comisiones informativas de los ayuntamientos de la zona.",
-        "En el Consejo Interterritorial del Sistema Nacional de Salud."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "El art. 15 de la LO 1/2004 establece que las Administraciones sanitarias actuarán en el seno del Consejo Interterritorial del Sistema Nacional de Salud."
-    },
-    {
       "id": 1071,
       "tema_id": 5,
       "tema": "Tema 5 · Convenio Colectivo Ayto. Córdoba",
@@ -1485,22 +1389,6 @@
       "explicacion": "Según el artículo 23 de la Ley 31/1995, en el momento de cesación de su actividad las empresas deben remitir la documentación a la autoridad laboral."
     },
     {
-      "id": 1053,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
-      "articulo": "Artículo 25",
-      "modalidad": "caso_practico",
-      "pregunta": "[Caso práctico] Según el art. 25 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben fomentar las Administraciones públicas en la educación superior respecto a la igualdad?",
-      "opciones": [
-        "La enseñanza y la investigación sobre el significado y alcance de la igualdad.",
-        "Unicamente la enseñanza media obligatoria.",
-        "Unicamente charlas informativas breves para el personal.",
-        "Exclusivamente cursos de postgrado para altos cargos."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Conforme al art. 25 de la Ley Orgánica 3/2007 de Igualdad, las Administraciones fomentarán la enseñanza y la investigación sobre la igualdad."
-    },
-    {
       "id": 1052,
       "tema_id": 6,
       "tema": "Tema 6 · LO 3/2007 de Igualdad",
@@ -1675,22 +1563,6 @@
       ],
       "indice_correcta": 0,
       "explicacion": "Conforme al temario de máquinas de oficina (Ayuntamiento de Córdoba), los faxes más antiguos utilizaban papel térmico en rollos."
-    },
-    {
-      "id": 1041,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
-      "articulo": "Artículo 18",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 18 de la Ley Orgánica 3/2007 de Igualdad, ¿a qué órgano se le da cuenta del informe periódico sobre actuaciones de igualdad?",
-      "opciones": [
-        "Al Consejo de Ministros.",
-        "Al Tribunal Constitucional.",
-        "Al Defensor del Pueblo.",
-        "A las Cortes Generales."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Según el artículo 18 de la Ley Orgánica 3/2007 de Igualdad, del informe periódico se dará cuenta a las Cortes Generales."
     },
     {
       "id": 1040,
@@ -2157,22 +2029,6 @@
       "explicacion": "Según el Artículo 2 de Tema 14 Cargas, las cargas menores de 3 kg sí pueden generar trastornos musculoesqueléticos por movimientos repetitivos."
     },
     {
-      "id": 1011,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
-      "articulo": "Artículo 20",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 20 de la Ley Orgánica 3/2007 de Igualdad, ¿qué obligación general tienen los poderes públicos al elaborar estadísticas?",
-      "opciones": [
-        "Eliminar la variable de sexo para garantizar la neutralidad total.",
-        "Realizar estudios estadísticos solo cuando lo solicite el Gobierno.",
-        "Publicar obligatoriamente todas las estadísticas de forma semanal.",
-        "Incluir sistemáticamente la variable de sexo en estudios y datos."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Según el artículo 20 de la Ley Orgánica 3/2007 de Igualdad, los poderes públicos deben incluir sistemáticamente la variable de sexo."
-    },
-    {
       "id": 1010,
       "tema_id": 14,
       "tema": "Tema 14 · Manipulación Manual de Cargas",
@@ -2203,22 +2059,6 @@
       ],
       "indice_correcta": 1,
       "explicacion": "Conforme al Artículo 4 de Tema 14 Cargas, el empresario garantiza formación e información adecuadas sobre riesgos y medidas."
-    },
-    {
-      "id": 1008,
-      "tema_id": 2,
-      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "articulo": "Artículo 125",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 125 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿quién es el encargado de nombrar a los Tenientes de Alcalde?",
-      "opciones": [
-        "El Alcalde",
-        "Los propios concejales por votación",
-        "El Pleno del Ayuntamiento",
-        "La Junta de Gobierno Local"
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el art. 125 de la Ley 7/1985 (LBRL), el Alcalde podrá nombrar a los Tenientes de Alcalde entre los concejales de la Junta de Gobierno."
     },
     {
       "id": 1007,
@@ -2397,22 +2237,6 @@
       "explicacion": "Según los apuntes sobre máquinas y papel, los gramajes más comunes para el papel repro se encuentran entre 70 y 90 gramos."
     },
     {
-      "id": 996,
-      "tema_id": 11,
-      "tema": "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales",
-      "articulo": "Artículo 23",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 23 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cuándo debe la empresa remitir la documentación preventiva a la autoridad laboral?",
-      "opciones": [
-        "Únicamente cuando la autoridad laboral lo solicite",
-        "Al finalizar cada ejercicio fiscal de la empresa",
-        "Cada cinco años de forma obligatoria",
-        "En el momento de cesación de su actividad"
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Según el artículo 23 de Tema11 Ley 31 - 1995, en el momento de cesación de su actividad las empresas deben remitir dicha documentación."
-    },
-    {
       "id": 995,
       "tema_id": 4,
       "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
@@ -2427,22 +2251,6 @@
       ],
       "indice_correcta": 1,
       "explicacion": "Conforme al artículo 76 del TREBEP, para el acceso al Grupo B se exige estar en posesión del título de Técnico Superior."
-    },
-    {
-      "id": 994,
-      "tema_id": 11,
-      "tema": "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales",
-      "articulo": "Artículo 33",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 33 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿con quién debe llevar a cabo el empresario las consultas en las empresas que cuenten con dichos representantes?",
-      "opciones": [
-        "Con los representantes de los trabajadores.",
-        "Con el servicio de prevención ajeno.",
-        "Con la Inspección de Trabajo.",
-        "Directamente con toda la plantilla."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "El artículo 33 de la Ley 31/1995 establece que en las empresas con representantes de los trabajadores, las consultas se llevarán a cabo con ellos."
     },
     {
       "id": 993,
@@ -2701,22 +2509,6 @@
       "explicacion": "Art. 152.1 CE: el Presidente es elegido por la Asamblea de entre sus miembros y nombrado por el Rey."
     },
     {
-      "id": 971,
-      "tema_id": 1,
-      "tema": "Tema 1 · Constitución Española",
-      "articulo": "Artículo 152",
-      "modalidad": "importada",
-      "pregunta": "Señale la respuesta incorrecta conforme al artículo 152.1 de la Constitución Española:",
-      "opciones": [
-        "La organización institucional autonómica se basará en una Asamblea Legislativa",
-        "La Asamblea Legislativa será elegida por sufragio universal, con arreglo a un sistema de representación proporcional",
-        "La Asamblea Legislativa será elegida por sufragio indirecto a través de las Diputaciones Provinciales",
-        "El sistema electoral asegurará la representación de las diversas zonas del territorio"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Art. 152.1 CE: la Asamblea Legislativa se elige por sufragio universal con representación proporcional."
-    },
-    {
       "id": 970,
       "tema_id": 1,
       "tema": "Tema 1 · Constitución Española",
@@ -2891,22 +2683,6 @@
       ],
       "indice_correcta": 1,
       "explicacion": "Art. 148.2 CE: transcurridos cinco años y mediante reforma de sus Estatutos, podrán ampliar sus competencias dentro del marco del art. 149."
-    },
-    {
-      "id": 959,
-      "tema_id": 1,
-      "tema": "Tema 1 · Constitución Española",
-      "articulo": "Artículo 148",
-      "modalidad": "importada",
-      "pregunta": "¿Cuál de las siguientes materias no podrán asumir las Comunidades Autónomas conforme al artículo 148.1 de la Constitución Española?",
-      "opciones": [
-        "La promoción y ordenación del turismo en su ámbito territorial",
-        "La pesca en aguas interiores, el marisqueo y la acuicultura, la caza y la pesca fluvial",
-        "La pesca marítima, sin perjuicio de la ordenación del sector",
-        "La sanidad e higiene"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Art. 149.1.19.ª CE: la pesca marítima es competencia exclusiva del Estado; la de aguas interiores sí está en el art. 148.1.11.ª."
     },
     {
       "id": 958,
@@ -3197,22 +2973,6 @@
       "explicacion": "Art. 142 CE: los medios suficientes son para las funciones que la ley atribuye a las Corporaciones respectivas."
     },
     {
-      "id": 940,
-      "tema_id": 1,
-      "tema": "Tema 1 · Constitución Española",
-      "articulo": "Artículo 141",
-      "modalidad": "importada",
-      "pregunta": "Señale la respuesta incorrecta conforme al artículo 141.1 de la Constitución Española:",
-      "opciones": [
-        "La provincia es una entidad local con personalidad jurídica propia",
-        "La provincia está determinada por la agrupación de municipios",
-        "La provincia goza de personalidad jurídica plena",
-        "La provincia es división territorial para el cumplimiento de las actividades del Estado"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Art. 141.1 CE: la provincia tiene personalidad jurídica propia; la plena es la de los municipios (art. 140)."
-    },
-    {
       "id": 939,
       "tema_id": 1,
       "tema": "Tema 1 · Constitución Española",
@@ -3339,22 +3099,6 @@
       ],
       "indice_correcta": 0,
       "explicacion": "Art. 139.2 CE: ninguna autoridad podrá obstaculizar la libertad de circulación y establecimiento de las personas ni la libre circulación de bienes."
-    },
-    {
-      "id": 931,
-      "tema_id": 1,
-      "tema": "Tema 1 · Constitución Española",
-      "articulo": "Artículo 139",
-      "modalidad": "importada",
-      "pregunta": "Según el artículo 139.1 de la Constitución Española, todos los españoles tienen:",
-      "opciones": [
-        "Los mismos derechos, pero distintas obligaciones según su Comunidad Autónoma",
-        "Los mismos derechos solo en su Comunidad Autónoma de residencia",
-        "Derechos y obligaciones según lo dispuesto en cada Estatuto de Autonomía",
-        "Los mismos derechos y obligaciones en cualquier parte del territorio del Estado"
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Art. 139.1 CE: todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del territorio del Estado."
     },
     {
       "id": 930,
@@ -4797,22 +4541,6 @@
       "explicacion": "El artículo 23.2 CE reconoce el acceso en condiciones de igualdad con los requisitos que señalen las leyes."
     },
     {
-      "id": 840,
-      "tema_id": 1,
-      "tema": "Tema 1 · Constitución Española",
-      "articulo": "Artículo 23",
-      "modalidad": "importada",
-      "pregunta": "Según el artículo 23 de la Constitución Española, los ciudadanos tienen el derecho a participar en los asuntos públicos:",
-      "opciones": [
-        "Directamente, mediante referéndum convocado por el Gobierno",
-        "Solo por medio de representantes elegidos por sufragio censitario",
-        "Directamente o por medio de representantes libremente elegidos en elecciones periódicas por sufragio universal",
-        "Solo a través de los partidos políticos con representación parlamentaria"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "El artículo 23.1 CE reconoce la participación directa o por representantes elegidos por sufragio universal."
-    },
-    {
       "id": 839,
       "tema_id": 1,
       "tema": "Tema 1 · Constitución Española",
@@ -6253,22 +5981,6 @@
       "explicacion": "Según el artículo 54 de la Constitución Española, el Defensor del Pueblo es un alto comisionado de las Cortes Generales."
     },
     {
-      "id": 748,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
-      "articulo": "Artículo 63",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 63 de la Ley Orgánica 3/2007 de Igualdad, ¿con qué periodicidad mínima deben los Ministerios remitir información sobre igualdad en el empleo público?",
-      "opciones": [
-        "Cada trimestre",
-        "Al menos mensualmente",
-        "Al menos anualmente",
-        "Cada cuatro años"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el artículo 63 de la Ley Orgánica 3/2007 de Igualdad, la remisión de información se realiza al menos anualmente."
-    },
-    {
       "id": 747,
       "tema_id": 9,
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
@@ -6555,22 +6267,6 @@
       ],
       "indice_correcta": 2,
       "explicacion": "Conforme al artículo 18 de la Ley Orgánica 3/2007 de Igualdad, del informe periódico sobre actuaciones de igualdad se dará cuenta a las Cortes Generales."
-    },
-    {
-      "id": 729,
-      "tema_id": 9,
-      "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
-      "articulo": "Artículo 38",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 38 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe actuar la Administración de la Junta de Andalucía en los procedimientos por violencia de género en Andalucía que causen la muerte?",
-      "opciones": [
-        "No podrá intervenir en ningún caso en dichos procedimientos.",
-        "Solo intervendrá si se lo solicita expresamente el juez.",
-        "Debe personarse obligatoriamente conforme a la legislación procesal.",
-        "Podrá personarse facultativamente de forma voluntaria."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Conforme al artículo 38 de la Ley Orgánica 3/2007 de Igualdad, la Administración se personará obligatoriamente."
     },
     {
       "id": 728,
@@ -7165,22 +6861,6 @@
       "explicacion": "El Artículo 4 de la Ley Orgánica 3/2007 de Igualdad establece que las políticas deben tener un enfoque multidisciplinar y transversal."
     },
     {
-      "id": 691,
-      "tema_id": 11,
-      "tema": "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales",
-      "articulo": "Artículo 26",
-      "modalidad": "directa",
-      "pregunta": "Según el Artículo 26 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿a qué tienen derecho las trabajadoras embarazadas para exámenes prenatales?",
-      "opciones": [
-        "A ausentarse del trabajo con derecho a remuneración.",
-        "A no acudir al trabajo sin necesidad de justificarlo.",
-        "A solicitar la baja médica retribuida de inmediato.",
-        "A reducir su jornada laboral en un cincuenta por ciento."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el art. 26 de la Ley 31/1995, las trabajadoras embarazadas tienen derecho a ausentarse retribuidas para exámenes prenatales."
-    },
-    {
       "id": 690,
       "tema_id": 6,
       "tema": "Tema 6 · LO 3/2007 de Igualdad",
@@ -7515,22 +7195,6 @@
       ],
       "indice_correcta": 1,
       "explicacion": "Según el temario de máquinas de oficina, para el correcto funcionamiento del fax deben limpiarse los rodillos y cabezales con un paño humedecido en alcohol, prohibiéndose el uso de agua o detergente."
-    },
-    {
-      "id": 669,
-      "tema_id": 11,
-      "tema": "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales",
-      "articulo": "Artículo 32",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 32 de la Ley 31/1995, ¿cuál de las siguientes prohibiciones afecta a las Mutuas Colaboradoras con la Seguridad Social en materia de prevención?",
-      "opciones": [
-        "Desarrollar funciones de servicios de prevención ajenos.",
-        "Contratar personal administrativo para oficinas centrales.",
-        "Realizar campañas informativas sobre accidentes laborales.",
-        "Elaborar planes de autoprotección para edificios públicos."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el artículo 32 de la Ley 31/1995, las Mutuas no pueden desarrollar las funciones de los servicios de prevención ajenos."
     },
     {
       "id": 668,
@@ -9005,22 +8669,6 @@
       "explicacion": "Según el temario sobre máquinas y papel, en los hectógrafos el original con tinta soluble en agua se transporta a una placa con coloide para sacar copias."
     },
     {
-      "id": 576,
-      "tema_id": 4,
-      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "articulo": "Artículo 42",
-      "modalidad": "repaso",
-      "pregunta": "Según el Artículo 42 de el TREBEP (Estatuto Básico del Empleado Público), ¿cuál es la duración del mandato de los miembros de las Juntas de Personal y Delegados de Personal?",
-      "opciones": [
-        "Cuatro años",
-        "Cinco años",
-        "Tres años",
-        "Dos años"
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el artículo 42 de el TREBEP (Estatuto Básico del Empleado Público), el mandato de dichos representantes será de cuatro años, pudiendo ser reelegidos."
-    },
-    {
       "id": 575,
       "tema_id": 12,
       "tema": "Tema 12 · Máquinas de Reprografía y Papel",
@@ -9115,22 +8763,6 @@
       ],
       "indice_correcta": 2,
       "explicacion": "Conforme al Artículo 8 de Tema11 Ley 31 - 1995, el INSHT actúa como centro de referencia nacional ante la UE."
-    },
-    {
-      "id": 569,
-      "tema_id": 12,
-      "tema": "Tema 12 · Máquinas de Reprografía y Papel",
-      "articulo": "Fragmento 19",
-      "modalidad": "repaso",
-      "pregunta": "Según el Temario de Porteros/as del Ayto. de Córdoba, ¿qué resolución de imagen se destina específicamente a pantalla o aplicaciones web?",
-      "opciones": [
-        "150 ppp",
-        "600 ppp",
-        "300 ppp",
-        "72 ppp a 96 ppp"
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Según el Tema 12 del Temario del Ayto. de Córdoba, la resolución de 72 ppp a 96 ppp se destina a pantalla o aplicaciones web."
     },
     {
       "id": 568,
@@ -9645,22 +9277,6 @@
       "explicacion": "Según el Tema 10 sobre relaciones con la Administración, la firma solo es obligatoria en 5 supuestos, entre ellos formular solicitudes."
     },
     {
-      "id": 536,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
-      "articulo": "Artículo 13",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 13 de la Ley Orgánica 3/2007 de Igualdad, en los procedimientos sobre discriminación por razón de sexo, ¿a quién corresponde probar su ausencia?",
-      "opciones": [
-        "A la persona demandada.",
-        "A la fiscalía especializada.",
-        "Al órgano judicial de oficio.",
-        "A la persona actora."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Conforme al art. 13 de la Ley Orgánica 3/2007 de Igualdad, corresponde a la persona demandada probar la ausencia de discriminación."
-    },
-    {
       "id": 535,
       "tema_id": 11,
       "tema": "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales",
@@ -9931,22 +9547,6 @@
       ],
       "indice_correcta": 1,
       "explicacion": "Según el Temario del Ayto. de Córdoba, la bandeja manual es un compartimento que suele aceptar un volumen de unas 50 hojas."
-    },
-    {
-      "id": 518,
-      "tema_id": 11,
-      "tema": "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales",
-      "articulo": "Artículo 21",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 21 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿qué plazo tiene la autoridad laboral para anular o ratificar el acuerdo de paralización de la actividad adoptado por los representantes de los trabajadores?",
-      "opciones": [
-        "72 horas",
-        "12 horas",
-        "24 horas",
-        "48 horas"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Conforme al artículo 21 de la Ley 31/1995, la autoridad laboral debe anular o ratificar el acuerdo de paralización de la actividad en un plazo máximo de 24 horas."
     },
     {
       "id": 517,
@@ -10253,38 +9853,6 @@
       "explicacion": "El art. 32 de la Ley Orgánica 3/2007 exige medidas concretas de seguimiento y evaluación, por lo que afirmar que no se contemplan es falso."
     },
     {
-      "id": 498,
-      "tema_id": 4,
-      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "articulo": "Artículo 60",
-      "modalidad": "directa",
-      "pregunta": "Según el Artículo 60 del TREBEP (Estatuto Básico del Empleado Público), ¿cómo debe ser la pertenencia de los miembros a los órganos de selección?",
-      "opciones": [
-        "Por delegación de los jefes de servicio.",
-        "En representación del sindicato mayoritario.",
-        "A propuesta de los partidos políticos locales.",
-        "Siempre a título individual, sin representaciones."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Conforme al Artículo 60 del TREBEP, la pertenencia a los órganos de selección será siempre a título individual."
-    },
-    {
-      "id": 497,
-      "tema_id": 11,
-      "tema": "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales",
-      "articulo": "Artículo 37",
-      "modalidad": "directa",
-      "pregunta": "Según el Artículo 37 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿quién debe sufragar el coste de la formación en materia preventiva de los Delegados de Prevención?",
-      "opciones": [
-        "El empresario en todo caso",
-        "Los sindicatos representativos",
-        "Los propios Delegados de Prevención",
-        "La Inspección de Trabajo"
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el art. 37 de la Ley 31/1995, el coste de la formación preventiva nunca recae en los Delegados de Prevención."
-    },
-    {
       "id": 496,
       "tema_id": 2,
       "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
@@ -10429,22 +9997,6 @@
       "explicacion": "Según el art. 34 del Tema 11 (Ley 31/1995), la participación se canaliza en empresas o centros de trabajo con 6 o más trabajadores, no con 2."
     },
     {
-      "id": 486,
-      "tema_id": 11,
-      "tema": "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales",
-      "articulo": "Artículo 10",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 10 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿con qué autoridades colaboran las Administraciones públicas para elaborar mapas de riesgos laborales?",
-      "opciones": [
-        "Con las mutuas de accidentes.",
-        "Con los sindicatos de trabajadores.",
-        "Con las autoridades laborales.",
-        "Con las autoridades judiciales."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el art. 10 de la Ley 31/1995, las Administraciones sanitarias colaboran con las autoridades laborales para elaborar mapas de riesgos."
-    },
-    {
       "id": 485,
       "tema_id": 4,
       "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
@@ -10491,22 +10043,6 @@
       ],
       "indice_correcta": 2,
       "explicacion": "El art. 11 de la Ley Orgánica 1/2004 establece que el ente público adoptará medidas para asegurar un tratamiento de la mujer conforme a los valores constitucionales."
-    },
-    {
-      "id": 482,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
-      "articulo": "Artículo 55",
-      "modalidad": "repaso",
-      "pregunta": "Según el art. 55 de la Ley Orgánica 3/2007 de Igualdad, la aprobación de convocatorias de pruebas selectivas para el acceso al empleo público deberá acompañarse de:",
-      "opciones": [
-        "Un informe de impacto de género, salvo en casos de urgencia.",
-        "Un informe de impacto ambiental de la sede del examen.",
-        "Una auditoría retributiva aprobada por el Pleno municipal.",
-        "Un dictamen previo y vinculante del Defensor del Pueblo."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "El art. 55 de la Ley Orgánica 3/2007 establece que las convocatorias de pruebas selectivas para el empleo público deben acompañarse de un informe de impacto de género, salvo urgencia."
     },
     {
       "id": 481,
@@ -10717,22 +10253,6 @@
       "explicacion": "Según el art. 41 del TREBEP, no pueden ser trasladados ni sancionados por causas relacionadas con el ejercicio de su mandato."
     },
     {
-      "id": 468,
-      "tema_id": 4,
-      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "articulo": "Artículo 59",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 59 de el TREBEP (Estatuto Básico del Empleado Público), ¿qué porcentaje mínimo de las vacantes se reservará en las ofertas de empleo público para personas con discapacidad?",
-      "opciones": [
-        "Un siete por ciento de las vacantes.",
-        "Un diez por ciento de las vacantes.",
-        "Un cinco por ciento de las vacantes.",
-        "Un dos por ciento de las vacantes."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Conforme al art. 59 de el TREBEP (Estatuto Básico del Empleado Público), se reserva un cupo no inferior al 7%."
-    },
-    {
       "id": 467,
       "tema_id": 12,
       "tema": "Tema 12 · Máquinas de Reprografía y Papel",
@@ -10779,22 +10299,6 @@
       ],
       "indice_correcta": 3,
       "explicacion": "Conforme al tema de máquinas y papel del Temario de Porteros/as del Ayto. de Córdoba, los elementos esenciales del fax son: teléfono/teclado, dos unidades, línea y soporte de papel."
-    },
-    {
-      "id": 464,
-      "tema_id": 11,
-      "tema": "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales",
-      "articulo": "Artículo 31",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 31 de la Ley 31/1995 de Prevención de Riesgos Laborales, el servicio de prevención tendrá carácter:",
-      "opciones": [
-        "Temporal y limitado a la fase inicial de la empresa.",
-        "Interdisciplinario, con medios suficientes y adecuados.",
-        "Estrictamente sanitario sin participación técnica.",
-        "Unilateral y dependiente exclusivamente de la autoridad."
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Conforme al art. 31 de la Ley 31/1995, el servicio de prevención tendrá carácter interdisciplinario."
     },
     {
       "id": 463,
@@ -11277,22 +10781,6 @@
       "explicacion": "Según el Temario de Porteros/as del Ayuntamiento de Córdoba, la temperatura ideal de conservación del material de oficina es de 18 a 21 ºC."
     },
     {
-      "id": 430,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
-      "articulo": "Artículo 12",
-      "modalidad": "repaso",
-      "pregunta": "Según el Artículo 12 de la Ley Orgánica 3/2007 de Igualdad, ¿qué incluirá la Administración educativa en los planes de acción tutorial de los distintos niveles?",
-      "opciones": [
-        "Cursos de formación obligatoria para los padres de alumnos.",
-        "Normas de régimen interior para el personal docente.",
-        "Medidas exclusivamente económicas para fomentar la igualdad.",
-        "Contenidos específicos sobre la construcción de roles de género."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Conforme al artículo 12 de la Ley Orgánica 3/2007 de Igualdad, los planes de acción tutorial incluirán contenidos específicos sobre roles de género."
-    },
-    {
       "id": 429,
       "tema_id": 2,
       "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
@@ -11661,22 +11149,6 @@
       "explicacion": "Según el temario de máquinas de oficina, las fotocopiadoras portátiles o personales no tienen tantas funciones y solo sacan copias sin ampliar ni reducir."
     },
     {
-      "id": 403,
-      "tema_id": 4,
-      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "articulo": "Artículo 92",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 92 del TREBEP (Estatuto Básico del Empleado Público), ¿por qué normativa se rige fundamentalmente el personal laboral?",
-      "opciones": [
-        "Exclusivamente por el Estatuto Básico del Empleado Público.",
-        "Por el Estatuto de los Trabajadores y los Convenios Colectivos.",
-        "Por el Reglamento de régimen disciplinario de los funcionarios.",
-        "Por la normativa de función pública de cada administración."
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Según el art. 92 del TREBEP, el personal laboral se rige por el Estatuto de los Trabajadores y los Convenios Colectivos."
-    },
-    {
       "id": 402,
       "tema_id": 1,
       "tema": "Tema 1 · Constitución Española",
@@ -11707,22 +11179,6 @@
       ],
       "indice_correcta": 2,
       "explicacion": "Se rige por la legislación laboral y los preceptos del TREBEP aplicables, conforme al artículo 32 del TREBEP."
-    },
-    {
-      "id": 400,
-      "tema_id": 2,
-      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "articulo": "Artículo 27",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 27 de la Ley 7/1985 (LBRL), ¿cuál es la duración mínima establecida para la delegación de competencias del Estado o Comunidades Autónomas en los Municipios?",
-      "opciones": [
-        "Cinco años",
-        "Un año",
-        "Tres años",
-        "Diez años"
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Conforme al art. 27 de la Ley 7/1985 (LBRL), la duración de la delegación no podrá ser inferior a cinco años."
     },
     {
       "id": 399,
@@ -12397,22 +11853,6 @@
       "explicacion": "El art. 2 del TREBEP se aplica a la AGE, comunidades autónomas, entidades locales y organismos públicos."
     },
     {
-      "id": 350,
-      "tema_id": 5,
-      "tema": "Tema 5 · Convenio Colectivo Ayto. Córdoba",
-      "articulo": "Artículo 9",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 9 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es la naturaleza y función principal de la Comisión Paritaria?",
-      "opciones": [
-        "Tiene únicamente funciones interpretativas y no negociadoras.",
-        "Tiene funciones estrictamente negociadoras de salarios.",
-        "Tiene funciones de potestad sancion A la plantilla.",
-        "Tiene funciones de inspección fiscal y presupuestaria."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el artículo 9 del Convenio Colectivo del Ayuntamiento de Córdoba, la Comisión Paritaria tiene únicamente funciones interpretativas y no negociadoras."
-    },
-    {
       "id": 349,
       "tema_id": 1,
       "tema": "Tema 1 · Constitución Española",
@@ -13021,38 +12461,6 @@
       "explicacion": "Según el art. 60 de la Ley Orgánica 3/2007 de Igualdad, se otorga preferencia durante un año en la adjudicación de plazas."
     },
     {
-      "id": 310,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
-      "articulo": "Artículo 12",
-      "modalidad": "repaso",
-      "pregunta": "Según el art. 12.3 de la Ley Orgánica 3/2007 de Igualdad, ¿quién está legitimado en los litigios sobre acoso sexual y acoso por razón de sexo?",
-      "opciones": [
-        "La persona acosada será la única legitimada en los litigios.",
-        "Cualquier persona física o jurídica con interés legítimo.",
-        "El Ministerio Fiscal en representación de la víctima.",
-        "Cualquier sindicato con implantación en el sector."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Conforme al art. 12.3 de la Ley Orgánica 3/2007, la persona acosada es la única legitimada en los litigios sobre acoso sexual."
-    },
-    {
-      "id": 309,
-      "tema_id": 1,
-      "tema": "Tema 1 · Constitución Española",
-      "articulo": "Artículo 23",
-      "modalidad": "repaso",
-      "pregunta": "Según el art. 23 de la Constitución Española, ¿cómo tienen derecho los ciudadanos a participar en los asuntos públicos?",
-      "opciones": [
-        "Directamente o por medio de representantes libremente elegidos",
-        "Exclusivamente mediante representantes elegidos en referéndum",
-        "Solo de forma directa sin la intervención de representantes",
-        "Únicamente a través de los partidos políticos reconocidos"
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el art. 23.1 de la Constitución Española, los ciudadanos participan directa o indirectamente por representantes."
-    },
-    {
       "id": 308,
       "tema_id": 4,
       "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
@@ -13083,22 +12491,6 @@
       ],
       "indice_correcta": 2,
       "explicacion": "El artículo 9 del TREBEP establece que el ejercicio de funciones relacionadas con potestades públicas o intereses generales corresponde exclusivamente a los funcionarios públicos."
-    },
-    {
-      "id": 306,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
-      "articulo": "Artículo 34",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 34 de la Ley Orgánica 3/2007 de Igualdad, ¿qué órgano determina anualmente los contratos de la AGE que incluirán medidas de igualdad?",
-      "opciones": [
-        "El Ministerio de Hacienda.",
-        "Las Cortes Generales.",
-        "El órgano de contratación.",
-        "El Consejo de Ministros."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Según el artículo 34 de la Ley Orgánica 3/2007 de Igualdad, el Consejo de Ministros determina anualmente dichos contratos."
     },
     {
       "id": 305,
@@ -13293,22 +12685,6 @@
       "explicacion": "Según el artículo 61 de la Ley Orgánica 3/2007 de Igualdad, los cursos se dirigen a todo su personal."
     },
     {
-      "id": 293,
-      "tema_id": 2,
-      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "articulo": "Artículo 135",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 135 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué órgano municipal de los municipios de gran población está facultado para crear un órgano de gestión tributaria?",
-      "opciones": [
-        "El Pleno del ayuntamiento",
-        "La Junta de Gobierno Local",
-        "La Intervención General",
-        "El Alcalde del municipio"
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el artículo 135 de la Ley 7/1985 (LBRL), el Pleno puede crear un órgano de gestión tributaria."
-    },
-    {
       "id": 292,
       "tema_id": 4,
       "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
@@ -13387,22 +12763,6 @@
       ],
       "indice_correcta": 1,
       "explicacion": "Según el artículo 8 de el Convenio Colectivo del Ayuntamiento de Córdoba, la jornada de trabajo sí es materia objeto de negociación."
-    },
-    {
-      "id": 286,
-      "tema_id": 5,
-      "tema": "Tema 5 · Convenio Colectivo Ayto. Córdoba",
-      "articulo": "Artículo 13",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 13 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es el plazo improrrogable para la ejecución de la oferta de empleo público?",
-      "opciones": [
-        "Tres años",
-        "Un año",
-        "Cuatro años",
-        "Dos años"
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Conforme al artículo 13 del Convenio Colectivo del Ayuntamiento de Córdoba, la ejecución de la OPE debe desarrollarse en el plazo improrrogable de tres años."
     },
     {
       "id": 284,
@@ -13981,22 +13341,6 @@
       "explicacion": "Conforme al art. 17.2 de la Constitución Española, la detención preventiva no podrá durar más de setenta y dos horas."
     },
     {
-      "id": 247,
-      "tema_id": 4,
-      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "articulo": "Artículo 32",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 32 del TREBEP, ¿cómo se rige la negociación colectiva y participación del personal laboral de las Administraciones Públicas?",
-      "opciones": [
-        "Por el derecho administrativo general.",
-        "Exclusivamente por los reglamentos internos.",
-        "Por la legislación laboral.",
-        "Por los estatutos de cada ayuntamiento."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Se rige por la legislación laboral, según establece expresamente el art. 32 del TREBEP."
-    },
-    {
       "id": 246,
       "tema_id": 1,
       "tema": "Tema 1 · Constitución Española",
@@ -14125,22 +13469,6 @@
       "explicacion": "Se entiende rechazada cuando transcurren 10 días naturales desde la puesta a disposición sin acceder a su contenido."
     },
     {
-      "id": 237,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
-      "articulo": "Artículo 12",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 12 de la Ley Orgánica 3/2007 de Igualdad, ¿quién está legitimado exclusivamente en los litigios sobre acoso sexual y acoso por razón de sexo?",
-      "opciones": [
-        "La persona acosada.",
-        "Las asociaciones de defensa de la mujer.",
-        "Cualquier ciudadano con interés legítimo.",
-        "El Ministerio Fiscal exclusivamente."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el art. 12 de la Ley Orgánica 3/2007 de Igualdad, la persona acosada será la única legitimada en los litigios sobre acoso sexual y por razón de sexo."
-    },
-    {
       "id": 236,
       "tema_id": 6,
       "tema": "Tema 6 · LO 3/2007 de Igualdad",
@@ -14173,22 +13501,6 @@
       "explicacion": "El artículo 28 bis de la Ley Orgánica 1/2004 establece que las víctimas de violencia de género tienen derecho a la reparación integral."
     },
     {
-      "id": 234,
-      "tema_id": 3,
-      "tema": "Tema 3 · RD 2568/1986 (ROF)",
-      "articulo": "Artículo 35",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 35 de el RD 2568/1986 (ROF), ¿cuál de los siguientes es considerado un órgano necesario del Ayuntamiento?",
-      "opciones": [
-        "Los Tenientes de Alcalde",
-        "Los Consejos de Distrito",
-        "El Consejo Social de la Ciudad",
-        "La Comisión de Gobierno"
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el artículo 35 de el RD 2568/1986 (ROF), los Tenientes de Alcalde son órganos necesarios del Ayuntamiento."
-    },
-    {
       "id": 233,
       "tema_id": 7,
       "tema": "Tema 7 · Ley 12/2007 de Igualdad de Andalucía",
@@ -14219,22 +13531,6 @@
       ],
       "indice_correcta": 2,
       "explicacion": "Conforme al artículo 17 de la Ley Orgánica 1/2004, los servicios de acogida y asistencia social integral tienen la consideración de servicios esenciales."
-    },
-    {
-      "id": 231,
-      "tema_id": 3,
-      "tema": "Tema 3 · RD 2568/1986 (ROF)",
-      "articulo": "Artículo 55",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 55 de el RD 2568/1986 (ROF), ¿cuál de los siguientes es considerado un órgano necesario de la Diputación Provincial?",
-      "opciones": [
-        "La Junta de Distrito.",
-        "El Consejo Social.",
-        "El Defensor del Pueblo.",
-        "El Pleno."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "El art. 55 del RD 2568/1986 (ROF) establece que el Pleno es uno de los órganos necesarios de la Diputación."
     },
     {
       "id": 230,
@@ -14315,22 +13611,6 @@
       ],
       "indice_correcta": 0,
       "explicacion": "El control económico y presupuestario de las Comunidades Autónomas es competencia del Tribunal de Cuentas, según lo establecido en el artículo 153 de la Constitución Española."
-    },
-    {
-      "id": 225,
-      "tema_id": 1,
-      "tema": "Tema 1 · Constitución Española",
-      "articulo": "Artículo 45",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 45 de la Constitución Española, ¿qué deber tienen todos en relación con el medio ambiente?",
-      "opciones": [
-        "El deber de conservarlo.",
-        "El deber de explotarlo.",
-        "El deber de financiarlo.",
-        "El deber de privatizarlo."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el artículo 45 de la Constitución Española, todos tienen el derecho a disfrutar de un medio ambiente adecuado y el deber de conservarlo."
     },
     {
       "id": 224,
@@ -14907,22 +14187,6 @@
       ],
       "indice_correcta": 1,
       "explicacion": "El Plan Andaluz de Salud establecerá medidas específicas para la prevención y atención de la violencia de género, según el artículo 33 de la Ley Orgánica 3/2007 de Igualdad."
-    },
-    {
-      "id": 187,
-      "tema_id": 3,
-      "tema": "Tema 3 · RD 2568/1986 (ROF)",
-      "articulo": "Artículo 35",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 35 del RD 2568/1986 (ROF), ¿cuál de los siguientes es considerado un órgano necesario del Ayuntamiento?",
-      "opciones": [
-        "El Consejo Social de la Ciudad",
-        "La Comisión de Gobierno en todo tipo de municipios",
-        "El Alcalde",
-        "Los Consejos de Distrito"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el art. 35 del RD 2568/1986 (ROF), son órganos necesarios el Alcalde, los Tenientes de Alcalde y el Pleno."
     },
     {
       "id": 186,
@@ -15677,22 +14941,6 @@
       "explicacion": "Según el artículo 50 del TREBEP, los funcionarios tienen derecho a veintidós días hábiles de vacaciones al año."
     },
     {
-      "id": 129,
-      "tema_id": 4,
-      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "articulo": "Artículo 25",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 25 de el TREBEP (Estatuto Básico del Empleado Público), los funcionarios interinos percibirán las retribuciones básicas y pagas extraordinarias correspondientes a:",
-      "opciones": [
-        "Un porcentaje fijo según su titulación.",
-        "Su grupo o subgrupo de adscripción.",
-        "El grupo superior de forma transitoria.",
-        "El salario mínimo interprofesional."
-      ],
-      "indice_correcta": 1,
-      "explicacion": "Conforme al artículo 25 de el TREBEP (Estatuto Básico del Empleado Público), los interinos perciben las retribuciones básicas del Grupo o Subgrupo de adscripción."
-    },
-    {
       "id": 128,
       "tema_id": 6,
       "tema": "Tema 6 · LO 3/2007 de Igualdad",
@@ -15883,22 +15131,6 @@
       ],
       "indice_correcta": 1,
       "explicacion": "El art. 33 de la Ley Orgánica 3/2007 de Igualdad establece que el Plan Andaluz de Salud incluirá medidas específicas frente a la violencia de género."
-    },
-    {
-      "id": 114,
-      "tema_id": 3,
-      "tema": "Tema 3 · RD 2568/1986 (ROF)",
-      "articulo": "Artículo 35",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 35 del RD 2568/1986 (ROF), ¿cuál de los siguientes órganos NO es considerado un órgano necesario del Ayuntamiento?",
-      "opciones": [
-        "Los Tenientes de Alcalde",
-        "El Pleno",
-        "La Junta de Gobierno Local",
-        "El Alcalde"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el artículo 35 del RD 2568/1986 (ROF), la Comisión de Gobierno (Junta de Gobierno) solo es necesaria en determinados municipios."
     },
     {
       "id": 113,
@@ -16125,22 +15357,6 @@
       "explicacion": "El art. 10 de la Ley Orgánica 3/2007 no establece la exclusividad estatal, sino el impulso por la Junta de Andalucía de manifestaciones contra la violencia de género."
     },
     {
-      "id": 96,
-      "tema_id": 2,
-      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "articulo": "Artículo 93",
-      "modalidad": "directa",
-      "pregunta": "Según el artículo 93 de la Ley 7/1985 (LBRL), ¿quién fija la cuantía global de las retribuciones complementarias de los funcionarios locales?",
-      "opciones": [
-        "El Pleno de la Corporación.",
-        "La Junta de Gobierno Local.",
-        "El Consejo de Ministros.",
-        "El Alcalde directamente."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Conforme al art. 93.2 de la Ley 7/1985 (LBRL), la cuantía global la fija el Pleno dentro de los límites del Estado."
-    },
-    {
       "id": 95,
       "tema_id": 6,
       "tema": "Tema 6 · LO 3/2007 de Igualdad",
@@ -16365,22 +15581,6 @@
       "explicacion": "Según el artículo 90 del TREBEP, la suspensión determinará la pérdida del puesto de trabajo cuando exceda de seis meses."
     },
     {
-      "id": 80,
-      "tema_id": 5,
-      "tema": "Tema 5 · Convenio Colectivo Ayto. Córdoba",
-      "articulo": "Artículo 16",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 16 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cuál es la duración máxima del periodo de prueba para el personal no cualificado?",
-      "opciones": [
-        "Un mes",
-        "Dos meses",
-        "Quince días",
-        "Tres meses"
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el art. 16 del Convenio Colectivo del Ayuntamiento de Córdoba, la duración máxima del periodo de prueba es de quince días para el personal no cualificado."
-    },
-    {
       "id": 79,
       "tema_id": 6,
       "tema": "Tema 6 · LO 3/2007 de Igualdad",
@@ -16418,7 +15618,7 @@
       "tema": "Tema 10 · Relaciones con la Administración",
       "articulo": "Fragmento 1",
       "modalidad": "directa",
-      "pregunta": "Según el Tema 5 sobre derechos y relaciones con las Administraciones Públicas, ¿a quién se facilita la información general?",
+      "pregunta": "Según el Tema 10 sobre derechos y relaciones con las Administraciones Públicas, ¿a quién se facilita la información general?",
       "opciones": [
         "Exclusivamente a los vecinos empadronados en el municipio.",
         "A cualquier ciudadano, sin necesidad de acreditar legitimación.",
@@ -16426,7 +15626,7 @@
         "Solo al interesado directo en el procedimiento administrativo."
       ],
       "indice_correcta": 1,
-      "explicacion": "Según el Tema 5 de atención al ciudadano, la información general se facilita a cualquier ciudadano sin necesidad de acreditar legitimación."
+      "explicacion": "Según el Tema 10 de atención al ciudadano, la información general se facilita a cualquier ciudadano sin necesidad de acreditar legitimación."
     },
     {
       "id": 76,
@@ -16653,22 +15853,6 @@
       "explicacion": "Según el Artículo 4 de la Ley Orgánica 3/2007, la igualdad es informador de todo el ordenamiento, no solo del ámbito laboral."
     },
     {
-      "id": 59,
-      "tema_id": 3,
-      "tema": "Tema 3 · RD 2568/1986 (ROF)",
-      "articulo": "Artículo 119",
-      "modalidad": "directa",
-      "pregunta": "Según el Artículo 119 del RD 2568/1986 (ROF), ¿cuál de los siguientes órganos tiene la consideración de órgano complementario en los municipios?",
-      "opciones": [
-        "La Junta de Gobierno Local.",
-        "El Pleno del Ayuntamiento.",
-        "La Intervención General.",
-        "Las Comisiones informativas."
-      ],
-      "indice_correcta": 3,
-      "explicacion": "Según el artículo 119 del RD 2568/1986 (ROF), las Comisiones informativas son órganos complementarios de las entidades locales."
-    },
-    {
       "id": 58,
       "tema_id": 1,
       "tema": "Tema 1 · Constitución Española",
@@ -16747,22 +15931,6 @@
       ],
       "indice_correcta": 2,
       "explicacion": "Conforme al artículo 17 del Convenio Colectivo del Ayuntamiento de Córdoba, la Mesa será convocada en el plazo de 4 días."
-    },
-    {
-      "id": 53,
-      "tema_id": 2,
-      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "articulo": "Artículo 6",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 6 de la Ley 7/1985 (LBRL), ¿con qué principios deben servir las entidades locales los intereses públicos encomendados?",
-      "opciones": [
-        "Eficacia, descentralización, desconcentración y coordinación.",
-        "Jerarquía, centralización, eficacia y sometimiento a la ley.",
-        "Eficiencia, economía, publicidad y transparencia total.",
-        "Descentralización, jerarquía, coordinación y participación."
-      ],
-      "indice_correcta": 0,
-      "explicacion": "Según el artículo 6 de la Ley 7/1985 (LBRL), las entidades locales actúan con eficacia, descentralización, desconcentración y coordinación."
     },
     {
       "id": 51,

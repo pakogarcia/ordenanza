@@ -1,12 +1,12 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-26 19:12 UTC",
-  "total_preguntas": 1120,
+  "actualizado_utc": "2026-12-27 07:48 UTC",
+  "total_preguntas": 1126,
   "temas": [
     {
       "nombre": "Tema - 12 - máquinas - papel",
-      "total": 104
+      "total": 106
     },
     {
       "nombre": "Tema 14 Cargas",
@@ -18,7 +18,7 @@
     },
     {
       "nombre": "Tema10 - Relaciones - Administración",
-      "total": 37
+      "total": 38
     },
     {
       "nombre": "Tema11 Ley 31 - 1995",
@@ -30,7 +30,7 @@
     },
     {
       "nombre": "Tema2 - Ley - 7 - 1985",
-      "total": 111
+      "total": 112
     },
     {
       "nombre": "Tema3 - RD - 2568",
@@ -42,11 +42,11 @@
     },
     {
       "nombre": "Tema5 - convenio - ayun",
-      "total": 44
+      "total": 45
     },
     {
       "nombre": "Tema6 - Igualdad - 3 - 2007",
-      "total": 147
+      "total": 148
     },
     {
       "nombre": "Tema7 - Ley - 12 - 2007 - Igualdad - Andalucia",
@@ -62,6 +62,96 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1141,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 38",
+      "modalidad": "repaso",
+      "pregunta": "Según el Temario de Porteros y Subalternos del Ayuntamiento de Córdoba (Tema 12), ¿cómo se aplica el color en los papeles tissue con color?",
+      "opciones": [
+        "Mediante la aplicación de tinta superficial.",
+        "Por impresión offline una vez fuera de la máquina.",
+        "A través de un baño de inmersión final.",
+        "Mediante un proceso de tintado en masa."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al Tema 12 del Temario del Ayto. de Córdoba, en los papeles tissue con color éste se aplica en un proceso de tintado en masa."
+    },
+    {
+      "id": 1140,
+      "tema": "Tema - 12 - máquinas - papel",
+      "articulo": "Fragmento 4",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario de funcionamiento de maquinaria de oficina y reprografía, ¿cómo se denominan también las fotocopiadoras donde la imagen se proyecta sobre un tambor giratorio fotosensible?",
+      "opciones": [
+        "Fotocopiadoras de chorro.",
+        "Fotocopiadoras analógicas.",
+        "Fotocopiadoras digitales.",
+        "Fotocopiadoras térmicas."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el temario de máquinas de oficina, las fotocopiadoras con tambor giratorio fotosensible también son llamadas Analógicas."
+    },
+    {
+      "id": 1139,
+      "tema": "Tema5 - convenio - ayun",
+      "articulo": "Artículo 12",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 12 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿cómo es y qué carácter tiene la Relación de Puestos de Trabajo (R.P.T.) para los empleados públicos?",
+      "opciones": [
+        "Es un documento privado y exclusivo para el Departamento de Personal.",
+        "Es un documento de consulta exclusiva mediante solicitud en el Registro.",
+        "Es pública y el Ayuntamiento debe facilitar su acceso por medios técnicos.",
+        "Es un registro secreto al que solo accede la Junta de Gobierno Local."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 12.5 del Convenio Colectivo del Ayuntamiento de Córdoba, la R.P.T. será pública y actualizada, debiendo habilitar el Ayuntamiento los medios técnicos para su acceso."
+    },
+    {
+      "id": 1138,
+      "tema": "Tema6 - Igualdad - 3 - 2007",
+      "articulo": "Artículo 33",
+      "modalidad": "negativa",
+      "pregunta": "Según el artículo 33 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre los contratos públicos:",
+      "opciones": [
+        "Las Administraciones públicas pueden establecer condiciones especiales en los contratos.",
+        "Estas condiciones se establecen para promover la igualdad entre mujeres y hombres.",
+        "Se actúa de acuerdo con la legislación de contratos del sector público.",
+        "Las condiciones especiales de igualdad solo se aplican en obras de gran tamaño."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 33 de la Ley Orgánica 3/2007 permite establecer condiciones especiales en los contratos públicos sin limitar su aplicación a obras grandes."
+    },
+    {
+      "id": 1137,
+      "tema": "Tema2 - Ley - 7 - 1985",
+      "articulo": "Artículo 131",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 131 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué entidades integran el Consejo Social de la Ciudad?",
+      "opciones": [
+        "Organizaciones económicas, sociales, profesionales y de vecinos más representativas.",
+        "Exclusivamente los representantes de los grupos políticos con representación municipal.",
+        "Representantes de la administración autonómica y funcionarios municipales.",
+        "Unidades técnicas de planificación urbana designadas por la Junta de Andalucía."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 131 de la Ley 7/1985 (LBRL), el Consejo Social está integrado por organizaciones económicas, sociales, profesionales y de vecinos más representativas."
+    },
+    {
+      "id": 1136,
+      "tema": "Tema10 - Relaciones - Administración",
+      "articulo": "Fragmento 19",
+      "modalidad": "directa",
+      "pregunta": "Según la normativa sobre notificaciones administrativas, cuando la notificación resulta infructuosa porque los interesados son desconocidos, ¿dónde debe realizarse obligatoriamente?",
+      "opciones": [
+        "En la sede electrónica de la administración actuante.",
+        "Mediante un anuncio publicado en el Boletín Oficial del Estado.",
+        "En el boletín oficial de la respectiva Comunidad Autónoma.",
+        "En el tablón de edictos del Ayuntamiento del domicilio."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según la normativa de procedimiento administrativo, ante una notificación infructuosa se debe realizar obligatoriamente mediante anuncio en el BOE."
+    },
     {
       "id": 1135,
       "tema": "Tema8 - Ley - 1 - 2004 - Proteccion - violencia",

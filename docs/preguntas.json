@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-27 13:57 UTC",
-  "total_preguntas": 1134,
+  "actualizado_utc": "2026-12-27 19:13 UTC",
+  "total_preguntas": 1139,
   "temas": [
     {
       "tema_id": 1,
@@ -22,7 +22,7 @@
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 105
+      "total": 107
     },
     {
       "tema_id": 5,
@@ -47,7 +47,7 @@
     {
       "tema_id": 9,
       "nombre": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
-      "total": 37
+      "total": 38
     },
     {
       "tema_id": 10,
@@ -67,7 +67,7 @@
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 13
+      "total": 15
     },
     {
       "tema_id": 14,
@@ -76,6 +76,86 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1243,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 3 (parte 2)",
+      "modalidad": "caso_practico",
+      "pregunta": "Según el Tema 13 de Emergencias del Ayto. de Córdoba, art. 3, ¿cómo se define un conato de emergencia en un centro municipal?",
+      "opciones": [
+        "Requiere obligatoriamente la intervención de ayuda exterior.",
+        "Supera por completo la capacidad de los medios del centro.",
+        "Implica de manera automática una evacuación general.",
+        "Se puede neutralizar de inmediato con los medios propios."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Tema 13 de Emergencias del Ayto. de Córdoba, art. 3, el conato es la emergencia que se puede neutralizar de inmediato."
+    },
+    {
+      "id": 1242,
+      "tema_id": 9,
+      "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
+      "articulo": "Artículo 8 (parte 2)",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 8 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre los objetivos de las campañas de prevención de la violencia de género:",
+      "opciones": [
+        "Deben incorporar a las mujeres con discapacidad y su especial incidencia.",
+        "Deben poner el foco exclusivamente en las víctimas sin mencionar al maltratador.",
+        "Deben incorporar mensajes positivos, unitarios y adaptados a las exigencias.",
+        "Deben tener como público objetivo principal a las personas jóvenes."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El art. 8 de la LO 3/2007 exige que las campañas pongan el foco en el maltratador, no exclusivamente en las víctimas."
+    },
+    {
+      "id": 1241,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 11)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 49 (parte 11) del TREBEP, ¿qué duración máxima tiene el permiso parental para el cuidado de hijo o menor de ocho años?",
+      "opciones": [
+        "No superior a ocho semanas, continuas o discontinuas.",
+        "Hasta cuatro semanas continuas o discontinuas.",
+        "Un máximo de doce semanas a tiempo completo.",
+        "Seis semanas improrrogables a tiempo parcial."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 49 del TREBEP, el permiso parental tiene una duración no superior a ocho semanas, continuas o discontinuas, y no es retribuido."
+    },
+    {
+      "id": 1240,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 2)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 49 del TREBEP, ¿cuál es la duración del permiso por adopción, guarda con fines de adopción o acogimiento para cada adoptante?",
+      "opciones": [
+        "Treinta y dos semanas.",
+        "Dieciséis semanas.",
+        "Veintidós semanas.",
+        "Diecinueve semanas."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 49 del TREBEP, el permiso por adopción, guarda o acogimiento tiene una duración de diecinueve semanas para cada adoptante."
+    },
+    {
+      "id": 1239,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 23)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 4 (parte 23) de Tema13 - Emergencias Ayto Cordoba, si recibe el aviso de confinamiento exterior, ¿cómo debe procederse con la climatización?",
+      "opciones": [
+        "Se pondrán al máximo de potencia para filtrar el aire.",
+        "Se regularán a una temperatura moderada y constante.",
+        "Se apagarán los sistemas de climatización del edificio.",
+        "Se mantendrán encendidos para mantener la temperatura."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el Artículo 4 (parte 23) de Tema13 - Emergencias Ayto Cordoba, al recibir la orden de confinamiento se apagarán los sistemas de climatización."
+    },
     {
       "id": 1238,
       "tema_id": 4,

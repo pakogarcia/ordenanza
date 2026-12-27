@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-27 10:39 UTC",
-  "total_preguntas": 1038,
+  "actualizado_utc": "2026-12-27 10:42 UTC",
+  "total_preguntas": 1128,
   "temas": [
     {
       "tema_id": 1,
@@ -12,7 +12,7 @@
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 107
+      "total": 197
     },
     {
       "tema_id": 3,
@@ -76,6 +76,1446 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1231,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En el régimen común, requiere mayoría absoluta:",
+      "opciones": [
+        "La cesión gratuita de bienes a particulares",
+        "La concesión de bienes o servicios por más de cinco años, siempre que su cuantía exceda del 20 por ciento de los recursos ordinarios del presupuesto",
+        "La concesión de bienes o servicios por más de tres años, cualquiera que sea su cuantía",
+        "La enajenación de bienes cuando su cuantía exceda del 10 por ciento de los recursos ordinarios"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 47.2.j de la Ley 7/1985. Trampa de cifras: concesión más de 5 años y más del 20 %; enajenación, más del 20 %."
+    },
+    {
+      "id": 1230,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En el régimen común, ¿cuál de los siguientes acuerdos del Pleno requiere mayoría absoluta del número legal de miembros?",
+      "opciones": [
+        "La aprobación de la plantilla de personal",
+        "La aprobación y modificación del reglamento orgánico propio de la corporación",
+        "La aprobación de una ordenanza municipal",
+        "La aprobación del presupuesto"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 47.2.f de la Ley 7/1985. La mayoría absoluta está en el 47.2, no en el 22.2; ordenanzas y presupuesto van por simple."
+    },
+    {
+      "id": 1229,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 124",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, señale la respuesta correcta:",
+      "opciones": [
+        "La Junta responde de forma mancomunada, no solidaria",
+        "El Alcalde tiene tratamiento de Ilustrísima",
+        "El Alcalde es responsable de su gestión política ante el Pleno, la Junta responde políticamente ante el Pleno de forma solidaria y el Alcalde tiene tratamiento de Excelencia",
+        "La Junta responde ante el Alcalde y el Alcalde ante la Junta"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 124.2, 124.3 y 126.3 de la Ley 7/1985. Excelencia el Alcalde; Ilustrísima los Tenientes de Alcalde."
+    },
+    {
+      "id": 1228,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, la determinación de los niveles esenciales de la organización municipal, como las grandes áreas de gobierno y las Direcciones Generales:",
+      "opciones": [
+        "Corresponde a la Junta de Gobierno Local",
+        "Corresponde a los coordinadores generales",
+        "Tiene naturaleza orgánica y corresponde al Pleno, sin perjuicio de que el Alcalde determine el número de esos órganos y niveles complementarios inferiores",
+        "Corresponde al Alcalde en su totalidad"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 123.1.c y 124.4.k de la Ley 7/1985. Niveles esenciales = Pleno orgánico; número y niveles inferiores = Alcalde."
+    },
+    {
+      "id": 1227,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, señale la respuesta correcta sobre distritos:",
+      "opciones": [
+        "La Junta crea los distritos y el Pleno nombra a sus presidentes",
+        "La presidencia del distrito puede recaer en un órgano directivo",
+        "El Pleno crea y regula los distritos en norma orgánica, su presidencia corresponde en todo caso a un concejal y el Alcalde nombra a los Presidentes de Distrito",
+        "El Alcalde crea los distritos por decreto"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 123.1.c, 128 y 124.4.e de la Ley 7/1985. Crea el Pleno, preside un concejal, nombra el Alcalde."
+    },
+    {
+      "id": 1226,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, acordar la iniciativa para que el municipio pueda incluirse en el ámbito del Título X, en los supuestos voluntarios del artículo 121.1:",
+      "opciones": [
+        "Corresponde al Pleno y requiere mayoría absoluta",
+        "Corresponde al Pleno por mayoría simple",
+        "Corresponde a la Junta de Gobierno Local por mayoría simple",
+        "Corresponde al Alcalde por decreto"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 123.1.o y 123.2 de la Ley 7/1985. La o) está en la lista de mayoría absoluta del 123.2."
+    },
+    {
+      "id": 1225,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "¿Cuál de las siguientes letras está vigente y no derogada?",
+      "opciones": [
+        "La letra f) del artículo 127.1",
+        "La letra ñ) del artículo 21.1",
+        "La letra e) del artículo 127.1, concesión de licencias en gran población",
+        "La letra n) del artículo 22.2"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 127.1.e de la Ley 7/1985. Derogadas: 21.1.ñ y p), 22.2.n y o) y 127.1.f."
+    },
+    {
+      "id": 1224,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 126",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, los miembros de la Junta de Gobierno Local:",
+      "opciones": [
+        "Los elige el Pleno por mayoría absoluta",
+        "Pueden ser personas no concejales hasta la mitad de la Junta",
+        "Los nombra y separa libremente el Alcalde, sin exceder de un tercio del número legal de miembros del Pleno, además del Alcalde, y solo pueden ser concejales",
+        "Su número no puede exceder de la mitad del Pleno"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 126.2 y STC 103/2013 de la Ley 7/1985. Máximo un tercio más el Alcalde; solo concejales tras la STC 103/2013."
+    },
+    {
+      "id": 1223,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 125",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "Señale la respuesta correcta sobre los Tenientes de Alcalde:",
+      "opciones": [
+        "En gran población el Alcalde los nombra entre los concejales de la Junta de Gobierno Local, y en el régimen común de entre los miembros de la Junta y, donde esta no exista, de entre los Concejales",
+        "En gran población los elige el Pleno",
+        "En ambos regímenes puede nombrarlos entre cualquier vecino",
+        "Sustituyen al Alcalde por orden alfabético"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 125.1 y 23.3 de la Ley 7/1985. Sustituyen por orden de nombramiento en vacante, ausencia o enfermedad."
+    },
+    {
+      "id": 1222,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 122",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, el Alcalde puede delegar:",
+      "opciones": [
+        "La Jefatura de la Policía Municipal en un coordinador general",
+        "Exclusivamente la convocatoria y la presidencia del Pleno en uno de los concejales, pero no la de la Junta de Gobierno Local",
+        "La convocatoria y presidencia de la Junta de Gobierno Local en un concejal",
+        "Dictar bandos en un Teniente de Alcalde"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 122.2 y 124.5 de la Ley 7/1985. Presidir el Pleno sí se delega en gran población; presidir la Junta y bandos, no."
+    },
+    {
+      "id": 1221,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "Señale la respuesta correcta sobre el voto de calidad:",
+      "opciones": [
+        "Puede delegarlo en el Teniente de Alcalde primero",
+        "Solo existe en el régimen común",
+        "Decide los empates el Alcalde en ambos regímenes y no puede delegarlo",
+        "En gran población lo ejerce el secretario general del Pleno"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 21.1.c, 124.4.d, 21.3 y 124.5 de la Ley 7/1985. Voto de calidad: Alcalde y nunca delegable."
+    },
+    {
+      "id": 1220,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "Señale la respuesta correcta sobre la moción de censura y la cuestión de confianza:",
+      "opciones": [
+        "En gran población la votación es secreta",
+        "En ambos regímenes las vota el Pleno, en votación pública y mediante llamamiento nominal",
+        "La cuestión de confianza la plantea el Pleno al Alcalde",
+        "En el régimen común puede delegarse en la Junta"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 22.3 y 123.1.b de la Ley 7/1985. Pública y nominal siempre; la plantea el Alcalde."
+    },
+    {
+      "id": 1219,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, la composición de los tribunales de oposiciones:",
+      "opciones": [
+        "La fijará el Pleno en el reglamento orgánico",
+        "Exigirá titulación superior en todo caso a la de las plazas convocadas",
+        "Será predominantemente técnica, con titulación igual o superior a la exigida para el ingreso, y su presidente podrá nombrarse entre miembros de la Corporación o personal de las Administraciones públicas",
+        "Será mayoritariamente política, presidida por el Alcalde"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 127.1.h de la Ley 7/1985. Predominantemente técnica y titulación igual o superior, no siempre superior."
+    },
+    {
+      "id": 1218,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, señale la respuesta correcta sobre retribuciones:",
+      "opciones": [
+        "Ambas corresponden a la Junta",
+        "El Pleno aprueba las retribuciones del personal y la Junta el régimen de los cargos",
+        "La Junta aprueba las retribuciones del personal de acuerdo con el presupuesto y el Pleno establece el régimen retributivo de cargos, secretario general y órganos directivos",
+        "Ambas corresponden al Pleno"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 127.1.h y 123.1.n de la Ley 7/1985. Personal = Junta; cargos y directivos = Pleno."
+    },
+    {
+      "id": 1217,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, señale la respuesta correcta sobre gastos:",
+      "opciones": [
+        "La Junta autoriza y dispone gastos de su competencia y dispone los previamente autorizados por el Pleno, y el Alcalde autoriza y dispone los de su competencia",
+        "Solo la Junta puede autorizar gastos, también los del Pleno",
+        "Solo el Alcalde puede autorizar y disponer gastos",
+        "El Pleno dispone los gastos previamente autorizados por la Junta"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 127.1.g, 124.4.n y 123.1.h de la Ley 7/1985. Cada órgano gasta en lo suyo; la Junta además dispone lo autorizado por el Pleno."
+    },
+    {
+      "id": 1216,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "Señale la respuesta correcta sobre ordenar la publicación, ejecución y cumplimiento de los acuerdos:",
+      "opciones": [
+        "En el régimen común corresponde al Pleno",
+        "En ambos regímenes corresponde al secretario",
+        "En el régimen común el Alcalde lo hace respecto de los acuerdos del Ayuntamiento y en gran población respecto de los acuerdos de los órganos ejecutivos",
+        "En gran población corresponde a la Junta de Gobierno Local"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 21.1.r y 124.4.f de la Ley 7/1985. Cambia el alcance: Ayuntamiento frente a órganos ejecutivos."
+    },
+    {
+      "id": 1215,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "Señale la respuesta correcta sobre situaciones de urgencia:",
+      "opciones": [
+        "En ambos casos puede delegarlas en un Teniente de Alcalde",
+        "En gran población las adopta la Junta de Gobierno Local",
+        "En el régimen común las adopta el Pleno en sesión extraordinaria",
+        "En el régimen común el Alcalde adopta personalmente, bajo su responsabilidad, las medidas en caso de catástrofe o grave riesgo, y en gran población adopta las de extraordinaria y urgente necesidad, dando cuenta inmediata al Pleno en ambos casos"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 21.1.m y 124.4.h de la Ley 7/1985. Urgencia: Alcalde personalmente y cuenta inmediata; no delegable."
+    },
+    {
+      "id": 1214,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En el régimen común, la declaración de lesividad de los actos del Ayuntamiento:",
+      "opciones": [
+        "La declara la Junta de Gobierno Local",
+        "La declara el Pleno, y el Alcalde tiene la iniciativa para proponerla en materias de la competencia de la Alcaldía",
+        "La declara el Alcalde a propuesta del Pleno",
+        "La propone el Pleno y la declara el Alcalde"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 22.2.k y 21.1.l de la Ley 7/1985. Propone el Alcalde en lo suyo; declara el Pleno."
+    },
+    {
+      "id": 1213,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "Señale la respuesta correcta sobre proyectos de obras y servicios en el régimen común:",
+      "opciones": [
+        "El Alcalde aprueba los no previstos y el Pleno los previstos",
+        "Ambos los aprueba el Pleno",
+        "El Alcalde aprueba los de su competencia previstos en el presupuesto y el Pleno los de su competencia aún no previstos en los presupuestos",
+        "Ambos los aprueba el Alcalde si es competente para contratarlos"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 21.1.o y 22.2.ñ de la Ley 7/1985. Previsto en presupuesto = Alcalde; aún no previsto = Pleno."
+    },
+    {
+      "id": 1212,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En el régimen común, la concertación de operaciones de crédito corresponde al Pleno cuando:",
+      "opciones": [
+        "Supere el 10 por ciento de los ingresos corrientes del ejercicio",
+        "No estén previstas en el Presupuesto, cualquiera que sea su cuantía",
+        "Su cuantía acumulada en el ejercicio exceda del 10 por ciento de los recursos ordinarios, y las de tesorería cuando las vivas superen el 15 por ciento de los ingresos corrientes liquidados en el ejercicio anterior",
+        "Supere el 20 por ciento de los recursos ordinarios"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 22.2.m de la Ley 7/1985. El Pleno entra al pasar del 10 %; tesorería, al pasar del 15 %."
+    },
+    {
+      "id": 1211,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En el régimen común, el Alcalde puede concertar operaciones de crédito:",
+      "opciones": [
+        "Previstas en el Presupuesto y cuyo importe acumulado en cada ejercicio no supere el 10 por ciento de los recursos ordinarios; las de tesorería, si las vivas no superan el 15 por ciento de los ingresos corrientes liquidados en el ejercicio anterior",
+        "Hasta el 10 por ciento de los ingresos corrientes liquidados en el ejercicio anterior",
+        "Sin límite, si están previstas en el Presupuesto",
+        "Hasta el 15 por ciento de los recursos ordinarios y tesorería hasta el 10 por ciento"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 21.1.f de la Ley 7/1985. 10 % recursos ordinarios; tesorería 15 % ingresos corrientes liquidados del año anterior."
+    },
+    {
+      "id": 1210,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, señale la respuesta correcta sobre mayorías del Pleno:",
+      "opciones": [
+        "Ambos exigen mayoría absoluta",
+        "Ambos se aprueban por mayoría simple",
+        "El reglamento orgánico exige mayoría absoluta y las ordenanzas mayoría simple",
+        "Las ordenanzas exigen mayoría absoluta y el reglamento orgánico mayoría simple"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 123.2, 123.1.c y d de la Ley 7/1985. c) absoluta; d) simple. Es la trampa clásica del 123.2."
+    },
+    {
+      "id": 1209,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, ¿cuál de los siguientes acuerdos del Pleno requiere mayoría absoluta?",
+      "opciones": [
+        "La determinación de las formas de gestión de los servicios",
+        "La aprobación de los presupuestos",
+        "La aprobación de las ordenanzas y reglamentos municipales",
+        "La transferencia de funciones o actividades a otras Administraciones públicas"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 123.2 y 123.1.j de la Ley 7/1985. Mayoría absoluta solo c), e), f), j), o) y planeamiento general."
+    },
+    {
+      "id": 1208,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, dentro de las decisiones de personal de la Junta de Gobierno Local, ¿cuál NO puede delegar?",
+      "opciones": [
+        "El régimen disciplinario, con carácter general",
+        "Las bases de las convocatorias de selección",
+        "El despido del personal laboral",
+        "La aprobación de la oferta de empleo público"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 127.2 y 127.1.h de la Ley 7/1985. No delega RPT, retribuciones, oferta, personal eventual ni separación del servicio."
+    },
+    {
+      "id": 1207,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, la Junta de Gobierno Local puede delegar:",
+      "opciones": [
+        "La aprobación del proyecto de presupuesto",
+        "El nombramiento de los titulares de órganos directivos",
+        "La concesión de licencias, la gestión económica y la potestad sancionadora, entre otras",
+        "La aprobación de los proyectos de ordenanzas"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 127.2 de la Ley 7/1985. La Junta solo delega e), g), h) en parte y l)."
+    },
+    {
+      "id": 1206,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 124",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, ¿cuál de las siguientes competencias del Alcalde solo es delegable en la Junta de Gobierno Local?",
+      "opciones": [
+        "La Jefatura de la Policía Municipal",
+        "Establecer directrices generales de la acción de gobierno",
+        "Dirigir la política, el gobierno y la administración municipal",
+        "Nombrar y cesar a los Tenientes de Alcalde"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 124.5 y 124.4.c de la Ley 7/1985. c) y k) solo en la Junta; b), e), h) y j) no se delegan."
+    },
+    {
+      "id": 1205,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En un municipio de gran población, el Pleno únicamente puede delegar:",
+      "opciones": [
+        "Cualquier competencia, a favor del Alcalde o de la Junta",
+        "Las competencias de los párrafos d), k), m) y ñ), a favor de las comisiones del Pleno",
+        "Las competencias de los párrafos c), e), f), j) y o), a favor de la Junta",
+        "Solo la de los párrafos d) y k), a favor del Alcalde"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 123.3 de la Ley 7/1985. En gran población el Pleno solo delega d), k), m) y ñ) y solo en comisiones."
+    },
+    {
+      "id": 1204,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En el régimen común, ¿cuál de las siguientes atribuciones NO puede delegar el Pleno?",
+      "opciones": [
+        "La declaración de lesividad de los actos del Ayuntamiento",
+        "El ejercicio de acciones judiciales en materias de competencia plenaria",
+        "La aprobación de la plantilla de personal y de la relación de puestos de trabajo",
+        "La aprobación de proyectos de obras y servicios de su competencia aún no previstos en los presupuestos"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 22.4 y 22.2.i de la Ley 7/1985. El Pleno no delega a), b), c), d), e), f), g), h), i), l), p) ni el 22.3."
+    },
+    {
+      "id": 1203,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En el régimen común, la atribución del Alcalde de aprobar el planeamiento de desarrollo, la gestión urbanística y los proyectos de urbanización:",
+      "opciones": [
+        "Solo puede delegarla en la Junta de Gobierno Local",
+        "Puede delegarla en el Pleno",
+        "No puede delegarla en ningún caso",
+        "Puede delegarla en cualquier concejal"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 21.3 y 21.1.j de la Ley 7/1985. La j) es la excepción dentro de la excepción: solo en la Junta."
+    },
+    {
+      "id": 1202,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_3",
+      "pregunta": "En el régimen común, ¿cuál de las siguientes atribuciones del Alcalde SÍ puede delegar?",
+      "opciones": [
+        "La jefatura superior de todo el personal",
+        "Adoptar personalmente las medidas en caso de catástrofe o grave riesgo",
+        "Dictar bandos",
+        "El otorgamiento de las licencias"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 21.3 y 21.1.q de la Ley 7/1985. No delega a), e), j), k), l), m), presidir, voto de calidad, crédito, jefatura superior, separación ni despido."
+    },
+    {
+      "id": 1201,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre la atribución residual:",
+      "opciones": [
+        "La tiene el Pleno en ambos regímenes",
+        "La tiene el Alcalde en ambos regímenes; el Pleno solo tiene las que expresamente le confieran las leyes y la Junta las demás que le correspondan según las disposiciones vigentes",
+        "La tiene el Alcalde en el régimen común y el Pleno en gran población",
+        "La tiene la Junta de Gobierno Local en gran población"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 21.1.s, 124.4.ñ, 22.2.q, 123.1.p y 127.1.n de la Ley 7/1985. Si la ley no lo atribuye a otro órgano, es del Alcalde."
+    },
+    {
+      "id": 1200,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 124",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "En un municipio de gran población, dirigir la política, el gobierno y la administración municipal corresponde a:",
+      "opciones": [
+        "El Pleno",
+        "El Alcalde, sin perjuicio de la acción colegiada de colaboración de la Junta de Gobierno Local",
+        "La Junta de Gobierno Local, bajo la presidencia del Alcalde",
+        "El Alcalde y el Pleno, conjuntamente"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 124.4.b de la Ley 7/1985. Dirige el Alcalde; la Junta colabora colegiadamente."
+    },
+    {
+      "id": 1199,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 124",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "En un municipio de gran población, establecer directrices generales de la acción de gobierno y asegurar su continuidad corresponde a:",
+      "opciones": [
+        "La Junta de Gobierno Local",
+        "El Alcalde",
+        "El Pleno",
+        "Los coordinadores generales"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 124.4.c de la Ley 7/1985. Directrices generales: Alcalde, y solo delegables en la Junta."
+    },
+    {
+      "id": 1198,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 124",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "En un municipio de gran población, establecer la organización y estructura de la Administración municipal ejecutiva corresponde a:",
+      "opciones": [
+        "El Alcalde, incluidos los niveles esenciales",
+        "El Pleno, en todos sus niveles",
+        "El Alcalde, sin perjuicio de los niveles esenciales que determina el Pleno",
+        "La Junta de Gobierno Local"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 124.4.k y 123.1.c de la Ley 7/1985. Niveles esenciales = Pleno; estructura ejecutiva = Alcalde."
+    },
+    {
+      "id": 1197,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "En un municipio de gran población, designar a los representantes municipales en los órganos colegiados de entes, fundaciones o sociedades participadas corresponde a:",
+      "opciones": [
+        "La Junta de Gobierno Local",
+        "Los Presidentes de Distrito",
+        "El Alcalde, por su máxima representación",
+        "El Pleno"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 127.1.m de la Ley 7/1985. Representantes en entes participados: Junta, no el Alcalde."
+    },
+    {
+      "id": 1196,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre las cuentas:",
+      "opciones": [
+        "En el régimen común rinde y aprueba las cuentas el Alcalde",
+        "En gran población aprueba la cuenta general la Junta de Gobierno Local",
+        "En ambos regímenes aprueba las cuentas la Comisión Especial de Cuentas",
+        "En el régimen común el Pleno aprueba las cuentas y en gran población aprueba la cuenta general del ejercicio"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 22.2.e y 123.1.h de la Ley 7/1985. Rendir cuentas no es aprobarlas: aprueba el Pleno."
+    },
+    {
+      "id": 1195,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "La determinación de los recursos propios de carácter tributario corresponde:",
+      "opciones": [
+        "A la Junta de Gobierno Local, por la gestión económica",
+        "Al Pleno en ambos regímenes",
+        "Al Alcalde en el régimen común",
+        "Al órgano de gestión tributaria en gran población"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 22.2.e y 123.1.g de la Ley 7/1985. Recursos tributarios propios: Pleno."
+    },
+    {
+      "id": 1194,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Los acuerdos relativos a la participación en organizaciones supramunicipales corresponden:",
+      "opciones": [
+        "Al Pleno en ambos regímenes",
+        "Al Alcalde, por representar al ayuntamiento",
+        "Al Pleno en el régimen común y al Alcalde en gran población",
+        "A la Junta de Gobierno Local en gran población"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 22.2.b y 123.1.f de la Ley 7/1985. Participación supramunicipal: Pleno, aunque represente el Alcalde."
+    },
+    {
+      "id": 1193,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre término municipal, capitalidad, nombre, bandera, enseña y escudo:",
+      "opciones": [
+        "Corresponde a la Junta de Gobierno Local en gran población",
+        "Corresponde al Alcalde en el régimen común",
+        "Corresponde al Pleno en el régimen común y al Alcalde en gran población",
+        "Corresponde al Pleno en ambos regímenes"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 22.2.b y 123.1.e de la Ley 7/1985. Municipio y símbolos: Pleno siempre."
+    },
+    {
+      "id": 1192,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "En el régimen común, aquellas atribuciones que deban corresponder al Pleno por exigir su aprobación una mayoría especial:",
+      "opciones": [
+        "Corresponden al Alcalde, por la atribución residual",
+        "Pueden delegarse en el Alcalde",
+        "Corresponden a la Junta de Gobierno Local",
+        "Corresponden al Pleno, y la aprobación de los expedientes de municipalización también es plenaria en ambos regímenes"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 22.2.p y 22.2.f y 123.1.k de la Ley 7/1985. Mayoría especial = Pleno letra p); municipalización no se mueve del Pleno."
+    },
+    {
+      "id": 1191,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre las formas de gestión de los servicios:",
+      "opciones": [
+        "Corresponde a la Junta de Gobierno Local en gran población",
+        "Corresponde al Alcalde en el régimen común y al Pleno en gran población",
+        "Corresponde al Alcalde en ambos regímenes",
+        "Corresponde al Pleno en ambos regímenes, y en gran población también crear organismos autónomos, entidades públicas empresariales y sociedades mercantiles"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 22.2.f y 123.1.k de la Ley 7/1985. Formas de gestión y municipalización: Pleno."
+    },
+    {
+      "id": 1190,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre delegaciones de otras Administraciones:",
+      "opciones": [
+        "En gran población acepta la Junta de Gobierno Local",
+        "En ambos casos acepta el Alcalde",
+        "En el régimen común acepta la Junta de Gobierno Local",
+        "En el régimen común el Pleno acepta la delegación de competencias y en gran población el Pleno transfiere funciones y acepta delegaciones o encomiendas, salvo imposición legal"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 22.2.g y 123.1.j de la Ley 7/1985. Aceptar delegaciones es plenaria; en gran población además transferir."
+    },
+    {
+      "id": 1189,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "El planteamiento de conflictos de competencia a otras entidades locales y demás Administraciones públicas corresponde:",
+      "opciones": [
+        "A la Junta de Gobierno Local en gran población",
+        "Al Pleno en ambos regímenes",
+        "Al Alcalde en ambos regímenes",
+        "Al Alcalde en el régimen común y al Pleno en gran población"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 22.2.h y 123.1.ñ de la Ley 7/1985. Conflictos de competencia: Pleno siempre."
+    },
+    {
+      "id": 1188,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "En un municipio de gran población, las facultades de revisión de oficio corresponden:",
+      "opciones": [
+        "Solo al Pleno, sobre los actos de todos los órganos",
+        "A cada órgano sobre sus propios actos, y al Pleno también sobre sus disposiciones de carácter general",
+        "Solo a la Junta de Gobierno Local",
+        "Al Alcalde, sobre los actos de la Junta"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 123.1.l y m, 124.4.m y 127.1.j y k de la Ley 7/1985. Cada órgano revisa y defiende lo suyo: Pleno l) y m), Alcalde m), Junta j) y k)."
+    },
+    {
+      "id": 1187,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "En caso de urgencia, el ejercicio de acciones judiciales en materias de competencia del Pleno corresponde:",
+      "opciones": [
+        "Al Alcalde en ambos regímenes, dando cuenta al Pleno en la primera sesión para su ratificación",
+        "Al secretario general del Pleno en gran población",
+        "Al Pleno, que debe reunirse en todo caso antes de actuar",
+        "A la Junta de Gobierno Local en gran población y al Alcalde en el régimen común"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 21.1.k y 124.4.l de la Ley 7/1985. Urgencia en materia plenaria: actúa el Alcalde y ratifica el Pleno."
+    },
+    {
+      "id": 1186,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre la gestión económica:",
+      "opciones": [
+        "En gran población la desarrolla el Pleno",
+        "En ambos regímenes la desarrolla el Pleno",
+        "En ambos regímenes la desarrolla el Alcalde",
+        "En el régimen común desarrolla la gestión económica el Alcalde de acuerdo con el presupuesto y en gran población la desarrolla la Junta de Gobierno Local"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 21.1.f y 127.1.g de la Ley 7/1985. Gestión económica: Alcalde → Junta. El Alcalde conserva autorizar gastos de su competencia."
+    },
+    {
+      "id": 1185,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "En un municipio de gran población, los reglamentos de naturaleza orgánica:",
+      "opciones": [
+        "Los aprueba el Pleno, y la Junta aprueba su proyecto salvo las normas reguladoras del Pleno y sus comisiones",
+        "Los aprueba la Junta de Gobierno Local",
+        "Los aprueban las comisiones del Pleno",
+        "Los aprueba el Alcalde por decreto"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 123.1.c y 127.1.a de la Ley 7/1985. Orgánicos = Pleno; la excepción del proyecto es la trampa fina."
+    },
+    {
+      "id": 1184,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre las ordenanzas en gran población:",
+      "opciones": [
+        "El Alcalde aprueba el proyecto y el Pleno la ordenanza",
+        "La Junta aprueba el proyecto y el Pleno aprueba la ordenanza",
+        "El Pleno aprueba el proyecto y la Junta la ordenanza",
+        "La Junta aprueba el proyecto y también la ordenanza"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 127.1.a y 123.1.d de la Ley 7/1985. Proponer no es aprobar: proyecto Junta, ordenanza Pleno."
+    },
+    {
+      "id": 1183,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "En un municipio de gran población, la aprobación de los proyectos de instrumentos de ordenación urbanística cuya aprobación definitiva o provisional corresponda al Pleno corresponde a:",
+      "opciones": [
+        "La Junta de Gobierno Local",
+        "El Pleno",
+        "La comisión de Urbanismo, en todo caso",
+        "El Alcalde"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 127.1.c de la Ley 7/1985. Proyecto de instrumento = Junta; aprobación que cierra la tramitación = Pleno."
+    },
+    {
+      "id": 1182,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "La aprobación inicial del planeamiento general corresponde:",
+      "opciones": [
+        "A la Junta de Gobierno Local en gran población",
+        "Al Alcalde en el régimen común y al Pleno en gran población",
+        "Al Pleno en ambos regímenes",
+        "Al Pleno en el régimen común y a la Junta en gran población"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 22.2.c y 123.1.i de la Ley 7/1985. Planeamiento general: siempre Pleno."
+    },
+    {
+      "id": 1181,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre el planeamiento de desarrollo del planeamiento general no atribuido expresamente al Pleno:",
+      "opciones": [
+        "En ambos regímenes lo aprueba el Pleno",
+        "En gran población lo aprueba el Alcalde por decreto",
+        "En ambos regímenes lo aprueba el Alcalde",
+        "En el régimen común lo aprueba el Alcalde y en gran población la Junta de Gobierno Local"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 21.1.j y 127.1.d de la Ley 7/1985. Planeamiento de desarrollo, gestión urbanística y proyectos de urbanización: Alcalde → Junta."
+    },
+    {
+      "id": 1180,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "En un municipio de gran población, el proyecto de presupuesto y la aprobación del presupuesto corresponden, respectivamente, a:",
+      "opciones": [
+        "El Pleno y la Junta de Gobierno Local",
+        "La Junta de Gobierno Local y el Pleno",
+        "El Alcalde y el Pleno",
+        "La Junta de Gobierno Local en ambos casos"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 127.1.b y 123.1.h de la Ley 7/1985. Proyecto Junta, aprobación Pleno: no lo inviertas."
+    },
+    {
+      "id": 1179,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "En el régimen común, ¿quién fija la cuantía de las retribuciones complementarias fijas y periódicas y quién distribuye las que no son fijas ni periódicas?",
+      "opciones": [
+        "Ambas corresponden al Alcalde",
+        "Ambas corresponden al Pleno",
+        "El Alcalde fija las fijas y periódicas y el Pleno distribuye las demás",
+        "El Pleno fija las fijas y periódicas y el Alcalde distribuye las no fijas ni periódicas"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 22.2.i y 21.1.g de la Ley 7/1985. Fijas y periódicas = Pleno; no fijas = Alcalde."
+    },
+    {
+      "id": 1178,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre el número y régimen del personal eventual:",
+      "opciones": [
+        "En ambos regímenes lo fija el Alcalde",
+        "En gran población lo fija el Pleno en la plantilla",
+        "En ambos regímenes lo fija el Pleno",
+        "En el régimen común lo fija el Pleno y en gran población la Junta de Gobierno Local"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 22.2.i y 127.1.h de la Ley 7/1985. Personal eventual: Pleno en común, Junta en gran población."
+    },
+    {
+      "id": 1177,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre la separación del servicio de los funcionarios:",
+      "opciones": [
+        "En gran población la acuerda el Alcalde por la jefatura de Policía",
+        "En el régimen común la acuerda el Alcalde y en gran población la Junta de Gobierno Local",
+        "En ambos regímenes la acuerda el Pleno",
+        "En ambos regímenes la acuerda el Alcalde"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 21.1.h y 127.1.h de la Ley 7/1985. Separación y despido laboral pasan a la Junta en gran población."
+    },
+    {
+      "id": 1176,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre las bases de las pruebas de selección del personal:",
+      "opciones": [
+        "En el régimen común las aprueba la Junta de Gobierno Local",
+        "En ambos regímenes las aprueba el Pleno",
+        "En el régimen común las aprueba el Alcalde y en gran población la Junta de Gobierno Local",
+        "En gran población las aprueba el Alcalde por su superior dirección del personal"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 21.1.g y 127.1.h de la Ley 7/1985. Bases de selección y provisión siguen a la oferta: Alcalde → Junta."
+    },
+    {
+      "id": 1175,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre la oferta de empleo público:",
+      "opciones": [
+        "En ambos regímenes la aprueba el Pleno",
+        "En gran población la aprueba el Pleno junto con la plantilla",
+        "En el régimen común la aprueba el Alcalde y en gran población la Junta de Gobierno Local",
+        "En ambos regímenes la aprueba el Alcalde"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 21.1.g y 127.1.h de la Ley 7/1985. Oferta de empleo: Alcalde → Junta."
+    },
+    {
+      "id": 1174,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "En un municipio de gran población, ¿qué órgano aprueba la plantilla de personal?",
+      "opciones": [
+        "La Junta de Gobierno Local",
+        "El Pleno",
+        "El órgano directivo de Personal",
+        "El Alcalde"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 123.1.h de la Ley 7/1985. Plantilla no se mueve: Pleno en ambos regímenes. La que cambia es la RPT."
+    },
+    {
+      "id": 1173,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre la relación de puestos de trabajo (RPT):",
+      "opciones": [
+        "En el régimen común la aprueba el Pleno y en gran población la Junta de Gobierno Local",
+        "En gran población la aprueba el Alcalde",
+        "En ambos regímenes la aprueba la Junta de Gobierno Local",
+        "En ambos regímenes la aprueba el Pleno"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 22.2.i y 127.1.h de la Ley 7/1985. RPT: Pleno en común, Junta en gran población."
+    },
+    {
+      "id": 1172,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_2",
+      "pregunta": "Señale la respuesta correcta sobre las licencias:",
+      "opciones": [
+        "En ambos regímenes las otorga el Alcalde",
+        "En el régimen común las otorga el Alcalde y en gran población las concede la Junta de Gobierno Local",
+        "En ambos regímenes las concede la Junta de Gobierno Local",
+        "En gran población las concede el Pleno"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 21.1.q y 127.1.e de la Ley 7/1985. La licencia cambia de manos: Alcalde → Junta."
+    },
+    {
+      "id": 1171,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, establecer el régimen retributivo de los miembros del Pleno, de su secretario general, del Alcalde, de los miembros de la Junta de Gobierno Local y de los órganos directivos corresponde a:",
+      "opciones": [
+        "La Junta de Gobierno Local",
+        "El Pleno",
+        "El Alcalde",
+        "El órgano de gestión presupuestaria"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 123.1.n de la Ley 7/1985. Retribuciones de cargos y directivos: Pleno; retribuciones del personal: Junta."
+    },
+    {
+      "id": 1170,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En el régimen común, desempeñar la jefatura superior de todo el personal y acordar su nombramiento y sanciones, incluida la separación del servicio, corresponde a:",
+      "opciones": [
+        "El Alcalde, dando cuenta al Pleno de la separación del servicio y del despido laboral en la primera sesión que celebre",
+        "El Pleno",
+        "La Junta de Gobierno Local",
+        "El Alcalde, sin dar cuenta a ningún órgano en ningún caso"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 21.1.h de la Ley 7/1985. Jefatura superior y sanciones: Alcalde, con cuenta al Pleno en los casos graves."
+    },
+    {
+      "id": 1169,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, el nombramiento y cese de los titulares de los órganos directivos corresponde a:",
+      "opciones": [
+        "El Pleno",
+        "La Junta de Gobierno Local",
+        "El Alcalde",
+        "El secretario general del Pleno"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 127.1.i de la Ley 7/1985. Titulares de órganos directivos: nombra y cesa la Junta."
+    },
+    {
+      "id": 1168,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 124",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, la superior dirección del personal al servicio de la Administración municipal corresponde a:",
+      "opciones": [
+        "La Junta de Gobierno Local",
+        "El coordinador general de Personal",
+        "El Pleno",
+        "El Alcalde"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 124.4.i de la Ley 7/1985. Superior dirección = Alcalde; gestión y decisiones de personal = Junta."
+    },
+    {
+      "id": 1167,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "De conformidad con el artículo 22 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, la votación sobre la moción de censura y la cuestión de confianza en el régimen común:",
+      "opciones": [
+        "Corresponde al Pleno y será secreta",
+        "Puede delegarse en el Alcalde",
+        "Corresponde a la Junta de Gobierno Local",
+        "Corresponde al Pleno y será pública, mediante llamamiento nominal en todo caso"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 22.3 de la Ley 7/1985. Pública y nominal; además no es delegable."
+    },
+    {
+      "id": 1166,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En el régimen común, sancionar las faltas de desobediencia a su autoridad o por infracción de las ordenanzas municipales, salvo atribución a otros órganos, corresponde a:",
+      "opciones": [
+        "El Alcalde",
+        "El jefe de la Policía Municipal",
+        "El Pleno",
+        "La Junta de Gobierno Local"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 21.1.n de la Ley 7/1985. En régimen común sanciona el Alcalde; en gran población, la Junta."
+    },
+    {
+      "id": 1165,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, ejercer la potestad sancionadora, salvo que por ley esté atribuida a otro órgano, corresponde a:",
+      "opciones": [
+        "La Junta de Gobierno Local",
+        "El Pleno",
+        "El Alcalde",
+        "El órgano de gestión tributaria"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 127.1.l de la Ley 7/1985. Sanciones en gran población: Junta."
+    },
+    {
+      "id": 1164,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, la votación de la moción de censura al Alcalde y de la cuestión de confianza corresponde a:",
+      "opciones": [
+        "El Pleno, en votación secreta",
+        "La Junta de Gobierno Local, en votación secreta",
+        "Las comisiones del Pleno, por delegación",
+        "El Pleno, en votación pública y mediante llamamiento nominal"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 123.1.b de la Ley 7/1985. Moción y confianza: Pleno, pública y nominal."
+    },
+    {
+      "id": 1163,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "De conformidad con el artículo 21 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, en el régimen común el nombramiento de los Tenientes de Alcalde corresponde a:",
+      "opciones": [
+        "El Alcalde",
+        "El Pleno",
+        "El grupo político mayoritario",
+        "La Junta de Gobierno Local"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 21.2 de la Ley 7/1985. Apartado 2 del art. 21: nombra el Alcalde."
+    },
+    {
+      "id": 1162,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 124",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, nombrar y cesar a los Tenientes de Alcalde y a los Presidentes de los Distritos corresponde a:",
+      "opciones": [
+        "Los propios distritos, por elección vecinal",
+        "La Junta de Gobierno Local",
+        "El Pleno",
+        "El Alcalde"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 124.4.e de la Ley 7/1985. Tenientes de Alcalde y Presidentes de Distrito: nombra y cesa el Alcalde."
+    },
+    {
+      "id": 1161,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En el régimen común, la aprobación de la plantilla de personal y de la relación de puestos de trabajo corresponde a:",
+      "opciones": [
+        "El Alcalde",
+        "El órgano de gestión de personal",
+        "La Junta de Gobierno Local",
+        "El Pleno"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 22.2.i de la Ley 7/1985. En régimen común plantilla y RPT son del Pleno; en gran población la RPT pasa a la Junta."
+    },
+    {
+      "id": 1160,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, la aprobación de los proyectos de ordenanzas y reglamentos, incluidos los orgánicos, corresponde a:",
+      "opciones": [
+        "El Alcalde, mediante decreto",
+        "La Junta de Gobierno Local, con excepción de las normas reguladoras del Pleno y sus comisiones",
+        "El secretario general del Pleno",
+        "El Pleno, sin excepción alguna"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 127.1.a de la Ley 7/1985. Proyecto = Junta, salvo normas del Pleno y sus comisiones."
+    },
+    {
+      "id": 1159,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, la aprobación y modificación de las ordenanzas y reglamentos municipales corresponde a:",
+      "opciones": [
+        "El Pleno",
+        "Las comisiones del Pleno, en todo caso",
+        "La Junta de Gobierno Local",
+        "El Alcalde"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 123.1.d de la Ley 7/1985. La Junta aprueba el proyecto; el Pleno aprueba la ordenanza."
+    },
+    {
+      "id": 1158,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En el régimen común, convocar y presidir las sesiones del Pleno y de la Junta de Gobierno Local y decidir los empates con voto de calidad corresponde a:",
+      "opciones": [
+        "El Alcalde",
+        "El Pleno, que elige presidente en cada sesión",
+        "El Teniente de Alcalde primero",
+        "El secretario de la Corporación"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 21.1.c de la Ley 7/1985. Convoca, preside y desempata el Alcalde."
+    },
+    {
+      "id": 1157,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 124",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, el Alcalde ostenta:",
+      "opciones": [
+        "Solo la representación en actos protocolarios",
+        "La máxima representación del municipio",
+        "La representación de la Junta de Gobierno Local, no del municipio",
+        "La representación del municipio, compartida con el Pleno"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 124.1 y 124.4.a de la Ley 7/1985. Máxima representación del municipio y representa al ayuntamiento."
+    },
+    {
+      "id": 1156,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "De conformidad con el artículo 22 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, la aprobación y modificación de los presupuestos en el régimen común corresponde a:",
+      "opciones": [
+        "El Alcalde",
+        "La Comisión Especial de Cuentas",
+        "El Pleno",
+        "La Junta de Gobierno Local"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 22.2.e de la Ley 7/1985. Presupuesto = Pleno; gestión económica según presupuesto = Alcalde."
+    },
+    {
+      "id": 1155,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, aprobar la relación de puestos de trabajo corresponde a:",
+      "opciones": [
+        "El Alcalde",
+        "La Junta de Gobierno Local",
+        "El Pleno",
+        "El secretario general del Pleno"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Art. 127.1.h de la Ley 7/1985. Ojo: plantilla = Pleno; RPT en gran población = Junta."
+    },
+    {
+      "id": 1154,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "De conformidad con el artículo 21 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, dirigir, inspeccionar e impulsar los servicios y obras municipales en el régimen común corresponde a:",
+      "opciones": [
+        "El Teniente de Alcalde primero, en todo caso",
+        "La Junta de Gobierno Local",
+        "El Alcalde, que también representa al ayuntamiento",
+        "El Pleno"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 21.1.d y 21.1.b de la Ley 7/1985. Servicios y obras: Alcalde letra d); representación, letra b)."
+    },
+    {
+      "id": 1153,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, el control y la fiscalización de los órganos de gobierno corresponde a:",
+      "opciones": [
+        "La Junta de Gobierno Local",
+        "El Alcalde",
+        "El Pleno",
+        "El Consejo Social de la ciudad"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 123.1.a de la Ley 7/1985. El Pleno de gran población controla y norma; no gestiona."
+    },
+    {
+      "id": 1152,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En el régimen común, el otorgamiento de las licencias, salvo que las leyes sectoriales lo atribuyan expresamente al Pleno o a la Junta de Gobierno Local, corresponde a:",
+      "opciones": [
+        "El Alcalde",
+        "La Junta de Gobierno Local",
+        "El Pleno",
+        "El secretario de la Corporación"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 21.1.q de la Ley 7/1985. Régimen común: licencias del Alcalde; gran población: de la Junta."
+    },
+    {
+      "id": 1151,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 124",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, la Jefatura de la Policía Municipal corresponde a:",
+      "opciones": [
+        "El Pleno",
+        "El coordinador general de Seguridad",
+        "La Junta de Gobierno Local",
+        "El Alcalde"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 124.4.j de la Ley 7/1985. Aunque la Junta gestiona, la Policía sigue siendo del Alcalde."
+    },
+    {
+      "id": 1150,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "De conformidad con el artículo 22 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, corresponde al Pleno en el régimen común:",
+      "opciones": [
+        "El control y la fiscalización de los órganos de gobierno",
+        "Ordenar la publicación y ejecución de los acuerdos",
+        "Nombrar a los Tenientes de Alcalde",
+        "Dirigir, inspeccionar e impulsar los servicios y obras municipales"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 22.2.a de la Ley 7/1985. Control y fiscalización: letra a) del Pleno."
+    },
+    {
+      "id": 1149,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, la aprobación del proyecto de presupuesto corresponde a:",
+      "opciones": [
+        "La Comisión Especial de Cuentas",
+        "El Alcalde",
+        "La Junta de Gobierno Local",
+        "El Pleno"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Art. 127.1.b de la Ley 7/1985. Proyecto = Junta; aprobación definitiva = Pleno."
+    },
+    {
+      "id": 1148,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En el régimen común, la jefatura de la Policía Municipal corresponde a:",
+      "opciones": [
+        "El Alcalde",
+        "El concejal de Seguridad, por atribución legal directa",
+        "El Pleno",
+        "La Junta de Gobierno Local"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 21.1.i de la Ley 7/1985. Jefatura de Policía: Alcalde en ambos regímenes."
+    },
+    {
+      "id": 1147,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, la aprobación de los presupuestos y de la plantilla de personal corresponde a:",
+      "opciones": [
+        "El Pleno",
+        "Los órganos directivos",
+        "La Junta de Gobierno Local",
+        "El Alcalde"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 123.1.h de la Ley 7/1985. Presupuesto y plantilla aprueba el Pleno; la Junta solo el proyecto de presupuesto."
+    },
+    {
+      "id": 1146,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "De conformidad con el artículo 21 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, en el régimen común el Alcalde puede:",
+      "opciones": [
+        "Dictar bandos",
+        "Aprobar ordenanzas",
+        "Fijar la cuantía de las retribuciones complementarias fijas y periódicas",
+        "Aprobar el presupuesto"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Art. 21.1.e de la Ley 7/1985. Bandos sí; ordenanzas y presupuesto son del Pleno."
+    },
+    {
+      "id": 1145,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 127",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, la concesión de cualquier tipo de licencia, salvo que la legislación sectorial la atribuya expresamente a otro órgano, corresponde a:",
+      "opciones": [
+        "El Alcalde",
+        "Los Presidentes de Distrito",
+        "El Pleno",
+        "La Junta de Gobierno Local"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 127.1.e de la Ley 7/1985. En gran población las licencias pasan a la Junta."
+    },
+    {
+      "id": 1144,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 124",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "En un municipio de gran población, ¿qué órgano dicta bandos, decretos e instrucciones?",
+      "opciones": [
+        "La Junta de Gobierno Local",
+        "El Pleno",
+        "El secretario general del Pleno",
+        "El Alcalde"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 124.4.g de la Ley 7/1985. Bandos, decretos e instrucciones: Alcalde, letra g)."
+    },
+    {
+      "id": 1143,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 22",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "De conformidad con el artículo 22 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, corresponde al Pleno en el régimen común:",
+      "opciones": [
+        "Otorgar las licencias, como regla general",
+        "Ejercer la jefatura de la Policía Municipal",
+        "Dictar bandos",
+        "La aprobación del reglamento orgánico y de las ordenanzas"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 22.2.d de la Ley 7/1985. Normas = Pleno; el Alcalde solo dicta bandos."
+    },
+    {
+      "id": 1142,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21",
+      "modalidad": "atribuciones_nivel_1",
+      "pregunta": "De conformidad con el artículo 21 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, corresponde al Alcalde en el régimen común:",
+      "opciones": [
+        "Controlar y fiscalizar a los órganos de gobierno",
+        "Aprobar el reglamento orgánico y las ordenanzas",
+        "Aprobar la plantilla de personal y la relación de puestos de trabajo",
+        "Dirigir el gobierno y la administración municipal"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Art. 21.1.a de la Ley 7/1985. Dirigir el gobierno y la administración es la atribución a) del Alcalde."
+    },
     {
       "id": 1141,
       "tema_id": 12,

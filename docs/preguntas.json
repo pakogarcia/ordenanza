@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-27 19:13 UTC",
-  "total_preguntas": 1139,
+  "actualizado_utc": "2026-12-28 07:50 UTC",
+  "total_preguntas": 1146,
   "temas": [
     {
       "tema_id": 1,
@@ -12,7 +12,7 @@
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 198
+      "total": 199
     },
     {
       "tema_id": 3,
@@ -22,7 +22,7 @@
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 107
+      "total": 108
     },
     {
       "tema_id": 5,
@@ -62,20 +62,132 @@
     {
       "tema_id": 12,
       "nombre": "Tema 12 · Máquinas de Reprografía y Papel",
-      "total": 113
+      "total": 115
     },
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 15
+      "total": 17
     },
     {
       "tema_id": 14,
       "nombre": "Tema 14 · Manipulación Manual de Cargas",
-      "total": 9
+      "total": 10
     }
   ],
   "preguntas": [
+    {
+      "id": 1250,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 62",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 62 del TREBEP, ¿cuál es el último requisito sucesivo para adquirir la condición de funcionario de carrera?",
+      "opciones": [
+        "La toma de posesión dentro del plazo.",
+        "El acto de acatamiento de la Constitución.",
+        "El nombramiento por el órgano competente.",
+        "La superación del proceso selectivo."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "La condición de funcionario de carrera se adquiere cumpliendo requisitos sucesivos, siendo el último la toma de posesión (art. 62 del TREBEP)."
+    },
+    {
+      "id": 1249,
+      "tema_id": 12,
+      "tema": "Tema 12 · Máquinas de Reprografía y Papel",
+      "articulo": "Fragmento 12",
+      "modalidad": "repaso",
+      "pregunta": "Según el Temario de Porteros/as del Ayuntamiento de Córdoba (Tema sobre funcionamiento de máquinas), ante el parpadeo o destello del indicador de suministro de papel, la actuación correcta es:",
+      "opciones": [
+        "Abrir la cubierta delantera y agitar el cartucho de tóner.",
+        "Abrir el cuerpo principal de la máquina para retirar el fusor.",
+        "Apagar el interruptor general y esperar al servicio técnico.",
+        "Introducir papel o colocarlo correctamente en la bandeja."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al Temario de Porteros/as del Ayto. de Córdoba (Tema sobre máquinas), el parpadeo del indicador de papel indica que falta o está mal colocado."
+    },
+    {
+      "id": 1248,
+      "tema_id": 12,
+      "tema": "Tema 12 · Máquinas de Reprografía y Papel",
+      "articulo": "Fragmento 32",
+      "modalidad": "repaso",
+      "pregunta": "Según el manual de manejo de máquinas de oficina, ¿cuál es la velocidad de funcionamiento habitual que presentan las máquinas destructoras de papel?",
+      "opciones": [
+        "Entre 6 y 15 metros por minuto",
+        "Entre 2 y 5 metros por minuto",
+        "Entre 20 y 50 metros por minuto",
+        "Entre 60 y 100 metros por minuto"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el manual de la materia, las destructoras de oficina funcionan a velocidades que oscilan entre 6 y 15 metros por minuto."
+    },
+    {
+      "id": 1247,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 17)",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Artículo 4 (parte 17) de Tema13 - Emergencias Ayto Cordoba, ante una amenaza de bomba, ¿quién debe tomar la decisión de la alternativa de actuación?",
+      "opciones": [
+        "El personal de seguridad privada.",
+        "Cualquier empleado municipal.",
+        "El Ordenanza de mayor antigüedad.",
+        "El Jefe o Jefa de Emergencias."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al Artículo 4 (parte 17) de Tema13 - Emergencias Ayto Cordoba, la decisión debe ser tomada por el Jefe/a de Emergencias."
+    },
+    {
+      "id": 1246,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123 (parte 3)",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 123 (parte 3) de la Ley 7/1985 de Bases del Régimen Local (LBRL), señale la afirmación INCORRECTA sobre la delegación de competencias del Pleno:",
+      "opciones": [
+        "El Pleno puede delegar todas sus competencias sin excepción en el Alcalde.",
+        "Las competencias delegables del Pleno están tasadas expresamente por la ley.",
+        "Las delegaciones del Pleno se realizan a favor de las comisiones del apartado 4.",
+        "Únicamente pueden delegarse determinadas competencias del Pleno a favor de las comisiones."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 123.3 de la Ley 7/1985 (LBRL), el Pleno solo puede delegar ciertas competencias a favor de las comisiones, no todas sin excepción."
+    },
+    {
+      "id": 1245,
+      "tema_id": 14,
+      "tema": "Tema 14 · Manipulación Manual de Cargas",
+      "articulo": "Artículo 6 (parte 5)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 6 (parte 5) de Tema 14 Cargas, ¿cómo se debe realizar el levantamiento de una carga para evitar lesiones en la espalda?",
+      "opciones": [
+        "Realizando el esfuerzo principal con la columna vertebral.",
+        "Extendiendo las piernas con la espalda derecha y sin tirones.",
+        "Girando el tronco bruscamente hacia los lados.",
+        "Doblando la cintura rápidamente para ganar impulso."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 6 (parte 5) de Tema 14 Cargas, el levantamiento debe ser suave, extendiendo las piernas y manteniendo la espalda derecha."
+    },
+    {
+      "id": 1244,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 5 (parte 5)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 5 (parte 5) de Tema13 - Emergencias Ayto Cordoba, ante una situación de primeros auxilios, ¿cuál de las siguientes pautas básicas se debe recordar siempre?",
+      "opciones": [
+        "Dejar solo al accidentado para buscar ayuda.",
+        "No dejar nunca solo al accidentado o accidentada.",
+        "Precipitarse a actuar sin observar la situación.",
+        "Evitar conservar la calma para agilizar la acción."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 5 (parte 5) de Tema13 - Emergencias Ayto Cordoba, nunca se debe dejar solo al accidentado y se debe conservar la calma."
+    },
     {
       "id": 1243,
       "tema_id": 13,

@@ -59,7 +59,7 @@ def _norma_esperada_de_referencia(referencia: str) -> str | None:
     ref_low = referencia.lower()
     if "constitucion" in ref_low or "constitución" in ref_low:
         return "constitucion"
-    if "7 - 1985" in ref_low or "7-1985" in ref_low or "7/1985" in ref_low:
+    if re.search(r"(?<!\d)7\s*[-/]\s*1985(?!\d)", ref_low):
         return "ley_7_1985"
     if "2568" in ref_low:
         return "rd_2568"
@@ -67,17 +67,17 @@ def _norma_esperada_de_referencia(referencia: str) -> str | None:
         return "trebep"
     if "convenio" in ref_low:
         return "convenio"
-    if "3 - 2007" in ref_low or "3-2007" in ref_low or "3/2007" in ref_low:
-        return "lo_3_2007"
-    if "12 - 2007" in ref_low or "12-2007" in ref_low or "12/2007" in ref_low:
-        return "ley_12_2007"
-    if "1 - 2004" in ref_low or "1-2004" in ref_low or "1/2004" in ref_low:
-        return "lo_1_2004"
-    if "13 - 2007" in ref_low or "13-2007" in ref_low or "13/2007" in ref_low:
+    if re.search(r"(?<!\d)13\s*[-/]\s*2007(?!\d)", ref_low):
         return "ley_13_2007"
-    if "31-1995" in ref_low or "31 - 1995" in ref_low or "31/1995" in ref_low:
+    if re.search(r"(?<!\d)12\s*[-/]\s*2007(?!\d)", ref_low):
+        return "ley_12_2007"
+    if re.search(r"(?<!\d)3\s*[-/]\s*2007(?!\d)", ref_low):
+        return "lo_3_2007"
+    if re.search(r"(?<!\d)1\s*[-/]\s*2004(?!\d)", ref_low):
+        return "lo_1_2004"
+    if re.search(r"(?<!\d)31\s*[-/]\s*1995(?!\d)", ref_low):
         return "ley_31_1995"
-    if "máquinas" in ref_low or "papel" in ref_low:
+    if "máquinas" in ref_low or "maquinas" in ref_low or "papel" in ref_low:
         return "maquinas_papel"
     if "cargas" in ref_low:
         return "cargas"
@@ -460,9 +460,9 @@ def formatear_contexto_normativo(referencia: str) -> str:
     tema = extraer_tema_de_referencia(referencia)
     articulo = referencia.split(" | ", 1)[1].strip() if " | " in referencia else referencia
     t_low = tema.lower()
-    if "constitucion" in t_low:
+    if "constitucion" in t_low or "constitución" in t_low:
         norma = "la Constitución Española"
-    elif "7 - 1985" in t_low or "7-1985" in t_low:
+    elif re.search(r"(?<!\d)7\s*[-/]\s*1985(?!\d)", t_low):
         norma = "la Ley 7/1985 de Bases del Régimen Local (LBRL)"
     elif "2568" in t_low:
         norma = "el RD 2568/1986 (ROF)"
@@ -470,12 +470,20 @@ def formatear_contexto_normativo(referencia: str) -> str:
         norma = "el TREBEP (Estatuto Básico del Empleado Público)"
     elif "convenio" in t_low:
         norma = "el Convenio Colectivo del Ayuntamiento de Córdoba"
-    elif "3 - 2007" in t_low or "3-2007" in t_low:
-        norma = "la Ley Orgánica 3/2007 de Igualdad"
-    elif "12 - 2007" in t_low or "12-2007" in t_low:
+    elif re.search(r"(?<!\d)13\s*[-/]\s*2007(?!\d)", t_low):
+        norma = "la Ley 13/2007 de Protección contra la Violencia de Género en Andalucía"
+    elif re.search(r"(?<!\d)12\s*[-/]\s*2007(?!\d)", t_low):
         norma = "la Ley 12/2007 de Igualdad de Andalucía"
-    elif "1 - 2004" in t_low or "1-2004" in t_low:
+    elif re.search(r"(?<!\d)3\s*[-/]\s*2007(?!\d)", t_low):
+        norma = "la Ley Orgánica 3/2007 de Igualdad"
+    elif re.search(r"(?<!\d)1\s*[-/]\s*2004(?!\d)", t_low):
         norma = "la Ley Orgánica 1/2004 contra la Violencia de Género"
+    elif re.search(r"(?<!\d)31\s*[-/]\s*1995(?!\d)", t_low):
+        norma = "la Ley 31/1995 de Prevención de Riesgos Laborales (LPRL)"
+    elif "cargas" in t_low:
+        norma = "el RD 487/1997 sobre Manipulación Manual de Cargas"
+    elif "emergencias" in t_low:
+        norma = "el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba"
     else:
         norma = tema
     return f"{articulo} de {norma}"
@@ -1402,12 +1410,13 @@ def validar_pregunta_post_generacion(test: PreguntaTest, referencia: str) -> lis
 
     norma_esperada = _norma_esperada_de_referencia(referencia)
     texto_enunciado = test.pregunta
-    normas_enunciado = detectar_normas_en_texto(texto_enunciado)
-    if norma_esperada and normas_enunciado:
-        ajenas = normas_enunciado - {norma_esperada}
-        if ajenas and norma_esperada not in normas_enunciado:
+    texto_completo = f"{test.pregunta} {test.explicacion}"
+    normas_citadas = detectar_normas_en_texto(texto_completo)
+    if norma_esperada and normas_citadas:
+        ajenas = normas_citadas - {norma_esperada}
+        if ajenas and norma_esperada not in normas_citadas:
             errores.append(
-                f"- Norma citada en enunciado ({', '.join(sorted(ajenas))}) difiere de la referencia '{referencia}' ({norma_esperada})."
+                f"- Norma citada ({', '.join(sorted(ajenas))}) difiere de la referencia '{referencia}' ({norma_esperada})."
             )
 
     m_ref_art = re.search(r"art[íi]culo\s+(\d+(?:\s+(?:bis|ter|quater))?)", referencia, re.IGNORECASE)

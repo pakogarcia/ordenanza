@@ -1,13 +1,13 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-28 07:50 UTC",
+  "actualizado_utc": "2026-12-28 11:36 UTC",
   "total_preguntas": 1146,
   "temas": [
     {
       "tema_id": 1,
       "nombre": "Tema 1 · Constitución Española",
-      "total": 301
+      "total": 300
     },
     {
       "tema_id": 2,
@@ -32,7 +32,7 @@
     {
       "tema_id": 6,
       "nombre": "Tema 6 · LO 3/2007 de Igualdad",
-      "total": 111
+      "total": 110
     },
     {
       "tema_id": 7,
@@ -42,12 +42,12 @@
     {
       "tema_id": 8,
       "nombre": "Tema 8 · LO 1/2004 Violencia de Género",
-      "total": 55
+      "total": 56
     },
     {
       "tema_id": 9,
       "nombre": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
-      "total": 38
+      "total": 39
     },
     {
       "tema_id": 10,
@@ -210,7 +210,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 8 (parte 2)",
       "modalidad": "negativa",
-      "pregunta": "Según el Artículo 8 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre los objetivos de las campañas de prevención de la violencia de género:",
+      "pregunta": "Según el Artículo 8 de la Ley 13/2007 de Violencia de Género en Andalucía, señale la afirmación INCORRECTA sobre los objetivos de las campañas de prevención de la violencia de género:",
       "opciones": [
         "Deben incorporar a las mujeres con discapacidad y su especial incidencia.",
         "Deben poner el foco exclusivamente en las víctimas sin mencionar al maltratador.",
@@ -218,7 +218,7 @@
         "Deben tener como público objetivo principal a las personas jóvenes."
       ],
       "indice_correcta": 1,
-      "explicacion": "El art. 8 de la LO 3/2007 exige que las campañas pongan el foco en el maltratador, no exclusivamente en las víctimas."
+      "explicacion": "El art. 8 de la Ley 13/2007 exige que las campañas pongan el foco en el maltratador, no exclusivamente en las víctimas."
     },
     {
       "id": 1241,
@@ -2066,7 +2066,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 53",
       "modalidad": "repaso",
-      "pregunta": "Según el artículo 53 de la Ley Orgánica 3/2007 de Igualdad, las ausencias o faltas de puntualidad al trabajo por violencia de género tendrán la consideración de:",
+      "pregunta": "Según el artículo 53 de la Ley 13/2007 de Violencia de Género en Andalucía, las ausencias o faltas de puntualidad al trabajo por violencia de género tendrán la consideración de:",
       "opciones": [
         "Permisos retribuidos de carácter extraordinario.",
         "Injustificadas y sujetas a sanción disciplinaria.",
@@ -2074,7 +2074,7 @@
         "Justificadas, previa comunicación a la empresa."
       ],
       "indice_correcta": 3,
-      "explicacion": "Conforme al artículo 53 de la Ley Orgánica 3/2007 de Igualdad, se consideran justificadas comunicándolo a la empresa."
+      "explicacion": "Conforme al artículo 53 de la Ley 13/2007 de Violencia de Género en Andalucía, se consideran justificadas comunicándolo a la empresa."
     },
     {
       "id": 1123,
@@ -2210,7 +2210,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 40",
       "modalidad": "repaso",
-      "pregunta": "Según el artículo 40 de la Ley Orgánica 3/2007 de Igualdad, ¿qué requisito debe cumplir el personal que asiste a víctimas de violencia de género?",
+      "pregunta": "Según el artículo 40 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿qué requisito debe cumplir el personal que asiste a víctimas de violencia de género?",
       "opciones": [
         "Tener una antigüedad mínima de dos años en la Administración.",
         "Haber superado un curso superior de igualdad de género.",
@@ -2218,7 +2218,7 @@
         "No estar condenado ni incurso en causas por violencia de género."
       ],
       "indice_correcta": 3,
-      "explicacion": "Según el art. 40 de la Ley Orgánica 3/2007, el personal de asistencia no debe estar condenado ni incurso en causas de violencia de género."
+      "explicacion": "Según el art. 40 de la Ley 13/2007, el personal de asistencia no debe estar condenado ni incurso en causas de violencia de género."
     },
     {
       "id": 1114,
@@ -2226,7 +2226,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 29 bis",
       "modalidad": "repaso",
-      "pregunta": "Según el artículo 29 bis de la Ley Orgánica 3/2007 de Igualdad, ¿qué tipo de atención facilitará la Administración de la Junta de Andalucía a las menores de edad víctimas de violencia de género?",
+      "pregunta": "Según el artículo 29 bis de la Ley 13/2007 de Violencia de Género en Andalucía, ¿qué tipo de atención facilitará la Administración de la Junta de Andalucía a las menores de edad víctimas de violencia de género?",
       "opciones": [
         "Asesoramiento jurídico gratuito en vía judicial.",
         "Ayuda económica directa a la unidad familiar.",
@@ -2234,7 +2234,7 @@
         "Atención psicológica especializada."
       ],
       "indice_correcta": 3,
-      "explicacion": "Conforme al artículo 29 bis de la Ley Orgánica 3/2007 de Igualdad, la Administración facilitará atención psicológica especializada a las menores que hayan sufrido violencia de género."
+      "explicacion": "Conforme al artículo 29 bis de la Ley 13/2007 de Violencia de Género en Andalucía, la Administración facilitará atención psicológica especializada a las menores que hayan sufrido violencia de género."
     },
     {
       "id": 1113,
@@ -2274,7 +2274,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 43",
       "modalidad": "directa",
-      "pregunta": "Según el artículo 43 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe ser la atención integral y especializada que se garantiza a las víctimas?",
+      "pregunta": "Según el artículo 43 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿cómo debe ser la atención integral y especializada que se garantiza a las víctimas?",
       "opciones": [
         "Exclusivamente sanitaria y económica.",
         "Especializada, multidisciplinar y accesible.",
@@ -2282,7 +2282,7 @@
         "Unilateral y de carácter asistencial."
       ],
       "indice_correcta": 1,
-      "explicacion": "Según el artículo 43 de la Ley Orgánica 3/2007 de Igualdad, la atención a las víctimas debe ser especializada, multidisciplinar y accesible."
+      "explicacion": "Según el artículo 43 de la Ley 13/2007 de Violencia de Género en Andalucía, la atención a las víctimas debe ser especializada, multidisciplinar y accesible."
     },
     {
       "id": 1109,
@@ -2626,7 +2626,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 58",
       "modalidad": "repaso",
-      "pregunta": "Según el artículo 58 de la Ley Orgánica 3/2007, ¿cuál es el objeto de la Comisión institucional de Andalucía contra la violencia de género?",
+      "pregunta": "Según el artículo 58 de la Ley 13/2007, ¿cuál es el objeto de la Comisión institucional de Andalucía contra la violencia de género?",
       "opciones": [
         "Gestionar exclusivamente los recursos económicos de las asociaciones de mujeres.",
         "Otorgar subvenciones directas a los Ayuntamientos andaluces en materia de igualdad.",
@@ -2634,7 +2634,7 @@
         "Juzgar y sancionar los delitos relacionados con la violencia de género en Andalucía."
       ],
       "indice_correcta": 2,
-      "explicacion": "Conforme al artículo 58 de la Ley Orgánica 3/2007, la Comisión tiene por objeto coordinar, impulsar y evaluar las acciones contra la violencia de género en Andalucía."
+      "explicacion": "Conforme al artículo 58 de la Ley 13/2007, la Comisión tiene por objeto coordinar, impulsar y evaluar las acciones contra la violencia de género en Andalucía."
     },
     {
       "id": 1085,
@@ -3010,7 +3010,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 53",
       "modalidad": "caso_practico",
-      "pregunta": "[Caso práctico] Según el artículo 53 de la Ley Orgánica 3/2007 de Igualdad, si una trabajadora municipal víctima de violencia de género llega tarde al puesto, sus faltas se consideran:",
+      "pregunta": "[Caso práctico] Según el artículo 53 de la Ley 13/2007 de Violencia de Género en Andalucía, si una trabajadora municipal víctima de violencia de género llega tarde al puesto, sus faltas se consideran:",
       "opciones": [
         "Injustificadas si no aporta parte médico.",
         "Justificadas, comunicándolo a la mayor brevedad.",
@@ -3018,7 +3018,7 @@
         "Permisos retribuidos de carácter especial."
       ],
       "indice_correcta": 1,
-      "explicacion": "Conforme al artículo 53 de la Ley Orgánica 3/2007 de Igualdad, las ausencias o faltas de puntualidad se consideran justificadas."
+      "explicacion": "Conforme al artículo 53 de la Ley 13/2007 de Violencia de Género en Andalucía, las ausencias o faltas de puntualidad se consideran justificadas."
     },
     {
       "id": 1060,
@@ -3058,7 +3058,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 29 bis",
       "modalidad": "directa",
-      "pregunta": "Según el artículo 29 bis de la Ley Orgánica 3/2007 de Igualdad, ¿qué Administración garantizará la protección social ante la violencia de género en la infancia?",
+      "pregunta": "Según el artículo 29 bis de la Ley 13/2007 de Violencia de Género en Andalucía, ¿qué Administración garantizará la protección social ante la violencia de género en la infancia?",
       "opciones": [
         "La Administración General del Estado",
         "El Ayuntamiento del municipio de residencia",
@@ -3066,7 +3066,7 @@
         "La Diputación Provincial correspondiente"
       ],
       "indice_correcta": 2,
-      "explicacion": "Según el art. 29 bis de la Ley Orgánica 3/2007, la Administración de la Junta de Andalucía garantiza dicha protección social."
+      "explicacion": "Según el art. 29 bis de la Ley 13/2007, la Administración de la Junta de Andalucía garantiza dicha protección social."
     },
     {
       "id": 1057,
@@ -3186,7 +3186,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 46",
       "modalidad": "repaso",
-      "pregunta": "Según el artículo 46 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se garantiza el acceso a las ayudas económicas para las mujeres víctimas de violencia de género?",
+      "pregunta": "Según el artículo 46 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿cómo se garantiza el acceso a las ayudas económicas para las mujeres víctimas de violencia de género?",
       "opciones": [
         "Mediante aportaciones voluntarias de entidades privadas colaboradoras.",
         "Mediante subvenciones discrecionales a juicio de cada administración.",
@@ -3194,7 +3194,7 @@
         "A través de un fondo especial sufragado exclusivamente por donaciones."
       ],
       "indice_correcta": 2,
-      "explicacion": "Según el artículo 46 de la Ley Orgánica 3/2007 de Igualdad, las dotaciones presupuestarias deben recoger previsiones suficientes para mujeres sin recursos."
+      "explicacion": "Según el artículo 46 de la Ley 13/2007 de Violencia de Género en Andalucía, las dotaciones presupuestarias deben recoger previsiones suficientes para mujeres sin recursos."
     },
     {
       "id": 1048,
@@ -3826,7 +3826,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 7",
       "modalidad": "repaso",
-      "pregunta": "Según el artículo 7 de la Ley Orgánica 3/2007 de Igualdad, ¿qué debe desarrollar la Consejería competente en materia de violencia de género?",
+      "pregunta": "Según el artículo 7 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿qué debe desarrollar la Consejería competente en materia de violencia de género?",
       "opciones": [
         "Tribunales especiales y específicos dedicados a enjuiciar exclusivamente estos delitos.",
         "Instrumentos específicos para supervisar, observar y evaluar la efectividad de las medidas.",
@@ -3834,7 +3834,7 @@
         "Un registro público general con todas las denuncias presentadas en la comunidad autónoma."
       ],
       "indice_correcta": 1,
-      "explicacion": "Conforme al artículo 7 de la Ley Orgánica 3/2007 de Igualdad, la Consejería competente desarrollará instrumentos para supervisar, observar y evaluar las medidas contra la violencia de género."
+      "explicacion": "Conforme al artículo 7 de la Ley 13/2007 de Violencia de Género en Andalucía, la Consejería competente desarrollará instrumentos para supervisar, observar y evaluar las medidas contra la violencia de género."
     },
     {
       "id": 1005,
@@ -3874,7 +3874,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 58",
       "modalidad": "negativa",
-      "pregunta": "Según el Artículo 58 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre la comisión institucional contra la violencia de género:",
+      "pregunta": "Según el Artículo 58 de la Ley 13/2007 de Violencia de Género en Andalucía, señale la afirmación INCORRECTA sobre la comisión institucional contra la violencia de género:",
       "opciones": [
         "Tiene el objeto de coordinar, impulsar y evaluar acciones contra la violencia de género.",
         "Estará compuesta únicamente por miembros de las asociaciones de mujeres de Andalucía.",
@@ -3882,7 +3882,7 @@
         "Su funcionamiento se desarrollará reglamentariamente."
       ],
       "indice_correcta": 1,
-      "explicacion": "Según el artículo 58 de la Ley Orgánica 3/2007 de Igualdad, la comisión incluye a consejerías, entidades locales y asociaciones de mujeres, no solo a estas últimas."
+      "explicacion": "Según el artículo 58 de la Ley 13/2007 de Violencia de Género en Andalucía, la comisión incluye a consejerías, entidades locales y asociaciones de mujeres, no solo a estas últimas."
     },
     {
       "id": 1002,
@@ -3906,7 +3906,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 40",
       "modalidad": "directa",
-      "pregunta": "Según el artículo 40 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe velar la Administración ante el personal que atiende a víctimas de violencia de género?",
+      "pregunta": "Según el artículo 40 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿cómo debe velar la Administración ante el personal que atiende a víctimas de violencia de género?",
       "opciones": [
         "Que tengan titulación universitaria específica en psicología clínica.",
         "Que no estén condenados ni incursos en causas de violencia de género.",
@@ -3914,7 +3914,7 @@
         "Que cuenten con una antigüedad mínima de cinco años en el cargo."
       ],
       "indice_correcta": 1,
-      "explicacion": "Conforme al art. 40 de la Ley Orgánica 3/2007, el personal de asistencia no debe estar condenado ni incurso en causas relativas a violencia de género."
+      "explicacion": "Conforme al art. 40 de la Ley 13/2007, el personal de asistencia no debe estar condenado ni incurso en causas relativas a violencia de género."
     },
     {
       "id": 1000,
@@ -4034,7 +4034,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 43",
       "modalidad": "negativa",
-      "pregunta": "Según el Artículo 43 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre las características de la atención integral y multidisciplinar a las víctimas de violencia de género:",
+      "pregunta": "Según el Artículo 43 de la Ley 13/2007 de Violencia de Género en Andalucía, señale la afirmación INCORRECTA sobre las características de la atención integral y multidisciplinar a las víctimas de violencia de género:",
       "opciones": [
         "La atención debe incluir apoyo a la inserción laboral.",
         "La atención debe incluir obligatoriamente formación académica.",
@@ -4042,7 +4042,7 @@
         "La atención debe incluir apoyo a hijas e hijos menores."
       ],
       "indice_correcta": 1,
-      "explicacion": "El Artículo 43 de la Ley Orgánica 3/2007 de Igualdad no menciona la formación académica como parte de la atención multidisciplinar, sino la información, atención social, psicológica y laboral."
+      "explicacion": "El Artículo 43 de la Ley 13/2007 de Violencia de Género en Andalucía no menciona la formación académica como parte de la atención multidisciplinar, sino la información, atención social, psicológica y laboral."
     },
     {
       "id": 990,
@@ -4066,7 +4066,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 46",
       "modalidad": "directa",
-      "pregunta": "Según el artículo 46 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo garantizará la Administración de la Junta de Andalucía el acceso a las ayudas a mujeres víctimas de violencia de género?",
+      "pregunta": "Según el artículo 46 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿cómo garantizará la Administración de la Junta de Andalucía el acceso a las ayudas a mujeres víctimas de violencia de género?",
       "opciones": [
         "Previéndolas presupuestariamente para mujeres sin recursos",
         "A través de subvenciones que gestionan las empresas privadas",
@@ -4074,7 +4074,7 @@
         "Mediante ayudas discrecionales que concede el Pleno"
       ],
       "indice_correcta": 0,
-      "explicacion": "Conforme al art. 46 de la Ley Orgánica 3/2007 de Igualdad, las ayudas se preverán presupuestariamente para mujeres sin recursos."
+      "explicacion": "Conforme al art. 46 de la Ley 13/2007 de Violencia de Género en Andalucía, las ayudas se preverán presupuestariamente para mujeres sin recursos."
     },
     {
       "id": 988,
@@ -7474,7 +7474,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 18",
       "modalidad": "caso_practico",
-      "pregunta": "[Caso práctico] Según el art. 18 de la Ley Orgánica 3/2007 de Igualdad, ¿qué organismo adoptará medidas para que los medios audiovisuales traten la violencia de género?",
+      "pregunta": "[Caso práctico] Según el art. 18 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿qué organismo adoptará medidas para que los medios audiovisuales traten la violencia de género?",
       "opciones": [
         "El Consejo Audiovisual de Andalucía.",
         "La Junta de Andalucía directamente.",
@@ -7482,7 +7482,7 @@
         "El Defensor del Pueblo Andaluz."
       ],
       "indice_correcta": 0,
-      "explicacion": "Conforme al art. 18 de la Ley Orgánica 3/2007, es el Consejo Audiovisual de Andalucía quien adopta dichas medidas."
+      "explicacion": "Conforme al art. 18 de la Ley 13/2007, es el Consejo Audiovisual de Andalucía quien adopta dichas medidas."
     },
     {
       "id": 763,
@@ -7570,7 +7570,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 4",
       "modalidad": "repaso",
-      "pregunta": "Según el artículo 4 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe ser la actuación de los poderes públicos frente a la violencia de género?",
+      "pregunta": "Según el artículo 4 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿cómo debe ser la actuación de los poderes públicos frente a la violencia de género?",
       "opciones": [
         "Inspirada en un enfoque multidisciplinar y coordinado.",
         "Exclusivamente de carácter policial y sancionador.",
@@ -7578,7 +7578,7 @@
         "Restringida a la concesión de ayudas económicas."
       ],
       "indice_correcta": 0,
-      "explicacion": "El artículo 4 de la Ley Orgánica 3/2007 de Igualdad establece que la actuación debe inspirarse en un enfoque multidisciplinar, coordinado y transversal."
+      "explicacion": "El artículo 4 de la Ley 13/2007 de Violencia de Género en Andalucía establece que la actuación debe inspirarse en un enfoque multidisciplinar, coordinado y transversal."
     },
     {
       "id": 757,
@@ -7730,7 +7730,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 48",
       "modalidad": "repaso",
-      "pregunta": "Según el artículo 48 de la Ley Orgánica 3/2007 de Igualdad, ¿qué colectivo de mujeres que sufren violencia de género y precariedad económica debe ser considerado preferente para acceder a residencias públicas?",
+      "pregunta": "Según el artículo 48 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿qué colectivo de mujeres que sufren violencia de género y precariedad económica debe ser considerado preferente para acceder a residencias públicas?",
       "opciones": [
         "Las mujeres con hijos menores a su cargo.",
         "Únicamente las mujeres mayores de sesenta años.",
@@ -7738,7 +7738,7 @@
         "Las mujeres jóvenes menores de treinta años."
       ],
       "indice_correcta": 2,
-      "explicacion": "Conforme al artículo 48 de la Ley Orgánica 3/2007 de Igualdad, las mujeres mayores y con discapacidad son colectivo preferente."
+      "explicacion": "Conforme al artículo 48 de la Ley 13/2007 de Violencia de Género en Andalucía, las mujeres mayores y con discapacidad son colectivo preferente."
     },
     {
       "id": 746,
@@ -7762,7 +7762,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 28",
       "modalidad": "negativa",
-      "pregunta": "Según el Artículo 28 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre la protección de datos de mujeres víctimas de violencia de género:",
+      "pregunta": "Según el Artículo 28 de la Ley 13/2007 de Violencia de Género en Andalucía, señale la afirmación INCORRECTA sobre la protección de datos de mujeres víctimas de violencia de género:",
       "opciones": [
         "Se protegerá también la información referente a sus hijos, hijas y menores.",
         "Se garantizará la confidencialidad de los datos personales e identificación.",
@@ -7770,7 +7770,7 @@
         "La protección de estos datos se limita exclusivamente al ámbito laboral privado."
       ],
       "indice_correcta": 3,
-      "explicacion": "El Artículo 28 de la Ley Orgánica 3/2007 exige proteger dicha intimidad en todo caso, sin limitar su protección únicamente al ámbito laboral privado."
+      "explicacion": "El Artículo 28 de la Ley 13/2007 exige proteger dicha intimidad en todo caso, sin limitar su protección únicamente al ámbito laboral privado."
     },
     {
       "id": 744,
@@ -7922,7 +7922,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 16",
       "modalidad": "directa",
-      "pregunta": "Según el Artículo 16 de la Ley Orgánica 3/2007 de Igualdad, ¿qué deben fomentar la Administración de la Junta de Andalucía y las Universidades andaluzas?",
+      "pregunta": "Según el Artículo 16 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿qué deben fomentar la Administración de la Junta de Andalucía y las Universidades andaluzas?",
       "opciones": [
         "Únicamente cursos de especialización en derecho mercantil",
         "Estudios y conocimientos transversales orientados a la igualdad",
@@ -7930,7 +7930,7 @@
         "Talleres de informática básica y nuevas tecnologías"
       ],
       "indice_correcta": 1,
-      "explicacion": "Según el art. 16 de la Ley Orgánica 3/2007, fomentarán estudios y conocimientos transversales hacia la igualdad y la coeducación."
+      "explicacion": "Según el art. 16 de la Ley 13/2007, fomentarán estudios y conocimientos transversales hacia la igualdad y la coeducación."
     },
     {
       "id": 734,
@@ -8030,8 +8030,8 @@
     },
     {
       "id": 727,
-      "tema_id": 1,
-      "tema": "Tema 1 · Constitución Española",
+      "tema_id": 8,
+      "tema": "Tema 8 · LO 1/2004 Violencia de Género",
       "articulo": "Artículo 30",
       "modalidad": "negativa",
       "pregunta": "Según el Artículo 30 de la Ley Orgánica 1/2004 contra la Violencia de Género, señale la afirmación INCORRECTA sobre el Observatorio Estatal de Violencia sobre la Mujer:",
@@ -8354,7 +8354,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 47",
       "modalidad": "repaso",
-      "pregunta": "Según el artículo 47 de la Ley Orgánica 3/2007 de Igualdad, la violencia de género familiar se incluirá como factor de valoración en:",
+      "pregunta": "Según el artículo 47 de la Ley 13/2007 de Violencia de Género en Andalucía, la violencia de género familiar se incluirá como factor de valoración en:",
       "opciones": [
         "Las ayudas para la compra de libros de texto universitarios.",
         "El acceso a subvenciones para actividades deportivas locales.",
@@ -8362,7 +8362,7 @@
         "Las ayudas dirigidas a familias con escasos recursos económicos."
       ],
       "indice_correcta": 3,
-      "explicacion": "Conforme al artículo 47 de la Ley Orgánica 3/2007 de Igualdad, se incluye como factor en ayudas a familias con escasos recursos."
+      "explicacion": "Conforme al artículo 47 de la Ley 13/2007 de Violencia de Género en Andalucía, se incluye como factor en ayudas a familias con escasos recursos."
     },
     {
       "id": 706,
@@ -8450,7 +8450,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 19",
       "modalidad": "directa",
-      "pregunta": "Según el artículo 19 de la Ley Orgánica 3/2007 de Igualdad, los medios de comunicación promoverán la elaboración de mecanismos de autorregulación para garantizar la difusión de informaciones relativas a:",
+      "pregunta": "Según el artículo 19 de la Ley 13/2007 de Violencia de Género en Andalucía, los medios de comunicación promoverán la elaboración de mecanismos de autorregulación para garantizar la difusión de informaciones relativas a:",
       "opciones": [
         "La transparencia en la contratación administrativa.",
         "La protección fiscal y tributaria de las familias.",
@@ -8458,7 +8458,7 @@
         "La violencia de género, conforme a la ética periodística."
       ],
       "indice_correcta": 3,
-      "explicacion": "Según el artículo 19 de la Ley Orgánica 3/2007 de Igualdad, los medios promoverán mecanismos sobre violencia de género."
+      "explicacion": "Según el artículo 19 de la Ley 13/2007 de Violencia de Género en Andalucía, los medios promoverán mecanismos sobre violencia de género."
     },
     {
       "id": 700,
@@ -8594,7 +8594,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 4",
       "modalidad": "directa",
-      "pregunta": "Según el Artículo 4 de la Ley Orgánica 3/2007 de Igualdad, la actuación de los poderes públicos frente a la violencia de género deberá inspirarse, entre otros, en un enfoque:",
+      "pregunta": "Según el Artículo 4 de la Ley 13/2007 de Violencia de Género en Andalucía, la actuación de los poderes públicos frente a la violencia de género deberá inspirarse, entre otros, en un enfoque:",
       "opciones": [
         "Meramente policial y sancionador.",
         "Exclusivamente asistencial y básico.",
@@ -8602,7 +8602,7 @@
         "Multidisciplinar y transversal."
       ],
       "indice_correcta": 3,
-      "explicacion": "El Artículo 4 de la Ley Orgánica 3/2007 de Igualdad establece que las políticas deben tener un enfoque multidisciplinar y transversal."
+      "explicacion": "El Artículo 4 de la Ley 13/2007 de Violencia de Género en Andalucía establece que las políticas deben tener un enfoque multidisciplinar y transversal."
     },
     {
       "id": 690,
@@ -8722,7 +8722,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 7",
       "modalidad": "directa",
-      "pregunta": "Según el artículo 7 de la Ley Orgánica 3/2007 de Igualdad, ¿qué órgano debe desarrollar los instrumentos necesarios para supervisar y evaluar la efectividad de las medidas contra la violencia de género?",
+      "pregunta": "Según el artículo 7 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿qué órgano debe desarrollar los instrumentos necesarios para supervisar y evaluar la efectividad de las medidas contra la violencia de género?",
       "opciones": [
         "El Ministerio de Igualdad de forma exclusiva.",
         "La Consejería competente en materia de violencia de género.",
@@ -8730,7 +8730,7 @@
         "La Inspección General de Servicios del Estado."
       ],
       "indice_correcta": 1,
-      "explicacion": "El artículo 7 de la Ley Orgánica 3/2007 de Igualdad establece que la Consejería competente en esta materia es la encargada de desarrollar dichos instrumentos de supervisión y evaluación."
+      "explicacion": "El artículo 7 de la Ley 13/2007 de Violencia de Género en Andalucía establece que la Consejería competente en esta materia es la encargada de desarrollar dichos instrumentos de supervisión y evaluación."
     },
     {
       "id": 682,
@@ -8850,7 +8850,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 48",
       "modalidad": "repaso",
-      "pregunta": "Según el artículo 48 de la Ley Orgánica 3/2007 de Igualdad, ¿quiénes deben ser consideradas colectivo preferente para acceder a las residencias públicas?",
+      "pregunta": "Según el artículo 48 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿quiénes deben ser consideradas colectivo preferente para acceder a las residencias públicas?",
       "opciones": [
         "Todas las mujeres víctimas de violencia de género sin excepción de edad.",
         "Las mujeres con discapacidad intelectual inscritas en el padrón municipal.",
@@ -8858,7 +8858,7 @@
         "Las personas mayores de sesenta y cinco años en situación de dependencia."
       ],
       "indice_correcta": 2,
-      "explicacion": "Conforme al artículo 48 de la Ley Orgánica 3/2007 de Igualdad, las mujeres mayores y con discapacidad que sufren violencia de género y precariedad económica son colectivo preferente."
+      "explicacion": "Conforme al artículo 48 de la Ley 13/2007 de Violencia de Género en Andalucía, las mujeres mayores y con discapacidad que sufren violencia de género y precariedad económica son colectivo preferente."
     },
     {
       "id": 674,
@@ -9090,7 +9090,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 38",
       "modalidad": "directa",
-      "pregunta": "Según el artículo 38 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo debe actuar la Administración de la Junta de Andalucía en los procedimientos por violencia de género que causen la muerte?",
+      "pregunta": "Según el artículo 38 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿cómo debe actuar la Administración de la Junta de Andalucía en los procedimientos por violencia de género que causen la muerte?",
       "opciones": [
         "Podrá personarse de forma debidamente justificada.",
         "Se personará únicamente si lo solicita la familia.",
@@ -9098,7 +9098,7 @@
         "No podrá intervenir en ningún procedimiento penal."
       ],
       "indice_correcta": 2,
-      "explicacion": "Según el art. 38 de la Ley Orgánica 3/2007 de Igualdad, la Administración deberá personarse en los casos de muerte."
+      "explicacion": "Según el art. 38 de la Ley 13/2007 de Violencia de Género en Andalucía, la Administración deberá personarse en los casos de muerte."
     },
     {
       "id": 658,
@@ -9314,7 +9314,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 54",
       "modalidad": "directa",
-      "pregunta": "Según el artículo 54 de la Ley Orgánica 3/2007 de Igualdad, las Administraciones públicas de Andalucía impulsarán medidas en la negociación colectiva a favor de:",
+      "pregunta": "Según el artículo 54 de la Ley 13/2007 de Violencia de Género en Andalucía, las Administraciones públicas de Andalucía impulsarán medidas en la negociación colectiva a favor de:",
       "opciones": [
         "los jóvenes en situación de desempleo.",
         "las personas con discapacidad reconocida.",
@@ -9322,7 +9322,7 @@
         "las familias numerosas de carácter general."
       ],
       "indice_correcta": 2,
-      "explicacion": "Conforme al artículo 54 de la Ley Orgánica 3/2007 de Igualdad, se impulsarán medidas para mujeres víctimas de violencia de género."
+      "explicacion": "Conforme al artículo 54 de la Ley 13/2007 de Violencia de Género en Andalucía, se impulsarán medidas para mujeres víctimas de violencia de género."
     },
     {
       "id": 644,
@@ -9426,7 +9426,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 47",
       "modalidad": "directa",
-      "pregunta": "Según el artículo 47 de la Ley Orgánica 3/2007 de Igualdad, ¿qué factor debe incluir la Junta de Andalucía para conceder ayudas a familias con escasos recursos que faciliten el acceso al sistema educativo?",
+      "pregunta": "Según el artículo 47 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿qué factor debe incluir la Junta de Andalucía para conceder ayudas a familias con escasos recursos que faciliten el acceso al sistema educativo?",
       "opciones": [
         "El número de hijos menores de edad escolar.",
         "La residencia en zonas rurales desfavorecidas.",
@@ -9434,7 +9434,7 @@
         "La situación de desempleo de larga duración."
       ],
       "indice_correcta": 2,
-      "explicacion": "El artículo 47 de la Ley Orgánica 3/2007 de Igualdad establece que la violencia de género en el entorno familiar es factor de valoración para dichas ayudas."
+      "explicacion": "El artículo 47 de la Ley 13/2007 de Violencia de Género en Andalucía establece que la violencia de género en el entorno familiar es factor de valoración para dichas ayudas."
     },
     {
       "id": 637,
@@ -9602,7 +9602,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 3",
       "modalidad": "directa",
-      "pregunta": "Según el artículo 3 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se denomina aquella violencia de género ejercida sobre los hijos, hijas u otras personas como instrumento para dañar a la mujer?",
+      "pregunta": "Según el artículo 3 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿cómo se denomina aquella violencia de género ejercida sobre los hijos, hijas u otras personas como instrumento para dañar a la mujer?",
       "opciones": [
         "Feminicidio.",
         "Ciberviolencia.",
@@ -9610,7 +9610,7 @@
         "Violencia vicaria."
       ],
       "indice_correcta": 3,
-      "explicacion": "Conforme al artículo 3 de la Ley Orgánica 3/2007, la violencia vicaria es la ejercida sobre los hijos, hijas u otras personas como instrumento para dañar a la mujer."
+      "explicacion": "Conforme al artículo 3 de la Ley 13/2007, la violencia vicaria es la ejercida sobre los hijos, hijas u otras personas como instrumento para dañar a la mujer."
     },
     {
       "id": 626,
@@ -9666,7 +9666,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 29 ter",
       "modalidad": "repaso",
-      "pregunta": "Según el artículo 29 ter de la Ley Orgánica 3/2007 de Igualdad, ¿qué garantiza la Junta de Andalucía a las personas mayores o dependientes bajo la tutela de una víctima de violencia de género?",
+      "pregunta": "Según el artículo 29 ter de la Ley 13/2007 de Violencia de Género en Andalucía, ¿qué garantiza la Junta de Andalucía a las personas mayores o dependientes bajo la tutela de una víctima de violencia de género?",
       "opciones": [
         "Una ayuda económica directa e inmediata a cargo de la comunidad autónoma.",
         "Su protección social ante cualquier manifestación de violencia de género.",
@@ -9674,7 +9674,7 @@
         "Un puesto de trabajo reservado en las administraciones públicas andaluzas."
       ],
       "indice_correcta": 1,
-      "explicacion": "Conforme al artículo 29 ter de la Ley Orgánica 3/2007 de Igualdad, se garantiza la protección social ante la violencia de género a estas personas."
+      "explicacion": "Conforme al artículo 29 ter de la Ley 13/2007 de Violencia de Género en Andalucía, se garantiza la protección social ante la violencia de género a estas personas."
     },
     {
       "id": 622,
@@ -9890,7 +9890,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 48",
       "modalidad": "negativa",
-      "pregunta": "Según el Artículo 48 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre las viviendas protegidas y ayudas para víctimas de violencia de género:",
+      "pregunta": "Según el Artículo 48 de la Ley 13/2007 de Violencia de Género en Andalucía, señale la afirmación INCORRECTA sobre las viviendas protegidas y ayudas para víctimas de violencia de género:",
       "opciones": [
         "El Gobierno podrá promover procesos específicos de adjudicación mediante convenios.",
         "Las ayudas para acceder a la vivienda no dependen de la situación socioeconómica.",
@@ -9898,7 +9898,7 @@
         "Se podrá establecer un cupo de reserva de viviendas para víctimas."
       ],
       "indice_correcta": 1,
-      "explicacion": "Según el art. 48 de la Ley Orgánica 3/2007, las ayudas se establecen considerando la situación socioeconómica de las mujeres, por lo que la afirmación contraria es incorrecta."
+      "explicacion": "Según el art. 48 de la Ley 13/2007, las ayudas se establecen considerando la situación socioeconómica de las mujeres, por lo que la afirmación contraria es incorrecta."
     },
     {
       "id": 608,
@@ -10210,7 +10210,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 52",
       "modalidad": "repaso",
-      "pregunta": "Según el artículo 52 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo se actúa en las convocatorias de ayudas a proyectos para el trabajo autónomo respecto a las mujeres víctimas de violencia de género?",
+      "pregunta": "Según el artículo 52 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿cómo se actúa en las convocatorias de ayudas a proyectos para el trabajo autónomo respecto a las mujeres víctimas de violencia de género?",
       "opciones": [
         "Se duplicará la cuantía económica fija.",
         "Se excluirán temporalmente de las ayudas.",
@@ -10218,7 +10218,7 @@
         "Se exigirá una fianza específica previa."
       ],
       "indice_correcta": 2,
-      "explicacion": "Conforme al artículo 52 de la Ley Orgánica 3/2007 de Igualdad, se priorizarán los proyectos presentados por mujeres víctimas de violencia de género."
+      "explicacion": "Conforme al artículo 52 de la Ley 13/2007 de Violencia de Género en Andalucía, se priorizarán los proyectos presentados por mujeres víctimas de violencia de género."
     },
     {
       "id": 588,
@@ -10722,7 +10722,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 29 ter",
       "modalidad": "directa",
-      "pregunta": "Según el art. 29 ter de la Ley Orgánica 3/2007 de Igualdad, ¿cómo garantiza la Junta de Andalucía el acceso de estas personas a centros residenciales?",
+      "pregunta": "Según el art. 29 ter de la Ley 13/2007 de Violencia de Género en Andalucía, ¿cómo garantiza la Junta de Andalucía el acceso de estas personas a centros residenciales?",
       "opciones": [
         "Solo cuando alcancen la mayoría de edad legal.",
         "En situaciones de emergencia, especialmente ante muerte de la víctima.",
@@ -10730,7 +10730,7 @@
         "Únicamente previa resolución judicial de protección."
       ],
       "indice_correcta": 1,
-      "explicacion": "El art. 29 ter de la Ley Orgánica 3/2007 garantiza el acceso a centros residenciales en situaciones de emergencia, especialmente ante resultado de muerte."
+      "explicacion": "El art. 29 ter de la Ley 13/2007 garantiza el acceso a centros residenciales en situaciones de emergencia, especialmente ante resultado de muerte."
     },
     {
       "id": 554,
@@ -10946,7 +10946,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 6",
       "modalidad": "directa",
-      "pregunta": "Según el artículo 6 de la Ley Orgánica 3/2007 de Igualdad, los datos de las investigaciones sobre violencia de género deben consignarse:",
+      "pregunta": "Según el artículo 6 de la Ley 13/2007 de Violencia de Género en Andalucía, los datos de las investigaciones sobre violencia de género deben consignarse:",
       "opciones": [
         "Exclusivamente por número total de casos y provincia de residencia.",
         "Agrupados únicamente por el tipo de violencia ejercida.",
@@ -10954,7 +10954,7 @@
         "Sin desagregación para garantizar el anonimato de las víctimas."
       ],
       "indice_correcta": 2,
-      "explicacion": "Según el artículo 6 de la Ley Orgánica 3/2007 de Igualdad, los datos deben consignarse desagregados por sexo, edad, medio rural y urbano y discapacidad."
+      "explicacion": "Según el artículo 6 de la Ley 13/2007 de Violencia de Género en Andalucía, los datos deben consignarse desagregados por sexo, edad, medio rural y urbano y discapacidad."
     },
     {
       "id": 540,
@@ -11074,7 +11074,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 35 bis",
       "modalidad": "caso_practico",
-      "pregunta": "[Caso práctico] Según el art. 35 bis de la Ley Orgánica 3/2007 de Igualdad, ¿en qué momento exacto tienen derecho las víctimas de violencia de género a recibir asesoramiento jurídico gratuito?",
+      "pregunta": "[Caso práctico] Según el art. 35 bis de la Ley 13/2007 de Violencia de Género en Andalucía, ¿en qué momento exacto tienen derecho las víctimas de violencia de género a recibir asesoramiento jurídico gratuito?",
       "opciones": [
         "En el momento inmediatamente previo a la interposición de la denuncia.",
         "Solo cuando lo autorice el juzgado de guardia.",
@@ -11082,7 +11082,7 @@
         "Una vez que la sentencia sea firme."
       ],
       "indice_correcta": 0,
-      "explicacion": "Conforme al artículo 35 bis de la Ley Orgánica 3/2007, las víctimas tienen derecho a recibir asesoramiento jurídico gratuito en el momento previo a la denuncia."
+      "explicacion": "Conforme al artículo 35 bis de la Ley 13/2007, las víctimas tienen derecho a recibir asesoramiento jurídico gratuito en el momento previo a la denuncia."
     },
     {
       "id": 531,
@@ -11122,7 +11122,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 9",
       "modalidad": "directa",
-      "pregunta": "Según el artículo 9 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo apoyará la Administración de la Junta de Andalucía a las asociaciones de mujeres y colectivos similares?",
+      "pregunta": "Según el artículo 9 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿cómo apoyará la Administración de la Junta de Andalucía a las asociaciones de mujeres y colectivos similares?",
       "opciones": [
         "Mediante subvenciones directas anuales para el mantenimiento de sedes.",
         "Asumiendo la gestión directa de todas sus actividades y programas.",
@@ -11130,7 +11130,7 @@
         "Otorgando un local municipal gratuito en cada capital de provincia."
       ],
       "indice_correcta": 2,
-      "explicacion": "El artículo 9 de la Ley Orgánica 3/2007 de Igualdad establece el apoyo a iniciativas de asociaciones de mujeres y colectivos dedicados a erradicar la violencia de género."
+      "explicacion": "El artículo 9 de la Ley 13/2007 de Violencia de Género en Andalucía establece el apoyo a iniciativas de asociaciones de mujeres y colectivos dedicados a erradicar la violencia de género."
     },
     {
       "id": 528,
@@ -11234,7 +11234,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 51",
       "modalidad": "negativa",
-      "pregunta": "Según el Artículo 51 de la Ley Orgánica 3/2007 de Igualdad, señale la afirmación INCORRECTA sobre los programas de inserción laboral y formación para el empleo de mujeres víctimas de violencia de género:",
+      "pregunta": "Según el Artículo 51 de la Ley 13/2007 de Violencia de Género en Andalucía, señale la afirmación INCORRECTA sobre los programas de inserción laboral y formación para el empleo de mujeres víctimas de violencia de género:",
       "opciones": [
         "Las acciones formativas con compromiso de contratación no son prioritarias para ellas.",
         "Se dará prioridad a las víctimas en programas de formación e inserción laboral.",
@@ -11242,7 +11242,7 @@
         "Se incluirán acciones en planes de formación para mejorar su empleabilidad."
       ],
       "indice_correcta": 0,
-      "explicacion": "El Artículo 51 de la Ley Orgánica 3/2007 de Igualdad establece explícitamente que se dará prioridad a las víctimas, especialmente en acciones formativas con compromiso de contratación."
+      "explicacion": "El Artículo 51 de la Ley 13/2007 de Violencia de Género en Andalucía establece explícitamente que se dará prioridad a las víctimas, especialmente en acciones formativas con compromiso de contratación."
     },
     {
       "id": 521,
@@ -11362,7 +11362,7 @@
       "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 22",
       "modalidad": "caso_practico",
-      "pregunta": "[Caso práctico] Según el artículo 22 de la Ley Orgánica 3/2007 de Igualdad, ¿qué medida deben adoptar las Administraciones educativas respecto a los planes de formación del profesorado?",
+      "pregunta": "[Caso práctico] Según el artículo 22 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿qué medida deben adoptar las Administraciones educativas respecto a los planes de formación del profesorado?",
       "opciones": [
         "Establecer una ayuda económica anual para material escolar.",
         "Organizar exclusivamente cursos sobre nuevas tecnologías.",
@@ -11370,7 +11370,7 @@
         "Incluir formación específica en materia de igualdad de género."
       ],
       "indice_correcta": 3,
-      "explicacion": "El artículo 22 de la Ley Orgánica 3/2007 de Igualdad establece que se incluirá formación específica en igualdad de género en los planes de formación del profesorado."
+      "explicacion": "El artículo 22 de la Ley 13/2007 de Violencia de Género en Andalucía establece que se incluirá formación específica en igualdad de género en los planes de formación del profesorado."
     },
     {
       "id": 512,
@@ -15278,8 +15278,8 @@
     },
     {
       "id": 230,
-      "tema_id": 6,
-      "tema": "Tema 6 · LO 3/2007 de Igualdad",
+      "tema_id": 9,
+      "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
       "articulo": "Artículo 31",
       "modalidad": "caso_practico",
       "pregunta": "Según el art. 31 de la Ley 13/2007 de Medidas de Prevención y Protección Integral contra la Violencia de Género, los planes de colaboración implicarán a:",

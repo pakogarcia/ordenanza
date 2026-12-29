@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-29 07:47 UTC",
-  "total_preguntas": 1172,
+  "actualizado_utc": "2026-12-29 13:58 UTC",
+  "total_preguntas": 1183,
   "temas": [
     {
       "tema_id": 1,
@@ -12,7 +12,7 @@
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 206
+      "total": 209
     },
     {
       "tema_id": 3,
@@ -22,7 +22,7 @@
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 109
+      "total": 112
     },
     {
       "tema_id": 5,
@@ -57,17 +57,17 @@
     {
       "tema_id": 11,
       "nombre": "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales",
-      "total": 79
+      "total": 80
     },
     {
       "tema_id": 12,
       "nombre": "Tema 12 · Máquinas de Reprografía y Papel",
-      "total": 116
+      "total": 117
     },
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 24
+      "total": 27
     },
     {
       "tema_id": 14,
@@ -76,6 +76,182 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1287,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 16)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿qué debe hacer el personal ante una situación de intoxicación si existe duda sobre cómo actuar?",
+      "opciones": [
+        "Actuar con rapidez para evitar el daño.",
+        "Solicitar ayuda a los compañeros.",
+        "Seguir los pasos de primeros auxilios.",
+        "Abstenerse de actuar."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Artículo 4 (parte 16) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, se debe obrar con prudencia absteniéndose de actuar en caso de duda."
+    },
+    {
+      "id": 1286,
+      "tema_id": 12,
+      "tema": "Tema 12 · Máquinas de Reprografía y Papel",
+      "articulo": "Fragmento 38",
+      "modalidad": "repaso",
+      "pregunta": "Según el Temario de Porteros/as del Ayuntamiento de Córdoba (Tema sobre máquinas y papel), ¿a qué velocidad máxima puede llegar la producción en el caso del papel tissue?",
+      "opciones": [
+        "A una velocidad máxima de 2.000 metros por minuto.",
+        "Hasta los 1.000 metros por minuto.",
+        "Exactamente 500 metros por minuto.",
+        "Hasta los 3.000 metros por minuto."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Temario de Porteros/as del Ayuntamiento de Córdoba (Tema sobre máquinas y papel), la producción de papel tissue se realiza a una velocidad máxima de 2.000 metros por minuto."
+    },
+    {
+      "id": 1285,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 76",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 76 del TREBEP (Estatuto Básico del Empleado Público), ¿qué titulación se exige para el acceso a los cuerpos o escalas del Grupo C2?",
+      "opciones": [
+        "Título de Bachiller o Técnico.",
+        "Título de Graduado en Educación Secundaria Obligatoria.",
+        "Título de Técnico Superior.",
+        "Título universitario de Grado."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 76 del TREBEP (Estatuto Básico del Empleado Público), el grupo C2 requiere estar en posesión del título de Graduado en Educación Secundaria Obligatoria."
+    },
+    {
+      "id": 1284,
+      "tema_id": 11,
+      "tema": "Tema 11 · Ley 31/1995 de Prevención de Riesgos Laborales",
+      "articulo": "Artículo 3",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 3 de la Ley 31/1995 de Prevención de Riesgos Laborales (LPRL), ¿a cuál de las siguientes actividades NO se le aplica la Ley?",
+      "opciones": [
+        "Al personal al servicio de las Administraciones Públicas",
+        "A los trabajadores autónomos en determinados supuestos",
+        "A las funciones de policía, seguridad y resguardo aduanero",
+        "A las relaciones laborales del Estatuto de los Trabajadores"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 3 de la Ley 31/1995 (LPRL), la norma no se aplica a las funciones públicas de policía, seguridad y aduanas."
+    },
+    {
+      "id": 1283,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 8)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 49 del TREBEP, ¿hasta qué edad máxima se puede mantener la reducción de jornada por cuidado de hijo menor afectado por cáncer u enfermedad grave?",
+      "opciones": [
+        "Hasta que el hijo cumpla 21 años.",
+        "Hasta que el hijo cumpla 18 años.",
+        "Hasta que el hijo cumpla 23 años.",
+        "Hasta que el hijo cumpla 26 años."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 49 del TREBEP, el derecho se reconoce como máximo hasta que el hijo cumpla los 23 años de edad."
+    },
+    {
+      "id": 1282,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21 (parte 3)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 21 (parte 3) de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿en qué órgano puede delegar el Alcalde el ejercicio de las atribuciones del párrafo j)?",
+      "opciones": [
+        "En los Tenientes de Alcalde.",
+        "En el Defensor del Vecino.",
+        "En la Junta de Gobierno Local.",
+        "En el Pleno del Ayuntamiento."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 21 (parte 3) de la Ley 7/1985 (LBRL), el Alcalde podrá delegar en la Junta de Gobierno Local las atribuciones del párrafo j)."
+    },
+    {
+      "id": 1281,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 92 bis (parte 3)",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 92 bis (parte 3) de la Ley 7/1985 (LBRL), ¿en qué organismo se encuentra el Registro de funcionarios de administración local con habilitación de carácter nacional donde se anotan los actos de su vida administrativa?",
+      "opciones": [
+        "En el Registro Civil del Ayuntamiento de Córdoba.",
+        "En la oficina de recursos humanos de cada municipio.",
+        "En la Secretaría General de la Diputación Provincial.",
+        "En el Ministerio de Hacienda y Administraciones Públicas."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al art. 92 bis (parte 3) de la Ley 7/1985 (LBRL), dicho Registro se encuentra integrado en el Ministerio de Hacienda y Administraciones Públicas."
+    },
+    {
+      "id": 1280,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 24)",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 4 (parte 24) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, señale la afirmación INCORRECTA sobre la extinción de incendios:",
+      "opciones": [
+        "El Jefe de Emergencias recibe a los bomberos en el interior.",
+        "Si es falsa alarma por detección automática, acaba la emergencia.",
+        "Si el incendio es real y se extingue, acaba la emergencia.",
+        "Los bomberos intervienen en incendios y rescate de víctimas."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Artículo 4 (parte 24) del Plan de Emergencias, el Jefe de Emergencias recibe a la ayuda externa en el exterior del edificio."
+    },
+    {
+      "id": 1279,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 13 (parte 4)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 13.6 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿con qué mayoría debe ser aprobado el convenio de fusión por los plenos de los municipios que se fusionan?",
+      "opciones": [
+        "Unanimidad de los asistentes",
+        "Mayoría simple de los miembros",
+        "Mayoría de dos tercios",
+        "Mayoría absoluta de los miembros"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 13.6 de la Ley 7/1985 de Bases del Régimen Local (LBRL) establece que el convenio de fusión debe ser aprobado por mayoría simple de cada uno de los plenos de los municipios."
+    },
+    {
+      "id": 1278,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 4)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ante una Alarma General, ¿qué debe hacer con respecto a los ascensores?",
+      "opciones": [
+        "Utilizarlos únicamente si es para una evacuación rápida.",
+        "Usarlos solo con la autorización del Jefe de Emergencias.",
+        "No debe usar los ascensores bajo ningún concepto.",
+        "Comprobar que estén vacíos antes de evacuar."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al Artículo 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, una de las instrucciones es no usar los ascensores."
+    },
+    {
+      "id": 1277,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 89 (parte 2)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 89 del TREBEP, ¿cuál es la duración máxima del periodo de excedencia para el cuidado de un hijo o de un familiar a cargo?",
+      "opciones": [
+        "Cinco años",
+        "Dos años",
+        "Tres años",
+        "Un año"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 89 del TREBEP, los funcionarios tienen derecho a un periodo de excedencia de duración no superior a tres años para el cuidado de hijos o familiares a cargo."
+    },
     {
       "id": 1276,
       "tema_id": 1,

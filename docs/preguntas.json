@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-29 13:58 UTC",
-  "total_preguntas": 1183,
+  "actualizado_utc": "2026-12-29 19:13 UTC",
+  "total_preguntas": 1191,
   "temas": [
     {
       "tema_id": 1,
@@ -12,7 +12,7 @@
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 209
+      "total": 211
     },
     {
       "tema_id": 3,
@@ -22,7 +22,7 @@
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 112
+      "total": 115
     },
     {
       "tema_id": 5,
@@ -47,7 +47,7 @@
     {
       "tema_id": 9,
       "nombre": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
-      "total": 42
+      "total": 43
     },
     {
       "tema_id": 10,
@@ -67,7 +67,7 @@
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 27
+      "total": 29
     },
     {
       "tema_id": 14,
@@ -76,6 +76,134 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1295,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 89",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 89 del TREBEP, ¿cuál es el periodo mínimo de servicios efectivos exigido para que un funcionario de carrera pueda solicitar la excedencia voluntaria por interés particular?",
+      "opciones": [
+        "Tres años inmediatamente anteriores.",
+        "Dos años inmediatamente anteriores.",
+        "Diez años inmediatamente anteriores.",
+        "Cinco años inmediatamente anteriores."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 89 del TREBEP (Estatuto Básico del Empleado Público), se requiere haber prestado servicios efectivos durante un periodo mínimo de cinco años inmediatamente anteriores."
+    },
+    {
+      "id": 1294,
+      "tema_id": 9,
+      "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
+      "articulo": "Artículo 25 bis",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 25 bis de la Ley 13/2007 de Protección contra la Violencia de Género en Andalucía, ¿qué materia impulsará la Administración de la Junta mediante acuerdos sindicales y empresariales?",
+      "opciones": [
+        "El subsidio económico directo para víctimas de violencia.",
+        "La creación de juzgados exclusivos de violencia machista.",
+        "La escolarización obligatoria de menores afectados.",
+        "La prevención y tratamiento de la violencia de género."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 25 bis de la Ley 13/2007 prevé impulsar la prevención y tratamiento de la violencia de género en los planes formativos."
+    },
+    {
+      "id": 1293,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 12",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 12 del TREBEP (Estatuto Básico del Empleado Público), ¿qué ocurre con el personal eventual cuando cesa la autoridad a la que presta sus servicios de confianza o asesoramiento?",
+      "opciones": [
+        "Debe ser ratificado por el Pleno del Ayuntamiento.",
+        "Su cese se produce automáticamente en ese momento.",
+        "Su cese es voluntario y a petición propia.",
+        "Puede permanecer en el puesto hasta un mes más."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El artículo 12 del TREBEP establece que el cese del personal eventual tendrá lugar, en todo caso, cuando se produzca el de la autoridad a la que preste la función de confianza o asesoramiento."
+    },
+    {
+      "id": 1292,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 14)",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Artículo 4 (parte 14) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿cómo debe utilizarse correctamente un extintor portátil ante un fuego?",
+      "opciones": [
+        "Descolgando, trasladando y quitando el precinto en posición.",
+        "Atacando siempre de pie y avanzando rápidamente.",
+        "Descolgando y quitando la anilla antes de ir al fuego.",
+        "Accionando el mecanismo sin quitar la anilla de seguridad."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al Artículo 4 (parte 14) del Plan de Emergencias de Córdoba, el extintor se traslada sin quitar la anilla y se quita en posición."
+    },
+    {
+      "id": 1291,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 4)",
+      "modalidad": "negativa",
+      "pregunta": "Según el art. 49.4 del TREBEP, sobre los permisos por adopción o acogimiento, señale la afirmación INCORRECTA:",
+      "opciones": [
+        "El permiso del progenitor distinto a la madre biológica dura 19 semanas.",
+        "El acogimiento temporal debe tener una duración obligatoria inferior a un año.",
+        "El desplazamiento previo para adopción internacional permite hasta dos meses de permiso.",
+        "En caso de monoparentalidad, el permiso del progenitor único es de 32 semanas."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al art. 49.4 del TREBEP, el acogimiento temporal debe tener una duración no inferior a un año, por lo que la afirmación de que debe ser inferior a un año es incorrecta."
+    },
+    {
+      "id": 1290,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 5 (parte 8)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 5 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿bajo qué circunstancia NO debe provocarse el vómito a un accidentado?",
+      "opciones": [
+        "En todos los casos de ingestión accidental de tóxicos.",
+        "Si han pasado más de cinco minutos desde la ingestión.",
+        "Cuando el accidentado se encuentra totalmente consciente.",
+        "Tras la ingestión de sustancias cáusticas o corrosivas."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al Artículo 5 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, nunca debe provocarse el vómito ante sustancias cáusticas, corrosivas, petróleo o estados convulsivos."
+    },
+    {
+      "id": 1289,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 16 (parte 3)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 16 de la Ley 7/1985 (LBRL), ¿qué ocurre con los datos de aportación voluntaria del Padrón Municipal?",
+      "opciones": [
+        "Se ceden únicamente con consentimiento previo del afectado.",
+        "Se pueden ceder exclusivamente para fines estadísticos oficiales.",
+        "No serán susceptibles de cesión en ningún caso.",
+        "Se ceden a otras Administraciones públicas sin restricciones."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 16 de la Ley 7/1985 (LBRL), los datos de aportación voluntaria del Padrón no serán susceptibles de cesión en ningún caso."
+    },
+    {
+      "id": 1288,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 27 (parte 3)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 27 de la Ley 7/1985 (LBRL), ¿cómo debe ir acompañada obligatoriamente toda delegación de competencias?",
+      "opciones": [
+        "De la correspondiente financiación con dotación presupuestaria.",
+        "De la autorización previa de la comunidad autónoma.",
+        "De un informe favorable del Ministerio de Hacienda.",
+        "De la cesión temporal de los locales necesarios."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 27 de la Ley 7/1985 (LBRL), la delegación debe ir acompañada de financiación adecuada y suficiente, siendo nula sin ella."
+    },
     {
       "id": 1287,
       "tema_id": 13,

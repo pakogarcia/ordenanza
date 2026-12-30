@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-30 10:11 UTC",
-  "total_preguntas": 1198,
+  "actualizado_utc": "2026-12-30 23:28 UTC",
+  "total_preguntas": 1213,
   "temas": [
     {
       "tema_id": 1,
@@ -12,7 +12,7 @@
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 210
+      "total": 212
     },
     {
       "tema_id": 3,
@@ -22,7 +22,7 @@
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 119
+      "total": 124
     },
     {
       "tema_id": 5,
@@ -47,7 +47,7 @@
     {
       "tema_id": 9,
       "nombre": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
-      "total": 43
+      "total": 44
     },
     {
       "tema_id": 10,
@@ -67,15 +67,255 @@
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 33
+      "total": 39
     },
     {
       "tema_id": 14,
       "nombre": "Tema 14 · Manipulación Manual de Cargas",
-      "total": 12
+      "total": 13
     }
   ],
   "preguntas": [
+    {
+      "id": 1318,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 21)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿qué debe hacerse con el ascensor al iniciarse una evacuación?",
+      "opciones": [
+        "Desconectar su cuadro eléctrico general para que baje por gravedad.",
+        "Utilizarlo únicamente para el personal del Equipo de Intervención.",
+        "Mantenerlo en la planta alta con las puertas cerradas y bloqueadas.",
+        "Llamarlo a la planta baja y bloquear la puerta abierta para evitar su uso."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, se debe llamar a la planta baja y bloquear la puerta abierta."
+    },
+    {
+      "id": 1317,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 5 (parte 9)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿qué precaución básica se debe adoptar obligatoriamente antes de tocar a un afectado por un incidente eléctrico?",
+      "opciones": [
+        "Avisar primero a los servicios sanitarios.",
+        "Cortar previamente el suministro de energía.",
+        "Avisar inmediatamente al Jefe de Emergencias.",
+        "Comprobar si respira y tiene pulso."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 5 (parte 9) del Plan de Emergencias del Ayuntamiento de Córdoba, nunca se debe tocar al afectado si no se ha cortado previamente el suministro de energía."
+    },
+    {
+      "id": 1316,
+      "tema_id": 14,
+      "tema": "Tema 14 · Manipulación Manual de Cargas",
+      "articulo": "Artículo 6 (parte 4)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 6 (parte 4) de el RD 487/1997 sobre Manipulación Manual de Cargas, ¿cuál es el límite de peso establecido para jóvenes y trabajadores mayores de 45 años?",
+      "opciones": [
+        "15 kg",
+        "10 kg",
+        "25 kg",
+        "20 kg"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al Artículo 6 (parte 4) de el RD 487/1997 sobre Manipulación Manual de Cargas, los jóvenes y mayores de 45 años tienen un límite de peso de 15 kg."
+    },
+    {
+      "id": 1315,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 13",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 13 del TREBEP, ¿cómo se llevará a cabo la designación del personal directivo profesional en las Administraciones Públicas?",
+      "opciones": [
+        "Atendiendo a principios de mérito, capacidad y criterios de idoneidad.",
+        "Por sorteo público entre todos los funcionarios de carrera.",
+        "Exclusivamente mediante la superación de unas oposiciones libres.",
+        "Mediante libre designación directa y discrecional del Alcalde."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 13 del TREBEP, la designación del personal directivo atenderá a mérito, capacidad e idoneidad con publicidad y concurrencia."
+    },
+    {
+      "id": 1314,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 11)",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 49 del TREBEP, el permiso parental para el cuidado de hijo, hija o menor acogido hasta que este cumpla ocho años tiene una duración máxima de:",
+      "opciones": [
+        "Dieciséis semanas continuas o discontinuas.",
+        "Ocho semanas, continuas o discontinuas.",
+        "Doce semanas continuas.",
+        "Cuatro semanas continuas."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El art. 49 g) del TREBEP dispone que el permiso parental no tendrá carácter retribuido y tendrá una duración no superior a ocho semanas, continuas o discontinuas."
+    },
+    {
+      "id": 1313,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 2)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 49 (parte 2) del TREBEP, ¿cuántas semanas de duración tendrá el permiso por adopción, guarda con fines de adopción o acogimiento para cada adoptante?",
+      "opciones": [
+        "Diecinueve semanas para cada adoptante, guardador o acogedor.",
+        "Veinte semanas ampliables por discapacidad.",
+        "Dieciséis semanas para cada adoptante, guardador o acogedor.",
+        "Treinta y dos semanas en cualquier caso."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 49 del TREBEP, el permiso por adopción, guarda o acogimiento tendrá una duración de diecinueve semanas para cada adoptante, guardador o acogedor."
+    },
+    {
+      "id": 1312,
+      "tema_id": 9,
+      "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
+      "articulo": "Artículo 18",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 18 de la Ley 13/2007 de Protección contra la Violencia de Género en Andalucía, ¿qué organismo debe adoptar medidas para que los medios audiovisuales reflejen la violencia de género en toda su complejidad?",
+      "opciones": [
+        "El Consejo Audiovisual de Andalucía.",
+        "El Instituto Andaluz de la Mujer.",
+        "El Defensor del Pueblo Andaluz.",
+        "La Consejería de Igualdad."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El artículo 18 de la Ley 13/2007 de Protección contra la Violencia de Género en Andalucía establece que el Consejo Audiovisual de Andalucía adoptará las medidas necesarias para este fin."
+    },
+    {
+      "id": 1311,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 18",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 18 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cuál de los siguientes derechos corresponde a los vecinos?",
+      "opciones": [
+        "Pedir la consulta popular en los términos previstos en la ley.",
+        "Ejercer la potestad reglamentaria en el término municipal.",
+        "Aprobar los presupuestos generales de la corporación local.",
+        "Nombrar directamente a los tenientes de alcalde del municipio."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El art. 18.1.f de la Ley 7/1985 (LBRL) reconoce como derecho de los vecinos pedir la consulta popular en los términos previstos en la ley."
+    },
+    {
+      "id": 1310,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 17)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 4 (parte 17) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿quién debe tomar la decisión ante una amenaza de bomba?",
+      "opciones": [
+        "El Pleno del Ayuntamiento.",
+        "El Jefe/a de Emergencias.",
+        "El Equipo de Intervención.",
+        "El personal de seguridad privada."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, la decisión debe ser tomada por el Jefe/a de Emergencias."
+    },
+    {
+      "id": 1309,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123 (parte 3)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 123.3 de la Ley 7/1985 (LBRL), ¿cómo deben delegarse las competencias del Pleno en los supuestos previstos?",
+      "opciones": [
+        "A favor de cualquier miembro de la corporación local.",
+        "Únicamente a favor de las comisiones referidas en el apartado 4 del artículo anterior.",
+        "Exclusivamente a favor de la Junta de Gobierno Local.",
+        "Directamente a favor de los Tenientes de Alcalde."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al art. 123.3 de la Ley 7/1985 (LBRL), las competencias del Pleno referidas solo pueden delegarse a favor de las comisiones previstas."
+    },
+    {
+      "id": 1308,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 19)",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, si se produce un seísmo, el personal debe:",
+      "opciones": [
+        "Usar cerillas y mecheros para ver en zonas oscuras.",
+        "Permanecer junto a las ventanas y huecos en la fachada.",
+        "Encender todas las fuentes de calor inmediatamente.",
+        "Refugiarse debajo del marco de las puertas o una mesa."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al art. 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ante un seísmo hay que refugiarse bajo marcos o mesas."
+    },
+    {
+      "id": 1307,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 5)",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 49 (parte 5) del TREBEP, señale la afirmación INCORRECTA sobre el permiso por el cuidado de menor:",
+      "opciones": [
+        "Se requiere un preaviso de al menos quince días en el disfrute interrumpido.",
+        "El permiso de dos semanas hasta los ocho años es un derecho transferible.",
+        "Las primeras seis semanas posteriores a la adopción son obligatorias.",
+        "El permiso puede disfrutarse a jornada completa o a tiempo parcial."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 49 del TREBEP, el permiso para el cuidado del menor hasta los ocho años constituye un derecho individual no transferible."
+    },
+    {
+      "id": 1306,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 5 (parte 7)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 5 (parte 7) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿qué debe hacerse ante una proyección de sustancias químicas en los ojos?",
+      "opciones": [
+        "Irrigar con agua abundante durante al menos 15 minutos.",
+        "Cerrar los ojos y acudir al médico sin realizar lavado.",
+        "Aplicar inmediatamente una pomada calmante específica.",
+        "Frotar los ojos con un paño seco para eliminar el producto."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Artículo 5 (parte 7) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, se debe irrigar con agua abundante durante al menos 15 minutos."
+    },
+    {
+      "id": 1305,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 89 (parte 4)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 89 del TREBEP, ¿cómo debe ser mantenida en el tiempo la excedencia concedida por razón de terrorismo?",
+      "opciones": [
+        "Únicamente hasta que el funcionario cumpla la edad de jubilación forzosa.",
+        "Por un periodo improrrogable de exactamente tres años desde su concesión inicial.",
+        "Autorizada y mantenida en tanto resulte necesaria para la protección y asistencia social.",
+        "Por un plazo máximo de cinco años sin posibilidad de prórroga excepcional."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 89 del TREBEP, se autoriza y mantiene en tanto resulte necesaria para la protección social."
+    },
+    {
+      "id": 1304,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 11)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿cómo se actúa ante situaciones de robo o agresiones en el edificio?",
+      "opciones": [
+        "Se corta el suministro de agua y luz de inmediato.",
+        "Se mantiene siempre en fase de alerta preventiva.",
+        "Se pasa directamente a la fase de emergencia.",
+        "Se espera a recibir instrucciones de los bomberos."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el Artículo 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ante situaciones de robo o agresiones se pasa directamente a la fase de emergencia."
+    },
     {
       "id": 1303,
       "tema_id": 13,

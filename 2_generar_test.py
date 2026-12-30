@@ -1223,13 +1223,62 @@ def _tokens_similitud(texto: str) -> set[str]:
     return set(re.findall(r"[a-záéíóúüñ0-9]+", t))
 
 
+def _normalizar_enunciado_sin_norma(texto: str) -> str:
+    """Elimina prefijos y la coletilla inicial de norma/artículo para comparar el núcleo del enunciado."""
+    t = re.sub(r"^(?:🔄\s*)?(?:\[Repaso\]\s*)?(?:\[Caso práctico\]\s*)?", "", texto).strip()
+    t = re.sub(
+        r"^(?:seg[uú]n|conforme\s+a|de\s+acuerdo\s+con|de\s+conformidad\s+con)\s+el\s+(?:art[íi]culo|art\.?)\s+[^,]+,\s*",
+        "",
+        t,
+        flags=re.IGNORECASE,
+    )
+    return t.strip()
+
+
+def _opciones_normalizadas(opciones: list[str]) -> set[str]:
+    """Normaliza opciones (minúsculas, sin puntuación final) independientemente de su orden."""
+    return {re.sub(r"[\s.]+$", "", str(o).strip().lower()) for o in opciones if str(o).strip()}
+
+
 def similitud_jaccard(texto_a: str, texto_b: str) -> float:
-    """Calcula la similitud de Jaccard entre los tokens de dos enunciados."""
+    """Calcula la similitud de Jaccard entre los tokens de dos textos."""
     ta = _tokens_similitud(texto_a)
     tb = _tokens_similitud(texto_b)
     if not ta or not tb:
         return 0.0
     return len(ta & tb) / len(ta | tb)
+
+
+def es_pregunta_casi_duplicada(
+    preg_a: str,
+    opcs_a: list[str],
+    preg_b: str,
+    opcs_b: list[str],
+    umbral: float = 0.85,
+) -> tuple[bool, float]:
+    """
+    Detecta casi-duplicados comparando tanto `enunciado + opciones` (sin orden) como
+    el núcleo del enunciado sin la coletilla de norma, evitando rechazar preguntas con
+    igual enunciado pero opciones distintas.
+    """
+    set_oa = _opciones_normalizadas(opcs_a)
+    set_ob = _opciones_normalizadas(opcs_b)
+    sim_opcs = (len(set_oa & set_ob) / len(set_oa | set_ob)) if (set_oa and set_ob) else 0.0
+
+    comb_a = f"{preg_a} {' '.join(sorted(set_oa))}"
+    comb_b = f"{preg_b} {' '.join(sorted(set_ob))}"
+    sim_total = similitud_jaccard(comb_a, comb_b)
+    if sim_total > umbral:
+        return True, sim_total
+
+    sim_nucleo = similitud_jaccard(
+        _normalizar_enunciado_sin_norma(preg_a),
+        _normalizar_enunciado_sin_norma(preg_b),
+    )
+    if sim_nucleo > umbral and sim_opcs >= 0.5:
+        return True, sim_nucleo
+
+    return False, max(sim_total, sim_nucleo)
 
 
 def guardar_en_banco_preguntas(
@@ -1238,25 +1287,35 @@ def guardar_en_banco_preguntas(
     test: PreguntaTest,
     db_path: str = DB_PATH,
 ) -> int:
-    """Guarda una pregunta generada en `banco_preguntas` evitando duplicados exactos y por similitud (Jaccard > 0.85)."""
+    """Guarda una pregunta generada en `banco_preguntas` evitando duplicados exactos y casi-duplicados."""
     preg_limpia = re.sub(r"^(?:🔄\s*)?(?:\[Repaso\]\s*)?", "", test.pregunta).strip()
+    opcs_norm_nuevas = sorted(_opciones_normalizadas(test.opciones))
+
     with sqlite3.connect(db_path) as conn:
         cursor = conn.cursor()
         cursor.execute(
-            "SELECT id FROM banco_preguntas WHERE LOWER(TRIM(pregunta)) = LOWER(?) LIMIT 1",
+            "SELECT id, opciones_json FROM banco_preguntas WHERE LOWER(TRIM(pregunta)) = LOWER(?)",
             (preg_limpia,),
         )
-        existente = cursor.fetchone()
-        if existente:
-            return int(existente[0])
+        for ex_id, ex_opc_json in cursor.fetchall():
+            try:
+                ex_opcs_norm = sorted(_opciones_normalizadas(json.loads(ex_opc_json)))
+            except Exception:
+                ex_opcs_norm = []
+            if ex_opcs_norm == opcs_norm_nuevas:
+                return int(ex_id)
 
         cursor.execute(
-            "SELECT id, pregunta FROM banco_preguntas WHERE fragmento_id = ? AND COALESCE(oculta, 0) = 0",
+            "SELECT id, pregunta, opciones_json FROM banco_preguntas WHERE fragmento_id = ? AND COALESCE(oculta, 0) = 0",
             (fragmento_id,),
         )
-        for ex_id, ex_preg in cursor.fetchall():
-            sim = similitud_jaccard(preg_limpia, ex_preg)
-            if sim > 0.85:
+        for ex_id, ex_preg, ex_opc_json in cursor.fetchall():
+            try:
+                ex_opcs = json.loads(ex_opc_json)
+            except Exception:
+                ex_opcs = []
+            dup, sim = es_pregunta_casi_duplicada(preg_limpia, test.opciones, ex_preg, ex_opcs)
+            if dup:
                 print(
                     f"[Dedup Jaccard] Pregunta similar ({sim:.2f} > 0.85) a ID {ex_id} en fragmento {fragmento_id}; no se duplica."
                 )

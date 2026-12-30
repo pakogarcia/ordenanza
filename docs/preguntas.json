@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-30 07:48 UTC",
-  "total_preguntas": 1199,
+  "actualizado_utc": "2026-12-30 10:11 UTC",
+  "total_preguntas": 1198,
   "temas": [
     {
       "tema_id": 1,
@@ -12,7 +12,7 @@
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 211
+      "total": 210
     },
     {
       "tema_id": 3,
@@ -811,22 +811,6 @@
       ],
       "indice_correcta": 2,
       "explicacion": "Conforme al art. 29 bis de la Ley 13/2007 de Andalucía, se facilita atención psicológica especializada a las menores que hayan sufrido violencia de género."
-    },
-    {
-      "id": 1257,
-      "tema_id": 2,
-      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "articulo": "Artículo 130",
-      "modalidad": "repaso",
-      "pregunta": "Según el artículo 130 de la Ley 7/1985 (LBRL), ¿cuál de los siguientes cargos tiene la consideración de órgano superior municipal?",
-      "opciones": [
-        "El titular de la asesoría jurídica.",
-        "El interventor general municipal.",
-        "El Alcalde.",
-        "El Secretario general del Pleno."
-      ],
-      "indice_correcta": 2,
-      "explicacion": "Según el artículo 130 de la Ley 7/1985 (LBRL), el Alcalde es un órgano superior municipal."
     },
     {
       "id": 1256,

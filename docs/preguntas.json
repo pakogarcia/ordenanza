@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-29 19:13 UTC",
-  "total_preguntas": 1191,
+  "actualizado_utc": "2026-12-30 07:48 UTC",
+  "total_preguntas": 1199,
   "temas": [
     {
       "tema_id": 1,
@@ -22,7 +22,7 @@
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 115
+      "total": 119
     },
     {
       "tema_id": 5,
@@ -67,7 +67,7 @@
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 29
+      "total": 33
     },
     {
       "tema_id": 14,
@@ -76,6 +76,134 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1303,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 3 (parte 2)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba (art. 3.2), ¿qué tipo de emergencia se caracteriza por superar la capacidad de los medios propios y precisar ayuda exterior?",
+      "opciones": [
+        "Emergencia general",
+        "Alerta de seguridad",
+        "Emergencia parcial",
+        "Conato de emergencia"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El Artículo 3 (parte 2) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba define la emergencia general como aquella que supera los medios propios y precisa ayuda exterior."
+    },
+    {
+      "id": 1302,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 48 (parte 2)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 48 (parte 2) del TREBEP, ¿qué característica tiene el permiso por lactancia de un hijo menor de doce meses para los funcionarios?",
+      "opciones": [
+        "Es un permiso que solo puede pedir la madre.",
+        "Es un derecho transferible al otro progenitor.",
+        "Solo se puede disfrutar si ambos trabajan.",
+        "Es un derecho individual e intransferible."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "El artículo 48 (parte 2) del TREBEP establece que el permiso por lactancia es un derecho individual de los funcionarios, sin que pueda transferirse su ejercicio al otro progenitor."
+    },
+    {
+      "id": 1301,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 23)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿qué debe hacer si se encuentra atrapado por el fuego en un recinto?",
+      "opciones": [
+        "Abrir completamente todas las ventanas para ventilar la zona",
+        "Mantener la calma y regresar al recinto seguro libre de humo",
+        "Tratar de huir inmediatamente corriendo por las vías con humo",
+        "Mantener el sistema de climatización encendido al máximo"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, si está atrapado debe mantener la calma y regresar al recinto libre de humo."
+    },
+    {
+      "id": 1300,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 20)",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Artículo 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, si se presenta una situación de emergencia, ¿en qué persona recae siempre la decisión de evacuar el centro?",
+      "opciones": [
+        "En el Ordenanza de mayor antigüedad.",
+        "En el personal de mantenimiento.",
+        "En cualquier empleado público presente.",
+        "En el Jefe/a de Emergencia."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Artículo 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, la decisión de proceder a la evacuación recae siempre en el Jefe/a de Emergencia."
+    },
+    {
+      "id": 1299,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 5 (parte 3)",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 5 (parte 3) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, señale la afirmación INCORRECTA sobre las actuaciones ante un incendio:",
+      "opciones": [
+        "Si está solo, debe dar aviso al Jefe de Emergencias antes de atacar el fuego.",
+        "Se debe iniciar la extinción en solitario si el conato es muy pequeño.",
+        "Se actuará siempre con ayuda de otra persona, nunca en solitario.",
+        "Cierre siempre las puertas y ventanas antes de salir del recinto."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 5 (parte 3) del Plan de Emergencias y Autoprotección, nunca se debe actuar en solitario al usar extintores; siempre se requiere ayuda."
+    },
+    {
+      "id": 1298,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 6)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 49 (parte 6) del TREBEP, ¿qué derecho asiste a los funcionarios una vez finalizado el permiso por nacimiento o adopción?",
+      "opciones": [
+        "Cambiar de destino de manera preferente en su unidad de trabajo.",
+        "Solicitar un mes de vacaciones adicionales de forma obligatoria.",
+        "Reintegrarse a su puesto en condiciones no menos favorables que antes.",
+        "Percibir una indemnización económica extraordinaria por su ausencia."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el Artículo 49 del TREBEP, los funcionarios tienen derecho a reintegrarse a su puesto en condiciones no menos favorables tras estos permisos."
+    },
+    {
+      "id": 1297,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 48 (parte 3)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 48 del TREBEP, ¿cuántos días al año corresponden por el permiso de asuntos particulares para el personal funcionario?",
+      "opciones": [
+        "Seis días al año",
+        "Tres días al año",
+        "Quince días al año",
+        "Diez días al año"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 48.k del TREBEP, los funcionarios tienen derecho a seis días al año por asuntos particulares."
+    },
+    {
+      "id": 1296,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 10)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 49 (parte 10) de el TREBEP (Estatuto Básico del Empleado Público), ¿qué derecho se reconoce a los funcionarios que hayan sufrido daños físicos o psíquicos como consecuencia de la actividad terrorista?",
+      "opciones": [
+        "Excedencia forzosa con reserva de un puesto superior.",
+        "Reducción de jornada o reordenación del tiempo de trabajo.",
+        "Jubilación anticipada obligatoria con el cien por cien.",
+        "Traslado inmediato a cualquier localidad sin vacantes."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 49 (parte 10) del TREBEP, las víctimas del terrorismo tienen derecho a la reducción de jornada o reordenación del tiempo de trabajo."
+    },
     {
       "id": 1295,
       "tema_id": 4,

@@ -1,18 +1,18 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-31 13:58 UTC",
-  "total_preguntas": 1237,
+  "actualizado_utc": "2026-12-31 19:13 UTC",
+  "total_preguntas": 1247,
   "temas": [
     {
       "tema_id": 1,
       "nombre": "Tema 1 · Constitución Española",
-      "total": 302
+      "total": 303
     },
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 217
+      "total": 221
     },
     {
       "tema_id": 3,
@@ -67,15 +67,175 @@
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 46
+      "total": 50
     },
     {
       "tema_id": 14,
       "nombre": "Tema 14 · Manipulación Manual de Cargas",
-      "total": 14
+      "total": 15
     }
   ],
   "preguntas": [
+    {
+      "id": 1352,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 16)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ante un accidente de origen eléctrico, ¿qué actuación debe realizarse en primer lugar?",
+      "opciones": [
+        "Cortar inmediatamente el suministro de energía eléctrica.",
+        "Retirar al afectado tocándolo directamente con las manos.",
+        "Utilizar agua para extinguir el posible conato de incendio.",
+        "Avisar a los servicios sanitarios sin apagar la corriente."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 4 del Plan de Emergencias y Autoprotección del Ayto. de Córdoba, ante un accidente eléctrico debe cortarse inmediatamente el suministro."
+    },
+    {
+      "id": 1351,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 17 (parte 3)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 17 de la Ley 7/1985 (LBRL), ¿cómo funciona el Consejo de Empadronamiento?",
+      "opciones": [
+        "Solo en Comisión permanente",
+        "En Junta General y Ponencia",
+        "Únicamente en Pleno",
+        "En Pleno y en Comisión"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el artículo 17 de la Ley 7/1985 (LBRL), el Consejo funcionará en Pleno y en Comisión."
+    },
+    {
+      "id": 1350,
+      "tema_id": 1,
+      "tema": "Tema 1 · Constitución Española",
+      "articulo": "Artículo 154",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 154 de la Constitución Española, ¿quién dirige la Administración del Estado en el territorio de una Comunidad Autónoma?",
+      "opciones": [
+        "El Delegado provincial de cada ministerio.",
+        "Un Delegado nombrado por el Gobierno.",
+        "El Presidente de la Comunidad Autónoma.",
+        "El Consejo de Gobierno autonómico."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 154 de la Constitución Española, un Delegado nombrado por el Gobierno dirige la Administración del Estado en el territorio autonómico."
+    },
+    {
+      "id": 1349,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 21 (parte 3)",
+      "modalidad": "repaso",
+      "pregunta": "Conforme al art. 21.3 de la Ley 7/1985 (LBRL), ¿en qué órgano puede delegar el Alcalde el ejercicio de las atribuciones contempladas en el párrafo j)?",
+      "opciones": [
+        "En la Junta de Gobierno Local.",
+        "En los Tenientes de Alcalde.",
+        "En la Comisión Informativa.",
+        "En el Pleno del Ayuntamiento."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 21.3 de la Ley 7/1985 (LBRL), el Alcalde podrá delegar en la Junta de Gobierno Local el ejercicio de las atribuciones del párrafo j)."
+    },
+    {
+      "id": 1348,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 13 (parte 4)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 13 de la Ley 7/1985 (LBRL), ¿cómo debe ser aprobado el convenio de fusión de municipios?",
+      "opciones": [
+        "Por mayoría simple de cada uno de los plenos fusionados.",
+        "Por mayoría absoluta de la Diputación provincial.",
+        "Por unanimidad de los miembros de las corporaciones.",
+        "Por mayoría de dos tercios de la Comunidad Autónoma."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al artículo 13 de la Ley 7/1985 (LBRL), el convenio de fusión se aprueba por mayoría simple de cada Pleno."
+    },
+    {
+      "id": 1347,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 2)",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Artículo 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿cómo se denomina el nivel de alarma correspondiente a una situación de conato de emergencia?",
+      "opciones": [
+        "Alerta",
+        "Alarma general",
+        "Alarma local",
+        "Emergencia parcial"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 4 del Plan de Emergencias y Autoprotección del Ayto. de Córdoba, el conato de emergencia (nivel 1) corresponde a la ALERTA."
+    },
+    {
+      "id": 1346,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 5 (parte 2)",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 5 (parte 2) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, señale la afirmación INCORRECTA sobre el Equipo de Intervención (EI):",
+      "opciones": [
+        "Su función principal es actuar sobre el foco de la emergencia hasta ayuda externa.",
+        "Debe asumir el mando total y la dirección de los servicios de bomberos.",
+        "Colaborará en la evacuación pero sin poner nunca su vida en peligro.",
+        "Debe seguir en todo momento las órdenes del Jefe o Jefa de Emergencias."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 5 (parte 2) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, el EI actúa hasta la llegada de la ayuda externa, sin asumir la dirección de los bomberos."
+    },
+    {
+      "id": 1345,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 6 (parte 2)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 6 (parte 2) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿qué distancia mínima debe dejarse libre por debajo de luminarias y detectores en almacenamientos?",
+      "opciones": [
+        "1,5 metros de distancia libre",
+        "0,5 metros de distancia libre",
+        "1 metro de distancia libre",
+        "2 metros de distancia libre"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al Artículo 6 (parte 2) del Plan de Emergencias del Ayuntamiento de Córdoba, en almacenamientos hay que dejar libre 1 metro por debajo de luminarias y detectores."
+    },
+    {
+      "id": 1344,
+      "tema_id": 14,
+      "tema": "Tema 14 · Manipulación Manual de Cargas",
+      "articulo": "Artículo 6 (parte 6)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 6 (parte 6) del RD 487/1997 sobre Manipulación Manual de Cargas, las medidas correctoras prioritarias se deben cumplimentar exclusivamente ante:",
+      "opciones": [
+        "La superación de factores restrictivos.",
+        "Cualquier tipo de carga pesada.",
+        "Una jornada laboral menor a diez metros.",
+        "Un riesgo no tolerable."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Artículo 6 (parte 6) del RD 487/1997, las medidas correctoras se deben cumplimentar solo ante un riesgo no tolerable."
+    },
+    {
+      "id": 1343,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 99 (parte 3)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 99.3 de la Ley 7/1985 (LBRL), ¿a qué administración queda reservada en todo caso la facultad disciplinaria de separación definitiva del servicio?",
+      "opciones": [
+        "Al Tribunal Constitucional.",
+        "A la Comunidad Autónoma.",
+        "A la Administración del Estado.",
+        "A la propia Corporación Local."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 99.3 de la Ley 7/1985 (LBRL), la destitución y separación definitiva del servicio queda reservada a la Administración del Estado."
+    },
     {
       "id": 1342,
       "tema_id": 4,

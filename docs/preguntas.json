@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-31 07:48 UTC",
-  "total_preguntas": 1226,
+  "actualizado_utc": "2026-12-31 13:58 UTC",
+  "total_preguntas": 1237,
   "temas": [
     {
       "tema_id": 1,
@@ -12,7 +12,7 @@
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 215
+      "total": 217
     },
     {
       "tema_id": 3,
@@ -22,12 +22,12 @@
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 125
+      "total": 127
     },
     {
       "tema_id": 5,
       "nombre": "Tema 5 · Convenio Colectivo Ayto. Córdoba",
-      "total": 36
+      "total": 37
     },
     {
       "tema_id": 6,
@@ -47,7 +47,7 @@
     {
       "tema_id": 9,
       "nombre": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
-      "total": 45
+      "total": 46
     },
     {
       "tema_id": 10,
@@ -62,12 +62,12 @@
     {
       "tema_id": 12,
       "nombre": "Tema 12 · Máquinas de Reprografía y Papel",
-      "total": 118
+      "total": 119
     },
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 42
+      "total": 46
     },
     {
       "tema_id": 14,
@@ -76,6 +76,182 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1342,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 89 (parte 2)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 89 del TREBEP, ¿cuál es la duración máxima del período de excedencia que tienen derecho los funcionarios para el cuidado de cada hijo?",
+      "opciones": [
+        "Un período máximo de un año improrrogable.",
+        "Un período de duración no superior a dos años.",
+        "Un período de duración no superior a tres años.",
+        "Un período máximo de cinco años continuados."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 89 del TREBEP, los funcionarios tienen derecho a una excedencia de hasta tres años para el cuidado de cada hijo."
+    },
+    {
+      "id": 1341,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 4)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 4 (parte 4) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ante una situación de Alarma General, ¿qué debe hacer con los ascensores?",
+      "opciones": [
+        "No debe usar los ascensores.",
+        "Utilizarlos únicamente si es estrictamente necesario.",
+        "Esperar a que el ascensor baje a la planta baja de forma automática.",
+        "Usarlos exclusivamente para evacuar a personas con movilidad reducida."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Artículo 4 (parte 4) del Plan de Emergencias y Autoprotección de Córdoba, en caso de Alarma General no debe usar los ascensores."
+    },
+    {
+      "id": 1340,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 25 (parte 3)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 25 (parte 3) de la Ley 7/1985 de Bases del Régimen Local (LBRL), antes de atribuir competencias a los municipios, ¿qué debe ponderarse específicamente?",
+      "opciones": [
+        "La extensión territorial del municipio.",
+        "El número de empleados públicos.",
+        "La capacidad de gestión de la entidad local.",
+        "El presupuesto anual disponible."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al Artículo 25 (parte 3) de la Ley 7/1985 de Bases del Régimen Local (LBRL), debe realizarse una ponderación específica de la capacidad de gestión."
+    },
+    {
+      "id": 1339,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 7)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, si se oculta en un lugar cerrado ante un incidente, ¿qué debe hacer con su teléfono móvil?",
+      "opciones": [
+        "Apagarlo y entregarlo a la policía",
+        "Mantenerlo encendido con sonido alto",
+        "Llamar inmediatamente a urgencias",
+        "Silenciarlo para no revelar su presencia"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 4 del Plan de Emergencias y Autoprotección del Ayto. de Córdoba, debe silenciar el teléfono móvil para no revelar su presencia."
+    },
+    {
+      "id": 1338,
+      "tema_id": 12,
+      "tema": "Tema 12 · Máquinas de Reprografía y Papel",
+      "articulo": "Fragmento 32",
+      "modalidad": "repaso",
+      "pregunta": "Respecto al uso de las máquinas destructoras de papel en las oficinas, ¿cuál es la velocidad de funcionamiento habitual que pueden alcanzar?",
+      "opciones": [
+        "Entre 20 y 35 metros por minuto.",
+        "Entre 40 y 60 metros por minuto.",
+        "Entre 6 y 15 metros por minuto.",
+        "Entre 1 y 5 metros por minuto."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según la normativa interna sobre uso de maquinaria de oficina, las destructoras funcionan habitualmente entre 6 y 15 metros por minuto."
+    },
+    {
+      "id": 1337,
+      "tema_id": 5,
+      "tema": "Tema 5 · Convenio Colectivo Ayto. Córdoba",
+      "articulo": "Artículo 12",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 12 del Convenio Colectivo del Ayuntamiento de Córdoba, ¿qué es la Relación de Puestos de Trabajo (R.P.T.)?",
+      "opciones": [
+        "Un registro exclusivo para el personal funcionario de carrera.",
+        "La plantilla provisional de los cargos de confianza electos.",
+        "El presupuesto anual aprobado por el Pleno de la corporación.",
+        "Un instrumento técnico de ordenación de los efectivos de personal."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "La RPT es el instrumento técnico para la ordenación de efectivos de personal (art. 12 del Convenio Colectivo del Ayuntamiento de Córdoba)."
+    },
+    {
+      "id": 1336,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 87 (parte 2)",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 87.2 del TREBEP, ¿qué retribuciones percibe un funcionario en situación de servicios especiales?",
+      "opciones": [
+        "Únicamente las retribuciones básicas de su categoría.",
+        "Las del puesto o cargo que desempeñen, más sus trienios.",
+        "Ninguna retribución mientras dure dicha situación.",
+        "Las de su puesto de origen y las del nuevo cargo juntas."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al art. 87.2 del TREBEP, perciben las retribuciones del puesto que desempeñen y los trienios reconocidos."
+    },
+    {
+      "id": 1335,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 8 (parte 2)",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 8 (parte 2) de el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, señale la afirmación INCORRECTA sobre la actuación ante un paquete sospechoso:",
+      "opciones": [
+        "No se debe abrir, manipular ni vaciar el sobre o paquete sospechoso.",
+        "Se debe utilizar desinfectantes para la piel tras ducharse con agua y jabón.",
+        "Debe llamar inmediatamente al Jefe/a de Emergencia de la instalación.",
+        "Si hay sospecha de artefacto explosivo, hay que abrir las puertas y ventanas."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Artículo 8 (parte 2) del Plan de Emergencias: se indica ducharse con agua y jabón pero NO utilizar desinfectantes para la piel."
+    },
+    {
+      "id": 1334,
+      "tema_id": 9,
+      "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
+      "articulo": "Artículo 3 (parte 4)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 3 de la Ley 13/2007 de Violencia de Género en Andalucía, ¿cómo se define aquella violencia ejercida sobre los hijos e hijas utilizada como instrumento para dañar a la mujer?",
+      "opciones": [
+        "Violencia vicaria",
+        "Ciberviolencia",
+        "Violencia de control",
+        "Violencia familiar indirecta"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al Artículo 3 (parte 4) de la Ley 13/2007, la violencia vicaria es la ejercida sobre los hijos e hijas para dañar a la mujer."
+    },
+    {
+      "id": 1333,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 92 bis (parte 4)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 92 bis de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué órgano es competente para imponer sanciones por faltas leves a los funcionarios con habilitación de carácter nacional?",
+      "opciones": [
+        "El Ministro de Hacienda y Administraciones Públicas",
+        "La Comunidad Autónoma",
+        "La Administración del Estado",
+        "El órgano local competente"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 92 bis de la Ley 7/1985 (LBRL), el órgano local competente impondrá las sanciones por faltas leves."
+    },
+    {
+      "id": 1332,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 8)",
+      "modalidad": "directa",
+      "pregunta": "Según el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba (Art. 4, parte 8), ¿cómo se deben tratar inicialmente las llamadas sobre amenazas de bomba?",
+      "opciones": [
+        "Se considerarán falsas salvo aviso por escrito de la policía.",
+        "Se descartarán directamente por ser bromas habitualmente.",
+        "Todas serán consideradas seriamente hasta comprobar su veracidad.",
+        "Se ignorarán si provienen de números ocultos o desconocidos."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el Plan de Emergencias y Autoprotección del Ayto. de Córdoba (Art. 4), toda llamada de amenaza debe considerarse seria hasta verificarla."
+    },
     {
       "id": 1331,
       "tema_id": 13,

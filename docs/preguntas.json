@@ -1,18 +1,18 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-30 23:28 UTC",
-  "total_preguntas": 1213,
+  "actualizado_utc": "2026-12-31 07:48 UTC",
+  "total_preguntas": 1226,
   "temas": [
     {
       "tema_id": 1,
       "nombre": "Tema 1 · Constitución Española",
-      "total": 301
+      "total": 302
     },
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 212
+      "total": 215
     },
     {
       "tema_id": 3,
@@ -22,17 +22,17 @@
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 124
+      "total": 125
     },
     {
       "tema_id": 5,
       "nombre": "Tema 5 · Convenio Colectivo Ayto. Córdoba",
-      "total": 35
+      "total": 36
     },
     {
       "tema_id": 6,
       "nombre": "Tema 6 · LO 3/2007 de Igualdad",
-      "total": 112
+      "total": 113
     },
     {
       "tema_id": 7,
@@ -47,7 +47,7 @@
     {
       "tema_id": 9,
       "nombre": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
-      "total": 44
+      "total": 45
     },
     {
       "tema_id": 10,
@@ -62,20 +62,228 @@
     {
       "tema_id": 12,
       "nombre": "Tema 12 · Máquinas de Reprografía y Papel",
-      "total": 117
+      "total": 118
     },
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 39
+      "total": 42
     },
     {
       "tema_id": 14,
       "nombre": "Tema 14 · Manipulación Manual de Cargas",
-      "total": 13
+      "total": 14
     }
   ],
   "preguntas": [
+    {
+      "id": 1331,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 15)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 4 (parte 15) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿cómo debe activarse exclusivamente la señal de alarma general?",
+      "opciones": [
+        "Mediante llamada telefónica previa a los servicios de bomberos.",
+        "Desde cualquier pulsador manual situado en el edificio municipal.",
+        "Directamente por cualquier empleado público que detecte el fuego.",
+        "En la central de alarmas y con autorización del Jefe/a de Emergencias."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 4 del Plan de Emergencias del Ayto. de Córdoba, la alarma general sólo debe activarse en la central de alarmas con autorización del Jefe/a de Emergencias."
+    },
+    {
+      "id": 1330,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 5 (parte 4)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 5 (parte 4) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿qué debe hacer si es avisado de un confinamiento?",
+      "opciones": [
+        "Mantenerse en el interior y avisar a los usuarios.",
+        "Salir a comprobar los accesos exteriores.",
+        "Abandonar inmediatamente el recinto municipal.",
+        "Llamar al servicio de emergencias y marchar."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Artículo 5 (parte 4) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba."
+    },
+    {
+      "id": 1329,
+      "tema_id": 9,
+      "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
+      "articulo": "Artículo 8 (parte 2)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 8 de la Ley 13/2007 de Protección contra la Violencia de Género en Andalucía, ¿cuál debe ser el público objetivo preferente de las campañas específicas de sensibilización?",
+      "opciones": [
+        "Los profesionales sanitarios.",
+        "Las personas jóvenes.",
+        "Los empleados públicos.",
+        "Las personas mayores."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 8 de la Ley 13/2007 de Andalucía, se establece que las campañas de sensibilización deben tener como público objetivo a las personas jóvenes."
+    },
+    {
+      "id": 1328,
+      "tema_id": 1,
+      "tema": "Tema 1 · Constitución Española",
+      "articulo": "Artículo 155",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 155 de la Constitución Española, para que el Gobierno adopte medidas ante el incumplimiento de una Comunidad Autónoma, ¿qué mayoría del Senado se requiere?",
+      "opciones": [
+        "Mayoría absoluta del Senado.",
+        "Tres quintos de los miembros del Senado.",
+        "Mayoría de dos tercios del Senado.",
+        "Mayoría simple del Senado."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el artículo 155 de la Constitución Española, se requiere la aprobación por mayoría absoluta del Senado."
+    },
+    {
+      "id": 1327,
+      "tema_id": 12,
+      "tema": "Tema 12 · Máquinas de Reprografía y Papel",
+      "articulo": "Fragmento 15",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre el funcionamiento de las multicopistas, ¿cómo se denomina también al cliché utilizado para reproducir imágenes o textos?",
+      "opciones": [
+        "Master",
+        "Sistema de entintado",
+        "Bandeja de salida",
+        "Punzón"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "El texto sobre el funcionamiento de las multicopistas define el cliché, también llamado Master, como la superficie o relieve donde está la imagen a reproducir."
+    },
+    {
+      "id": 1326,
+      "tema_id": 14,
+      "tema": "Tema 14 · Manipulación Manual de Cargas",
+      "articulo": "Artículo 3",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 3 del RD 487/1997 sobre Manipulación Manual de Cargas, si el empresario logra evitar dicha manipulación mediante equipos mecánicos:",
+      "opciones": [
+        "Debe duplicar la evaluación de riesgos trimestralmente.",
+        "Debe constituir un comité de seguridad y salud específico.",
+        "Está obligado a solicitar una autorización ministerial.",
+        "No necesita realizar la evaluación de riesgos."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 3 del RD 487/1997, si el empresario logra evitar la manipulación manual, no necesita evaluarla."
+    },
+    {
+      "id": 1325,
+      "tema_id": 6,
+      "tema": "Tema 6 · LO 3/2007 de Igualdad",
+      "articulo": "Artículo 16",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 16 de la Ley Orgánica 3/2007 de Igualdad, ¿cómo procurarán actuar los Poderes Públicos en los nombramientos de cargos de responsabilidad?",
+      "opciones": [
+        "Garantizando una representación exclusiva de mujeres en la dirección.",
+        "Atendiendo al principio de presencia equilibrada de mujeres y hombres.",
+        "Siguiendo estrictamente criterios de antigüedad en el empleo público.",
+        "Aplicando un sistema de rotación obligatoria cada dos años."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Los Poderes Públicos procurarán atender al principio de presencia equilibrada de mujeres y hombres (Art. 16 Ley Orgánica 3/2007)."
+    },
+    {
+      "id": 1324,
+      "tema_id": 5,
+      "tema": "Tema 5 · Convenio Colectivo Ayto. Córdoba",
+      "articulo": "Artículo 8",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 8 de el Convenio Colectivo del Ayuntamiento de Córdoba, ¿con qué antelación mínima deben comunicarse las modificaciones sustanciales de condiciones de trabajo a los representantes de los empleados?",
+      "opciones": [
+        "Al menos con quince días de antelación.",
+        "Con un mes natural de antelación.",
+        "Con cuarenta y ocho horas de antelación.",
+        "Con diez días hábiles de antelación."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al Artículo 8 de el Convenio Colectivo del Ayuntamiento de Córdoba, deben comunicarse al menos con quince días de antelación."
+    },
+    {
+      "id": 1323,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 3)",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 49.3 del TREBEP, el permiso de dos semanas para el cuidado del menor hasta los ocho años, ¿tiene carácter transferible entre las personas progenitoras?",
+      "opciones": [
+        "Sí, siempre que lo autorice la jefatura de servicio.",
+        "Sí, puede transferirse libremente entre ambos progenitores.",
+        "Solo en los supuestos de monoparentalidad y familia numerosa.",
+        "No, constituye un derecho individual y no puede transferirse."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al art. 49.3 del TREBEP, este permiso es un derecho individual sin que pueda transferirse su ejercicio."
+    },
+    {
+      "id": 1322,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 123 (parte 2)",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 123 de la Ley 7/1985 (LBRL), señale cuál de las siguientes competencias NO corresponde aprobar al Pleno municipal:",
+      "opciones": [
+        "La expedición directa e individual de licencias de obras menores",
+        "La adopción o modificación de la bandera, enseña o escudo",
+        "La aprobación inicial del planeamiento general urbanístico",
+        "La aprobación de los presupuestos y de la plantilla de personal"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Conforme al art. 123 de la Ley 7/1985 (LBRL), la expedición de licencias de obras no es competencia del Pleno."
+    },
+    {
+      "id": 1321,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 92 bis (parte 2)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 92 bis de la Ley 7/1985 (LBRL), ¿cuál es el sistema normal de provisión de puestos de trabajo para los funcionarios con habilitación nacional?",
+      "opciones": [
+        "La adscripción provisional",
+        "El concurso de méritos",
+        "La libre designación",
+        "El nombramiento interino"
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 92 bis de la Ley 7/1985 (LBRL), el concurso será en todo caso el sistema normal de provisión de puestos de trabajo."
+    },
+    {
+      "id": 1320,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 27 (parte 2)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 27 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿qué requiere la efectividad de la delegación de competencias en el Municipio?",
+      "opciones": [
+        "Su aprobación por mayoría absoluta del Pleno",
+        "La autorización previa del Consejo de Ministros",
+        "Su aceptación por el Municipio interesado",
+        "Su publicación en el BOE sin más trámites"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 27.5 de la Ley 7/1985 (LBRL), la efectividad de la delegación requerirá su aceptación por el Municipio interesado."
+    },
+    {
+      "id": 1319,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 6)",
+      "modalidad": "directa",
+      "pregunta": "Según el Plan de Emergencias del Ayuntamiento de Córdoba (art. 4), ante un bulto u objeto sospechoso en el centro de trabajo, ¿qué se debe hacer?",
+      "opciones": [
+        "Llevarlo directamente al despacho del Alcalde",
+        "Manipularlo con cuidado para comprobar su contenido",
+        "Guardarlo en una dependencia cerrada y segura",
+        "No manipularlo y alertar inmediatamente a seguridad"
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 4 del Plan de Emergencias del Ayto. de Córdoba, ante un objeto sospechoso no debe manipularse y hay que alertar de inmediato."
+    },
     {
       "id": 1318,
       "tema_id": 13,

@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2027-01-01 07:47 UTC",
-  "total_preguntas": 1258,
+  "actualizado_utc": "2027-01-01 13:57 UTC",
+  "total_preguntas": 1270,
   "temas": [
     {
       "tema_id": 1,
@@ -12,7 +12,7 @@
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 222
+      "total": 225
     },
     {
       "tema_id": 3,
@@ -22,12 +22,12 @@
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 129
+      "total": 132
     },
     {
       "tema_id": 5,
       "nombre": "Tema 5 · Convenio Colectivo Ayto. Córdoba",
-      "total": 37
+      "total": 38
     },
     {
       "tema_id": 6,
@@ -47,7 +47,7 @@
     {
       "tema_id": 9,
       "nombre": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
-      "total": 48
+      "total": 49
     },
     {
       "tema_id": 10,
@@ -62,20 +62,212 @@
     {
       "tema_id": 12,
       "nombre": "Tema 12 · Máquinas de Reprografía y Papel",
-      "total": 119
+      "total": 120
     },
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 55
+      "total": 57
     },
     {
       "tema_id": 14,
       "nombre": "Tema 14 · Manipulación Manual de Cargas",
-      "total": 15
+      "total": 16
     }
   ],
   "preguntas": [
+    {
+      "id": 1375,
+      "tema_id": 12,
+      "tema": "Tema 12 · Máquinas de Reprografía y Papel",
+      "articulo": "Fragmento 38",
+      "modalidad": "repaso",
+      "pregunta": "Según el Temario de Porteros y Subalternos del Ayuntamiento de Córdoba (Tema 12), ¿qué característica principal define al material denominado papel tissue?",
+      "opciones": [
+        "Su uso exclusivo para la impresión de periódicos diarios.",
+        "Su rigidez extrema y producción en rollos metálicos.",
+        "Su absorbencia y suavidad.",
+        "Su gran resistencia y bajísima calidad de impresión."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al Temario de Porteros y Subalternos del Ayto. de Córdoba (Tema 12), el papel tissue se caracteriza principalmente por su absorbencia y suavidad."
+    },
+    {
+      "id": 1374,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 16 (parte 3)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 16 de la Ley 7/1985 (LBRL), ¿qué ocurre con los datos de aportación voluntaria del Padrón Municipal?",
+      "opciones": [
+        "Podrán cederse para fines estadísticos oficiales.",
+        "Podrán cederse únicamente con autorización judicial previa.",
+        "No serán susceptibles de cesión en ningún caso.",
+        "Se cederán libremente a cualquier Administración pública."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 16 de la Ley 7/1985 (LBRL), los datos de aportación voluntaria no serán susceptibles de cesión en ningún caso."
+    },
+    {
+      "id": 1373,
+      "tema_id": 9,
+      "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
+      "articulo": "Artículo 3 (parte 2)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 3 de la Ley 13/2007 de Protección contra la Violencia de Género en Andalucía, ¿qué se entiende por violencia económica?",
+      "opciones": [
+        "El uso de fuerza física para obtener dinero de la víctima.",
+        "La privación intencionada y no justificada legalmente de recursos económicos.",
+        "El control exclusivo de las cuentas bancarias por parte de la mujer.",
+        "La prohibición de que la mujer trabaje en el sector público."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "La violencia económica incluye la privación intencionada y no justificada de recursos para el bienestar de la víctima o sus dependientes, según el Artículo 3 de la Ley 13/2007."
+    },
+    {
+      "id": 1372,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 10",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 10 de el TREBEP (Estatuto Básico del Empleado Público), ¿cuál es el plazo máximo de duración previsto para la ejecución de programas de carácter temporal?",
+      "opciones": [
+        "Tres meses, ampliable a seis.",
+        "Seis meses, ampliable a nueve.",
+        "Tres años, ampliable hasta doce meses más.",
+        "Cuatro años fijos sin ampliación."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 10 de el TREBEP (Estatuto Básico del Empleado Público), los programas temporales no podrán durar más de tres años, ampliables hasta doce meses."
+    },
+    {
+      "id": 1371,
+      "tema_id": 5,
+      "tema": "Tema 5 · Convenio Colectivo Ayto. Córdoba",
+      "articulo": "Artículo 17",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 17 de el Convenio Colectivo del Ayuntamiento de Córdoba, ¿en qué plazo debe ser convocada la Mesa de Contratación y Empleo a instancias de la Corporación o del Comité?",
+      "opciones": [
+        "En el plazo de 2 días hábiles.",
+        "En el plazo de 15 días.",
+        "En el plazo de 4 días naturales.",
+        "En el plazo de 4 días."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al Artículo 17 de el Convenio Colectivo del Ayuntamiento de Córdoba, la Mesa de Contratación será convocada en el plazo de 4 días."
+    },
+    {
+      "id": 1370,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 135",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 135 de la Ley 7/1985 (LBRL), ¿qué órgano municipal de los municipios de gran población está facultado para crear un órgano de gestión tributaria?",
+      "opciones": [
+        "La Junta de Gobierno Local",
+        "El Alcalde o Alcaldesa",
+        "El Pleno del Ayuntamiento",
+        "El Organismo de Gestión Tributaria"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El Pleno de los ayuntamientos de los municipios de gran población puede crear este órgano según el art. 135 de la Ley 7/1985 (LBRL)."
+    },
+    {
+      "id": 1369,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 5 (parte 3)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, art. 5 (parte 3), al iniciar la extinción de un incendio con extintores portátiles:",
+      "opciones": [
+        "Solo se puede actuar si lo autoriza el Jefe de mantenimiento.",
+        "Se actuará siempre con ayuda de otra persona, nunca en solitario.",
+        "Se actuará de forma individual para ser más rápidos.",
+        "Se puede actuar en solitario si el fuego es muy pequeño."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el art. 5 del Plan de Emergencias del Ayto. de Córdoba, ante un incendio se actuará siempre con ayuda de otra persona, nunca en solitario."
+    },
+    {
+      "id": 1368,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 89 (parte 3)",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 89 del TREBEP, una funcionaria víctima de violencia de género que solicita excedencia, ¿durante cuánto tiempo tiene derecho a percibir sus retribuciones íntegras?",
+      "opciones": [
+        "Durante los seis primeros meses de excedencia",
+        "Durante el primer año de excedencia concedida",
+        "Durante los dos primeros meses de excedencia",
+        "Durante todo el periodo que dure la excedencia"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al art. 89.5 del TREBEP, durante los dos primeros meses tiene derecho a percibir sus retribuciones íntegras."
+    },
+    {
+      "id": 1367,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 6 (parte 3)",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 6 (parte 3) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, señale la afirmación INCORRECTA sobre las normas de evacuación:",
+      "opciones": [
+        "Deje los equipos de trabajo que esté utilizando en una posición segura.",
+        "Durante la evacuación, puede correr y gritar si la situación es muy urgente.",
+        "En caso de evacuación, no debe utilizar bajo ningún concepto el ascensor.",
+        "Una vez en el punto de reunión, permanezca allí hasta recibir instrucciones."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "El art. 6 del Plan de Emergencias indica expresamente que no se debe correr ni gritar, según el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba."
+    },
+    {
+      "id": 1366,
+      "tema_id": 14,
+      "tema": "Tema 14 · Manipulación Manual de Cargas",
+      "articulo": "Artículo 6 (parte 3)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 6 del RD 487/1997 sobre Manipulación Manual de Cargas, ¿cuál es el peso máximo recomendado en la postura sentada en zona próxima al tronco?",
+      "opciones": [
+        "Hasta 5 kg",
+        "Hasta 25 kg",
+        "Hasta 10 kg",
+        "Hasta 15 kg"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 6 del RD 487/1997 sobre Manipulación Manual de Cargas, en postura sentada el límite es un máximo de 5 kg."
+    },
+    {
+      "id": 1365,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 13 (parte 2)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 13 de la Ley 7/1985 (LBRL), ¿durante cuántos años tendrá preferencia en subvenciones un municipio fusionado?",
+      "opciones": [
+        "Durante los tres primeros años.",
+        "Durante los diez primeros años.",
+        "Durante el primer año exclusivamente.",
+        "Durante, al menos, los cinco primeros años."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 13 de la Ley 7/1985 (LBRL), tendrá preferencia al menos los cinco primeros años desde el convenio."
+    },
+    {
+      "id": 1364,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 9)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 49 del TREBEP, ante situaciones de gran discapacidad que requieran cuidados permanentes, ¿qué pueden hacer excepcionalmente ambos progenitores?",
+      "opciones": [
+        "Compartir el porcentaje de reducción de jornada hasta el máximo del 100%.",
+        "Ampliar su jornada laboral ordinaria cobrando un plus de especialidad.",
+        "Renunciar a su actividad laboral de forma indefinida y voluntaria.",
+        "Cobrar el doble de retribuciones durante todo el permiso por cuidado."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 49 del TREBEP, excepcionalmente se puede compartir el porcentaje de reducción de jornada hasta el 100% en gran discapacidad."
+    },
     {
       "id": 1363,
       "tema_id": 4,

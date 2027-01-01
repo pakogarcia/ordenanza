@@ -1,8 +1,8 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2026-12-31 19:13 UTC",
-  "total_preguntas": 1247,
+  "actualizado_utc": "2027-01-01 07:47 UTC",
+  "total_preguntas": 1258,
   "temas": [
     {
       "tema_id": 1,
@@ -12,7 +12,7 @@
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 221
+      "total": 222
     },
     {
       "tema_id": 3,
@@ -22,7 +22,7 @@
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 127
+      "total": 129
     },
     {
       "tema_id": 5,
@@ -32,7 +32,7 @@
     {
       "tema_id": 6,
       "nombre": "Tema 6 · LO 3/2007 de Igualdad",
-      "total": 113
+      "total": 114
     },
     {
       "tema_id": 7,
@@ -47,7 +47,7 @@
     {
       "tema_id": 9,
       "nombre": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
-      "total": 46
+      "total": 48
     },
     {
       "tema_id": 10,
@@ -67,7 +67,7 @@
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 50
+      "total": 55
     },
     {
       "tema_id": 14,
@@ -76,6 +76,182 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1363,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 4)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 49 del TREBEP, ¿cuál es la duración del permiso del progenitor diferente de la madre biológica por nacimiento?",
+      "opciones": [
+        "Treinta y dos semanas.",
+        "Diecinueve semanas.",
+        "Dieciséis semanas.",
+        "Veinticuatro semanas."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 49 del TREBEP, el permiso del progenitor diferente de la madre biológica tiene una duración de diecinueve semanas."
+    },
+    {
+      "id": 1362,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 24)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, en caso de un incendio real extinguido por los Bomberos, ¿quién da fin a la situación de emergencia?",
+      "opciones": [
+        "El Alcalde del Ayuntamiento de Córdoba.",
+        "El oficial de bomberos de mayor rango.",
+        "El Jefe de Emergencias del centro.",
+        "El responsable del Equipo de Intervención."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, el fin de la emergencia por incendio extinguido por Bomberos lo da el oficial de bomberos de mayor rango."
+    },
+    {
+      "id": 1361,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 92 bis (parte 3)",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 92 bis de la Ley 7/1985 (LBRL), ¿dónde existe un Registro de funcionarios de administración local con habilitación de carácter nacional?",
+      "opciones": [
+        "En cada Comunidad Autónoma de forma independiente.",
+        "En la Sede central de la Federación Española de Municipios.",
+        "En el Tribunal Constitucional y en los juzgados locales.",
+        "En el Ministerio de Hacienda y Administraciones Públicas."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al art. 92 bis.9 de la Ley 7/1985 (LBRL), dicho registro existe en el Ministerio de Hacienda y Administraciones Públicas."
+    },
+    {
+      "id": 1360,
+      "tema_id": 9,
+      "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
+      "articulo": "Artículo 53",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 53 de la Ley 13/2007 de Protección contra la Violencia de Género en Andalucía, ¿cómo se consideran las ausencias al trabajo motivadas por dicha situación?",
+      "opciones": [
+        "Ausencias justificadas conforme a la normativa aplicable.",
+        "Permisos retribuidos de carácter obligatorio y temporal.",
+        "Injustificadas salvo que medie autorización judicial previa.",
+        "Faltas injustificadas sujetas al régimen disciplinario."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Artículo 53.2 de la Ley 13/2007 de Protección contra la Violencia de Género en Andalucía."
+    },
+    {
+      "id": 1359,
+      "tema_id": 6,
+      "tema": "Tema 6 · LO 3/2007 de Igualdad",
+      "articulo": "Artículo 63",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 63 de la Ley Orgánica 3/2007 de Igualdad, ¿con qué periodicidad deben los Departamentos Ministeriales remitir información sobre el principio de igualdad en el empleo público?",
+      "opciones": [
+        "Con carácter mensual.",
+        "Cada cuatro años.",
+        "Al menos anualmente.",
+        "Cada seis meses."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el artículo 63 de la Ley Orgánica 3/2007 de Igualdad, la remisión de información debe realizarse al menos anualmente."
+    },
+    {
+      "id": 1358,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 5 (parte 8)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 5 (parte 8) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿bajo qué circunstancia NO debe provocarse nunca el vómito a un accidentado?",
+      "opciones": [
+        "Tras la ingestión de sustancias cáusticas o corrosivas.",
+        "Cuando han transcurrido más de cinco minutos.",
+        "Si el accidentado ha ingerido únicamente agua fresca.",
+        "Cuando el accidentado presenta un estado de alegría."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Artículo 5 (parte 8) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, nunca debe provocarse el vómito tras ingerir sustancias cáusticas o corrosivas."
+    },
+    {
+      "id": 1357,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 22)",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Artículo 4 (parte 22) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿qué está prohibido hacer bajo ningún concepto durante una evacuación?",
+      "opciones": [
+        "Seguir el itinerario marcado para la zona.",
+        "Utilizar los ascensores del edificio.",
+        "Caminar agachado si hay presencia de humo.",
+        "Dejar los equipos de trabajo en posición segura."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al Artículo 4 (parte 22) del Plan de Emergencias del Ayto. de Córdoba, bajo ningún concepto se utilizarán los ascensores."
+    },
+    {
+      "id": 1356,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 3)",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, señale la afirmación INCORRECTA sobre las actuaciones en Alerta:",
+      "opciones": [
+        "Cualquier persona involucrada en un conato debe avisar al Jefe/a de Emergencias.",
+        "Si el informe del equipo es negativo, el Jefe/a da por controlada la situación.",
+        "El aviso de alerta puede realizarse de viva voz, sin gritar, o por teléfono.",
+        "El Jefe de Intervención debe esperar el informe del Equipo en un plazo de 20 minutos."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el Artículo 4 del Plan de Emergencias y Autoprotección, el tiempo limitado de espera es de 10 minutos, no de 20."
+    },
+    {
+      "id": 1355,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 13)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿a qué teléfono de emergencias es recomendable avisar como norma general para contactar con varios servicios a la vez?",
+      "opciones": [
+        "Al servicio de Bomberos municipal.",
+        "Al teléfono de atención ciudadana.",
+        "Al teléfono de Emergencias 112.",
+        "Directamente a la Policía Local."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el Artículo 4 del Plan de Emergencias del Ayuntamiento de Córdoba, se recomienda avisar al teléfono 112."
+    },
+    {
+      "id": 1354,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 87 (parte 3)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 87 del TREBEP, ¿qué deben velar las Administraciones Públicas respecto a los funcionarios nombrados altos cargos?",
+      "opciones": [
+        "Que su sueldo se incremente automáticamente un cincuenta por ciento.",
+        "Que sean cesados de inmediato en su puesto de origen.",
+        "Que pierdan todos sus derechos como empleados públicos fijos.",
+        "Que no haya menoscabo en su derecho a la carrera profesional."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 87 del TREBEP, las Administraciones velarán para evitar menoscabo en la carrera profesional de estos funcionarios."
+    },
+    {
+      "id": 1353,
+      "tema_id": 9,
+      "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
+      "articulo": "Artículo 8 (parte 3)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 8 de la Ley 13/2007 de Protección contra la Violencia de Género en Andalucía, ¿cómo deben presentarse las actuaciones de sensibilización respecto a las mujeres supervivientes?",
+      "opciones": [
+        "Como sujetos plenos y referentes de lucha por los derechos.",
+        "Como víctimas sin recursos ni capacidad de superación.",
+        "Como colectivo exento de obligaciones sociales.",
+        "Como personas dependientes y tuteladas por la administración."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el art. 8 de la Ley 13/2007, las supervivientes deben presentarse como sujetos plenos y referentes de lucha por los derechos."
+    },
     {
       "id": 1352,
       "tema_id": 13,

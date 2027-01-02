@@ -1,18 +1,18 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2027-01-01 19:13 UTC",
-  "total_preguntas": 1279,
+  "actualizado_utc": "2027-01-02 07:47 UTC",
+  "total_preguntas": 1290,
   "temas": [
     {
       "tema_id": 1,
       "nombre": "Tema 1 · Constitución Española",
-      "total": 303
+      "total": 304
     },
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 230
+      "total": 231
     },
     {
       "tema_id": 3,
@@ -22,7 +22,7 @@
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 133
+      "total": 135
     },
     {
       "tema_id": 5,
@@ -67,15 +67,191 @@
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 58
+      "total": 64
     },
     {
       "tema_id": 14,
       "nombre": "Tema 14 · Manipulación Manual de Cargas",
-      "total": 16
+      "total": 17
     }
   ],
   "preguntas": [
+    {
+      "id": 1395,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 5)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 49 del TREBEP sobre los permisos por el cuidado de menor, ¿cuántas semanas de permiso adicionales se conceden a ambos progenitores en caso de discapacidad del hijo o hija?",
+      "opciones": [
+        "Una semana más para cada progenitor.",
+        "Cuatro semanas más para la madre biológica.",
+        "Tres semanas más para ambos progenitores.",
+        "Dos semanas más para ambos progenitores."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 49 del TREBEP, el permiso se amplía en dos semanas más para ambos progenitores en caso de discapacidad del menor."
+    },
+    {
+      "id": 1394,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 11)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 4 de el Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ante movimientos sísmicos sin daños, ¿cómo se actúa?",
+      "opciones": [
+        "No se adopta ninguna medida hasta nuevos avisos",
+        "Se declara directamente la fase de emergencia",
+        "Se declara situación de alerta en previsión de réplicas",
+        "Se pasa a una fase de evacuación inmediata"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Artículo 4 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba."
+    },
+    {
+      "id": 1393,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 14)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Plan de Emergencias y Autoprotección del Ayto. de Córdoba, art. 4, ¿cómo deben ser utilizados los extintores según sus instrucciones generales?",
+      "opciones": [
+        "Dispositivo de accionamiento manual que transmite la alarma a la central.",
+        "Sistema audible en todo el edificio para declarar el nivel de alarma general.",
+        "Son medios portátiles de extinción para pequeños incendios y los puede usar cualquiera.",
+        "Instalación fija de agua que debe usar exclusivamente el Equipo de Intervención."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El art. 4 del Plan de Emergencias del Ayto. de Córdoba señala que los extintores son portátiles para pequeños incendios y aptos para cualquier persona."
+    },
+    {
+      "id": 1392,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 17 (parte 2)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 17 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿a quién corresponde la resolución de las discrepancias en materia de empadronamiento?",
+      "opciones": [
+        "A la Junta de Gobierno Local del municipio correspondiente.",
+        "A la persona que ejerza la Presidencia del Instituto Nacional de Estadística.",
+        "A los Presidentes de las Diputaciones Provinciales.",
+        "Al Consejo de Ministros de forma exclusiva."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 17 de la Ley 7/1985 (LBRL), corresponde a la Presidencia del INE resolver las discrepancias de empadronamiento."
+    },
+    {
+      "id": 1391,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 25)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 4 (parte 25) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿quiénes redactan un informe tras cualquier situación de emergencia?",
+      "opciones": [
+        "El Jefe de Emergencias en exclusiva.",
+        "El servicio de bomberos municipal.",
+        "Los miembros del Equipo de Intervención.",
+        "La Policía Local del Ayuntamiento."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al Artículo 4 (parte 25) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, los miembros del Equipo de Intervención redactarán un informe tras la emergencia."
+    },
+    {
+      "id": 1390,
+      "tema_id": 1,
+      "tema": "Tema 1 · Constitución Española",
+      "articulo": "Artículo 141",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 141 de la Constitución Española, ¿cómo deben ser aprobadas las alteraciones de los límites provinciales?",
+      "opciones": [
+        "Por Real Decreto del Consejo de Ministros.",
+        "Mediante ley orgánica aprobada por las Cortes Generales.",
+        "Mediante acuerdo de las Comunidades Autónomas afectadas.",
+        "Por votación directa de los vecinos de la provincia."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el artículo 141 de la Constitución Española, cualquier alteración de los límites provinciales habrá de ser aprobada por las Cortes Generales mediante ley orgánica."
+    },
+    {
+      "id": 1389,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 10)",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el Artículo 4 (parte 10) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿qué actuación inicial debe realizar un ordenanza si recibe un paquete sospechoso?",
+      "opciones": [
+        "Abrirlo inmediatamente para comprobar su contenido interior.",
+        "Vaciarlo y agitarlo con cuidado para ver si contiene algo.",
+        "Llevarlo corriendo a la oficina del jefe de emergencias.",
+        "No abrir, manipular ni vaciar el sobre o paquete recibido."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al Artículo 4 (parte 10) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ante un paquete sospechoso no se debe abrir, manipular ni vaciar."
+    },
+    {
+      "id": 1388,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 5)",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 4 (parte 5) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, señale la afirmación INCORRECTA respecto a la declaración de emergencias:",
+      "opciones": [
+        "Cualquier empleado municipal puede declarar directamente el estado de emergencia.",
+        "El Equipo de Intervención debe seguir a disposición del Jefe/a de Emergencias.",
+        "El Equipo de Alarma y Evacuación debe comprobar que no queda nadie en su zona.",
+        "Sólo el Jefe/a de Emergencias puede declarar el estado de Emergencia General."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Artículo 4 (parte 5) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, sólo el Jefe/a de Emergencias puede declarar el estado de emergencia general."
+    },
+    {
+      "id": 1387,
+      "tema_id": 14,
+      "tema": "Tema 14 · Manipulación Manual de Cargas",
+      "articulo": "Artículo 6 (parte 2)",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 6 del RD 487/1997 sobre Manipulación Manual de Cargas, ¿cuál de los siguientes se considera un factor de exigencia de la actividad?",
+      "opciones": [
+        "Suelo irregular, resbaladizo o con desniveles",
+        "Falta de aptitud física o patología dorsolumbar",
+        "Esfuerzos físicos frecuentes o prolongados en columna",
+        "Iluminación inadecuada o exposición a vibraciones"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el art. 6 del RD 487/1997, los esfuerzos físicos prolongados en columna forman parte de las exigencias de la actividad."
+    },
+    {
+      "id": 1386,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 12)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 4 (parte 12) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿cómo se notifica la emergencia desde el lugar del siniestro al Jefe/a de Emergencias?",
+      "opciones": [
+        "A través de los Servicios de Protección Civil.",
+        "Exclusivamente mediante llamada telefónica urgente.",
+        "Únicamente mediante un parte escrito firmado.",
+        "Mediante comunicación verbal, por teléfono o pulsadores de alarma."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el art. 4 (parte 12) del Plan de Emergencias del Ayto. de Córdoba, el aviso se realiza verbalmente, por teléfono o pulsadores."
+    },
+    {
+      "id": 1385,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 49 (parte 7)",
+      "modalidad": "directa",
+      "pregunta": "Según el Artículo 49 (parte 7) del TREBEP, ¿cómo se consideran las faltas de asistencia de las funcionarias víctimas de violencia de género o sexual?",
+      "opciones": [
+        "Como vacaciones anuales no disfrutadas acumulables.",
+        "Como faltas justificadas en las condiciones que determinen los servicios sociales o de salud.",
+        "Como un permiso no retribuido de duración indefinida.",
+        "Como faltas injustificadas sujetas a penalización."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Según el Artículo 49 (parte 7) del TREBEP, las ausencias se consideran justificadas según los servicios sociales o de salud."
+    },
     {
       "id": 1384,
       "tema_id": 2,

@@ -1,18 +1,18 @@
 {
   "titulo": "OrdenanzaCordoba - Banco Oficial de Preguntas",
   "autor": "Pako García",
-  "actualizado_utc": "2027-01-02 13:58 UTC",
-  "total_preguntas": 1301,
+  "actualizado_utc": "2027-01-02 19:13 UTC",
+  "total_preguntas": 1312,
   "temas": [
     {
       "tema_id": 1,
       "nombre": "Tema 1 · Constitución Española",
-      "total": 304
+      "total": 305
     },
     {
       "tema_id": 2,
       "nombre": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
-      "total": 237
+      "total": 238
     },
     {
       "tema_id": 3,
@@ -22,7 +22,7 @@
     {
       "tema_id": 4,
       "nombre": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
-      "total": 136
+      "total": 138
     },
     {
       "tema_id": 5,
@@ -47,12 +47,12 @@
     {
       "tema_id": 9,
       "nombre": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
-      "total": 52
+      "total": 53
     },
     {
       "tema_id": 10,
       "nombre": "Tema 10 · Relaciones con la Administración",
-      "total": 39
+      "total": 40
     },
     {
       "tema_id": 11,
@@ -62,12 +62,12 @@
     {
       "tema_id": 12,
       "nombre": "Tema 12 · Máquinas de Reprografía y Papel",
-      "total": 121
+      "total": 123
     },
     {
       "tema_id": 13,
       "nombre": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
-      "total": 64
+      "total": 67
     },
     {
       "tema_id": 14,
@@ -76,6 +76,182 @@
     }
   ],
   "preguntas": [
+    {
+      "id": 1417,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 89 (parte 2)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 89 del TREBEP, ¿cuál es la duración máxima del período de excedencia que tienen derecho a solicitar los funcionarios de carrera para el cuidado de cada hijo?",
+      "opciones": [
+        "Un plazo máximo de un año.",
+        "Un período no superior a tres años.",
+        "Un período de hasta cinco años.",
+        "Un período máximo de seis meses."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 89 del TREBEP, el período de excedencia para el cuidado de cada hijo no será superior a tres años."
+    },
+    {
+      "id": 1416,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 4 (parte 7)",
+      "modalidad": "repaso",
+      "pregunta": "Según el art. 4 (parte 7) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿qué debe hacer si se oculta en un lugar que pueda cerrarse desde dentro durante un incidente?",
+      "opciones": [
+        "Dejar la puerta abierta para facilitar la huida",
+        "Encender la luz para avisar a los servicios de emergencia",
+        "Cerrar la puerta y reforzarla con muebles o enseres",
+        "Salir inmediatamente para buscar otra salida"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "El art. 4 (parte 7) del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba indica que se debe cerrar la puerta y reforzarla con muebles o enseres, alejándose de la misma."
+    },
+    {
+      "id": 1415,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 5 (parte 4)",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 5 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿qué debe hacerse en caso de recibir un aviso de confinamiento en las instalaciones?",
+      "opciones": [
+        "Salir a buscar a los servicios de emergencia.",
+        "Ignorar el aviso si no hay peligro visible.",
+        "Abandonar el edificio inmediatamente hacia la calle.",
+        "Mantenerse en el interior y transmitir la orden."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al art. 5 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, hay que mantenerse en el interior de las instalaciones y transmitir la orden."
+    },
+    {
+      "id": 1414,
+      "tema_id": 1,
+      "tema": "Tema 1 · Constitución Española",
+      "articulo": "Artículo 155",
+      "modalidad": "repaso",
+      "pregunta": "Según el artículo 155 de la Constitución Española, ¿qué mayoría del Senado se requiere para aprobar las medidas propuestas por el Gobierno ante el incumplimiento de una Comunidad Autónoma?",
+      "opciones": [
+        "Mayoría simple del Senado",
+        "Dos tercios de los miembros",
+        "Mayoría absoluta del Senado",
+        "Tres quintos de los miembros"
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al artículo 155 de la Constitución Española, se requiere la aprobación por mayoría absoluta del Senado."
+    },
+    {
+      "id": 1413,
+      "tema_id": 12,
+      "tema": "Tema 12 · Máquinas de Reprografía y Papel",
+      "articulo": "Fragmento 11",
+      "modalidad": "repaso",
+      "pregunta": "Según el temario sobre manejo de máquinas de oficina, en cuanto al mantenimiento de las fotocopias, ¿a quién corresponde la limpieza de la parte interior?",
+      "opciones": [
+        "Siempre lo realizará un técnico",
+        "A los propios usuarios del servicio",
+        "Al personal de limpieza municipal",
+        "A cualquier ordenanza del centro"
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el tema de máquinas de oficina, la parte interior de la fotocopiadora nunca la manipularemos nosotros, siempre lo realizará un técnico."
+    },
+    {
+      "id": 1412,
+      "tema_id": 13,
+      "tema": "Tema 13 · Emergencias y Autoprotección Ayto. Córdoba",
+      "articulo": "Artículo 6 (parte 2)",
+      "modalidad": "repaso",
+      "pregunta": "Según el Artículo 6 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, ¿qué distancia mínima debe dejarse libre por debajo de cualquier luminaria y detector de incendios en los almacenamientos?",
+      "opciones": [
+        "2 metros de distancia.",
+        "0,5 metros de distancia.",
+        "1 metro de distancia.",
+        "1,5 metros de distancia."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Conforme al Artículo 6 del Plan de Emergencias y Autoprotección del Ayuntamiento de Córdoba, se debe dejar libre 1 metro por debajo de luminarias y detectores."
+    },
+    {
+      "id": 1411,
+      "tema_id": 4,
+      "tema": "Tema 4 · TREBEP (Estatuto Básico del Empleado Público)",
+      "articulo": "Artículo 4",
+      "modalidad": "caso_practico",
+      "pregunta": "[Caso práctico] Según el art. 4 del TREBEP, si un Ordenanza del Ayuntamiento de Córdoba debe identificar el régimen jurídico de un Juez que visita las dependencias municipales, ¿cuál de las siguientes afirmaciones es correcta sobre su normativa?",
+      "opciones": [
+        "No tiene ninguna relación con la normativa de los empleados públicos.",
+        "Se rige exclusivamente por el Estatuto Básico del Empleado Público.",
+        "Se le aplica el TREBEP de forma directa y automática.",
+        "Se rige por su legislación específica y el TREBEP solo si esta lo dispone."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Conforme al artículo 4 del TREBEP, el personal de la Administración de Justicia se rige por su legislación específica, aplicándose el TREBEP solo cuando dicha norma lo disponga expresamente."
+    },
+    {
+      "id": 1410,
+      "tema_id": 9,
+      "tema": "Tema 9 · Ley 13/2007 Protección contra la Violencia (Andalucía)",
+      "articulo": "Artículo 26",
+      "modalidad": "negativa",
+      "pregunta": "Según el Artículo 26 de la Ley 13/2007 de Protección contra la Violencia de Género en Andalucía, señale la afirmación INCORRECTA sobre el derecho a la información:",
+      "opciones": [
+        "Las mujeres con discapacidad no tienen derecho a medios de apoyo especiales.",
+        "Las mujeres extranjeras tienen garantizada la información con intérprete.",
+        "Se puede acceder a la información a través de las nuevas tecnologías.",
+        "Se incluye información sobre medidas de protección y seguridad."
+      ],
+      "indice_correcta": 0,
+      "explicacion": "Según el Artículo 26 de la Ley 13/2007, las mujeres con discapacidad tienen garantizado su derecho mediante los medios de apoyo necesarios."
+    },
+    {
+      "id": 1409,
+      "tema_id": 2,
+      "tema": "Tema 2 · Ley 7/1985 Bases del Régimen Local",
+      "articulo": "Artículo 14",
+      "modalidad": "directa",
+      "pregunta": "Según el artículo 14 de la Ley 7/1985 de Bases del Régimen Local (LBRL), ¿cuándo adquieren carácter oficial los cambios de denominación de los Municipios?",
+      "opciones": [
+        "Cuando se aprueben por acuerdo del Pleno del Ayuntamiento.",
+        "Tras ser anotados en un Registro estatal y publicados en el BOE.",
+        "Cuando se publiquen exclusivamente en el Boletín Oficial de la Provincia.",
+        "Tras su inscripción en el Registro de Entidades Locales de la Comunidad."
+      ],
+      "indice_correcta": 1,
+      "explicacion": "Conforme al artículo 14 de la Ley 7/1985 (LBRL), los cambios de denominación solo son oficiales tras su registro estatal y publicación en el BOE."
+    },
+    {
+      "id": 1408,
+      "tema_id": 12,
+      "tema": "Tema 12 · Máquinas de Reprografía y Papel",
+      "articulo": "Fragmento 34",
+      "modalidad": "directa",
+      "pregunta": "Según el temario sobre maquinaria de oficina, ¿qué elementos integran las guillotinas manuales para papel en su base para asegurar que los cortes tengan la medida adecuada?",
+      "opciones": [
+        "Un sistema láser de precisión milimétrica.",
+        "Una cuchilla doble y un tope automático.",
+        "Dos guías-regla, una horizontal y otra vertical.",
+        "Un marcador digital de hojas y un medidor."
+      ],
+      "indice_correcta": 2,
+      "explicacion": "Según el tema sobre maquinaria, las guillotinas manuales disponen de dos guías-regla (horizontal y vertical) para los cortes."
+    },
+    {
+      "id": 1407,
+      "tema_id": 10,
+      "tema": "Tema 10 · Relaciones con la Administración",
+      "articulo": "Fragmento 13",
+      "modalidad": "directa",
+      "pregunta": "En materia de relaciones electrónicas con la administración, según el temario sobre trámites, ¿qué implica la presentación y registro de un documento?",
+      "opciones": [
+        "Que todos los ciudadanos están obligados a usar internet.",
+        "Significa que el trámite ya ha sido completamente resuelto.",
+        "Que el interesado no necesita prestar su consentimiento.",
+        "Que el documento se registra y se remite, pero no está resuelto."
+      ],
+      "indice_correcta": 3,
+      "explicacion": "Según el temario sobre relaciones administrativas, presentar un documento implica que se registra y se remite, pero no significa que esté resuelto."
+    },
     {
       "id": 1406,
       "tema_id": 2,
